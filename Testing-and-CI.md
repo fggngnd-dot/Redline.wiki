@@ -17,7 +17,7 @@ Studio builds it, and on Linux.
 
 Each `tests/*Checks.cpp` is its own program (`Redline<Name>Checks`) that builds a piece of the game
 with no window, plays it forward and checks the outcome, exiting non-zero on failure. The full list,
-with what each one covers, is on [[Headless Checks|Headless-Checks]].
+with what each one covers, is on [Headless Checks](Headless-Checks).
 
 ```
 cmake --build out/build/x64-release --target RedlineMapChecks
@@ -45,7 +45,7 @@ Good checks:
   slow (seconds a frame), so keep scenes short.
 - **Frame-time regression check** (`tools/perf/check_perf.py` against `tools/perf/baseline.json`):
   exactly repeatable work counters fail above +25%; CPU times only warn. See
-  [[Streaming and Performance|Streaming-and-Performance]].
+  [Streaming and Performance](Streaming-and-Performance).
 
 ## What CI can't tell you
 

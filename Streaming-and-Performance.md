@@ -47,7 +47,7 @@ they **fail** a pull request that grows them by more than 25% without updating t
 times only warn, because CI machines are noisy. Real GPU timings come from players' PCs.
 
 Some checks time themselves (CPU budgets, streaming, parallel jobs) and run alone on the CI machine so
-a busy runner can't fail them. See [[Testing and CI|Testing-and-CI]].
+a busy runner can't fail them. See [Testing and CI](Testing-and-CI).
 
 ## Habits that keep it smooth
 

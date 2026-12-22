@@ -19,8 +19,8 @@
   cabin cage, panels on hinges and latches that pop, hang or tear off, wheels knocked out of line or
   torn off, a split radiator that overheats the engine, snapped drive shafts, leaking fuel that can
   catch, glass that crazes and falls out. A crash takes about 1 ms on a worker thread. See
-  [[Physics]].
-- **Sound** from real engine recordings, retuned to the exact rpm (see [[Audio]]).
+  [Physics](Physics).
+- **Sound** from real engine recordings, retuned to the exact rpm (see [Audio](Audio)).
 - **In the car**: signals that cancel themselves, hazards, headlights (automatic at night), horn,
   ducking behind the wheel, the radio, the cinematic camera (hold **N**) and the vehicle controls
   (`vehicles/VehicleControls.h`): engine, windows, trunk, hood, roof, locks, sirens, cruise control.
@@ -35,7 +35,7 @@ and throw their rider in a crash; share bikes at docks; rental e-scooters ridden
 ## Boats
 
 Twelve boats, from a jet ski and a canoe to a tug and a fireboat, float on their real hull shapes. See
-[[Water and Wildlife|Water-and-Wildlife]].
+[Water and Wildlife](Water-and-Wildlife).
 
 ## Adding a car
 
@@ -44,7 +44,7 @@ Twelve boats, from a jet ski and a canoe to a tug and a fireboat, float on their
 2. Add its handling section to `assets/handling/handling.txt`.
 3. `RedlineDrivingChecks` drives every model on a test track (0-100, top speed, brakes, grip) and
    `RedlineCrashChecks` crashes every model into a wall: both must pass.
-4. Give it a plain, made-up make and model name (no real brands, no puns). See [[Contributing]].
+4. Give it a plain, made-up make and model name (no real brands, no puns). See [Contributing](Contributing).
 5. Add a README shot.
 
 The standard for cars is as close to real life as possible: real depth and style, see-through grilles

@@ -6,6 +6,9 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-22 | [#240](https://github.com/fggngnd-dot/Redline/pull/240) | C10: every NPC's clothes move (cloth guides as GPU skin bones) |
+| 2026-12-22 | [#191](https://github.com/fggngnd-dot/Redline/pull/191) | C7: Shy Town's people library (40 bodies and faces in refitted real garments) |
+| 2026-12-22 | [#210](https://github.com/fggngnd-dot/Redline/pull/210) | Teo and clothes after the Sunday playtest: matte, not oily |
 | 2026-12-22 | [#254](https://github.com/fggngnd-dot/Redline/pull/254) | Living city L12: lives that move on (deaths stick, funerals, turnover, leaving town) |
 | 2026-12-22 | [#258](https://github.com/fggngnd-dot/Redline/pull/258) | Wiki: links that work inside tables |
 | 2026-12-22 | [#252](https://github.com/fggngnd-dot/Redline/pull/252) | Clouds C2: cloud shadow map, ragged storm bases, glory rings, night city glow |
@@ -63,6 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#167](https://github.com/fggngnd-dot/Redline/pull/167) | Audio A2-A5: real recorded spaces, sound gaps, adaptive score |
 | 2026-12-20 | [#164](https://github.com/fggngnd-dot/Redline/pull/164) | Map shape M7a: island towns get their own houses |
 | 2026-12-20 | [#156](https://github.com/fggngnd-dot/Redline/pull/156) | Destruction D8: explosives, overpressure, city-wide glass and blast marks |
-| 2026-12-20 | [#162](https://github.com/fggngnd-dot/Redline/pull/162) | DLSS Frame Generation + NVIDIA Reflex (D3D12) — P4 |
-| 2026-12-20 | [#159](https://github.com/fggngnd-dot/Redline/pull/159) | Trees T7: Ironback rocks, crags, scree and real cliff faces |
-| 2026-12-20 | [#160](https://github.com/fggngnd-dot/Redline/pull/160) | Audio A1: 3D placement (air, Doppler, head model, walls) |

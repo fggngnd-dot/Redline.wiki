@@ -2,9 +2,9 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every time `main` changes. Edit the code (or the script), not this page._
 
-Where everything lives, folder by folder, with its size. The engine (`engine/`) is a reusable library with no game code in it; the game (`game/src/`) is built on top of it. See [[Engine Overview|Engine-Overview]] and [[Game Systems|Game-Systems]] for what the pieces do.
+Where everything lives, folder by folder, with its size. The engine (`engine/`) is a reusable library with no game code in it; the game (`game/src/`) is built on top of it. See [Engine Overview](Engine-Overview) and [Game Systems](Game-Systems) for what the pieces do.
 
-**256,972 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
+**257,655 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
 
 
 ## Engine
@@ -27,7 +27,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 110 | 56,647 | AmbientScene, AmbientView, Animation, Bench, CarAudio, CarModels, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, ClothSim, Clutter, CrowdMeshes, Decals, ... (54 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
+| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 110 | 56,830 | AmbientScene, AmbientView, Animation, Bench, CarAudio, CarModels, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, ClothSim, Clutter, CrowdMeshes, Decals, ... (54 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
 | [`game/src/acoustics/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/acoustics) | 2 | 992 | SceneAcoustics | How Kaskaw's sounds reach your ears (audio milestone A1). One per game, made current with makeCurrent(); every positioned sound asks it where it is heard from (redline/Acoustics.h does the physics): *... |
 | [`game/src/activities/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/activities) | 64 | 11,508 | BarCornhole, BarDarts, BarDice, BarDiceView, BarShuffle, Batting, BattingCage, CageView, Chess, ChessView, Cornhole, CornholeView, Darts, DartsView, ... (32 in all) | Bags at the beer garden (gigs J8): Teo against a regular on one of the lanes (PlaceDesign's SpotKind::Cornhole), singles, to 21, for money. * Walk up to the near board: E to play, W/S the stake, E to... |
 | [`game/src/bikes/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/bikes) | 7 | 3,781 | BikeAudio, BikeMeshes, Bikes | What bikes sound like (fleet F1), all cut from real recordings (assets/sounds/CREDITS.md): * the player's bike: the freewheel ticking while coasting, the chain and hub under the pedals, tyres and wind... |
@@ -51,7 +51,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`game/src/hud/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/hud) | 4 | 884 | Hud, HudLogic | Redline's main HUD, the part that's always up while you play: * Top left: health, stamina and focus as three slim bars, each with its core (the body system's long-term reserve) as a thin strip under i... |
 | [`game/src/hunting/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/hunting) | 4 | 1,130 | Hunting, HuntingView | Hunting: the calendar and its seasons, the licence, skinning what you shoot and what the pelt is worth (a clean shot with the right gun makes a perfect pelt; a car or a shotgun to a deer makes a poor... |
 | [`game/src/investigation/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/investigation) | 4 | 869 | Cases, SceneView | Living city L5: detectives working Teo's crimes after the fact. Every crime that got called in and that he's behind opens a case file; what goes in it decides whether it's ever pinned on him: * statem... |
-| [`game/src/life/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/life) | 9 | 2,546 | Calendar, Census, Life, Names, Routine | What's on in Shy Town: the city's calendar of happenings that draw crowds out of doors (life/Life.h adds their visitors to the blocks round them; the phone's news and the map can list them). Fixed by... |
+| [`game/src/life/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/life) | 11 | 3,046 | Calendar, Census, Changes, Life, Names, Routine | What's on in Shy Town: the city's calendar of happenings that draw crowds out of doors (life/Life.h adds their visitors to the blocks round them; the phone's news and the map can list them). Fixed by... |
 | [`game/src/map/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/map) | 11 | 3,773 | MapGeometry, MapPainter, MapPlaces, MapRoute, MapUi | The map's picture of the island, worked out once per world: coast and lakes, woods, hills and mountain tops (as clean contour shapes from the island's height field, at three levels of detail), city bl... |
 | [`game/src/memory/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/memory) | 8 | 1,171 | Memory, Revenge, Social, Ties | What Shy Town remembers about Teo (living city L3). Only people he has actually met get a record: the residents of life/Census.h are worked out from their ids and never saved, but a person's memory of... |
 | [`game/src/motion/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/motion) | 14 | 2,349 | ActiveRagdoll, Activities, ClimbAboard, Emotes, GetUp, Hands, Motion | Active ragdolls: a body that is all physics but still alive. When someone is shoved, shot, clipped by a car or caught by a blast, their body becomes a ragdoll whose muscles (joint motors) keep working... |
@@ -78,7 +78,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 58 | 31,714 | AcousticsChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityServicesChecks, CloudChecks, ClusterChecks, ColdChecks, CrashChecks, ... (58 in all) |  |
+| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 59 | 31,933 | AcousticsChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityServicesChecks, CloudChecks, ClusterChecks, ColdChecks, CrashChecks, ... (59 in all) |  |
 
 ## Tools
 
@@ -105,6 +105,6 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`tools/sounds/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/sounds) | 6 | 1,756 | build_dice_sounds, build_gear_sounds, build_loot_sounds, build_pool_sounds, build_sounds, make_hrtf |  |
 | [`tools/valuables/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/valuables) | 3 | 1,287 | make_valuables_art, render_hall, render_portraits |  |
 | [`tools/valuables/portraits/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/valuables/portraits) | 6 | 0 |  |  |
-| [`tools/wiki/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/wiki) | 1 | 513 | build_wiki |  |
+| [`tools/wiki/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/wiki) | 1 | 525 | build_wiki |  |
 | [`tools/wildlife/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/wildlife) | 3 | 933 | AnimalGuide, anatomy, build_animal |  |
 | [`tools/windows/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/windows) | 19 | 0 | 1-play, 10-story-out, 11-side-jobs, 12-act-one, 13-act-two, 14-act-one-finale, 15-phone, 16-phone-camera, 17-gig-apps, 17-neon-wall, 2-crash-demo, 3-blackout-night, 4-police-k9, 5-hud-test, ... (19 in all) |  |

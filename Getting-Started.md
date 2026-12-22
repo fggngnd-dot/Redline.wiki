@@ -2,7 +2,7 @@
 
 Redline builds from a fresh clone in Visual Studio on Windows with no extra setup: every library,
 texture, model and tool it needs is downloaded the first time you build. CI proves this on every pull
-request (see [[Testing and CI|Testing-and-CI]]). The full step-by-step guide with a test checklist for
+request (see [Testing and CI](Testing-and-CI)). The full step-by-step guide with a test checklist for
 an RTX 5060 is [docs/WINDOWS.md](https://github.com/fggngnd-dot/Redline/blob/main/docs/WINDOWS.md); this page is the short version.
 
 ## What you need
@@ -55,13 +55,13 @@ After an x64 Release build, `tools\windows\` has double-click shortcuts:
 | `7-night-rain.bat` | Night on wet streets |
 | `8-opengl-compare.bat` | The same game on the OpenGL renderer |
 | `9-benchmark.bat` | A 40-second fly-through and a speed report |
-| `10-story-out.bat` ... `14-act-one-finale.bat` | Story missions (see [[Story, Jobs and Activities|Story-Jobs-and-Activities]]) |
+| `10-story-out.bat` ... `14-act-one-finale.bat` | Story missions (see [Story, Jobs and Activities](Story-Jobs-and-Activities)) |
 | `15-phone.bat`, `16-phone-camera.bat`, `17-gig-apps.bat`, `17-neon-wall.bat` | Teo's phone, its camera, gig apps, a wall of neon |
 | `run.bat` | Any flags you like, e.g. `run.bat --skip-menu --time 1` |
 
-Every flag the game takes is listed on [[Command-Line Flags|Command-Line-Flags]]. In game, the
+Every flag the game takes is listed on [Command-Line Flags](Command-Line-Flags). In game, the
 **dev menu** (the **~** key) teleports, spawns cars and animals, changes time and weather, runs stress
-tests and turns on debug views. See [[Controls]].
+tests and turns on debug views. See [Controls](Controls).
 
 ## Build options
 
@@ -101,4 +101,4 @@ Mesa's software renderer, so a frame takes seconds there).
 | Crash reports | `bin\crashes\crash-<date>-<time>.txt` + `.dmp` |
 | Shader, pipeline and texture caches | `bin\cache` (delete any time to start fresh) |
 
-Something wrong? See [[Troubleshooting]].
+Something wrong? See [Troubleshooting](Troubleshooting).

@@ -24,7 +24,7 @@ tools/                      Blender scripts, asset builders, README shots, perf 
 cmake/                      dependency and asset downloads, shader bake, DLSS SDK
 ```
 
-A folder-by-folder map with sizes is on [[Source Map|Source-Map]].
+A folder-by-folder map with sizes is on [Source Map](Source-Map).
 
 ## Third-party libraries
 
@@ -46,17 +46,17 @@ hash, so a fresh clone builds with nothing preinstalled but Visual Studio.
 
 | Area | Headers | Page |
 | --- | --- | --- |
-| Windows, input, gamepads | `Window.h` | [[Controls]] |
-| Rendering | `Graphics.h`, `Renderer.h`, `Mesh.h`, `MeshBuilder.h`, `Textures.h`, `Model.h`, `Skinning.h`, `Neon.h`, `Overlay.h`, `Font.h`, `Clusters.h`, `Occlusion.h`, `Frustum.h` | [[Rendering]] |
-| World streaming and caches | `WorldStreamer.h`, `physics/CollisionStreamer.h`, `DiskCache.h`, `ShaderBake.h`, `Profiler.h` | [[Streaming and Performance|Streaming-and-Performance]] |
-| Physics | `physics/PhysicsWorld.h`, `CharacterController.h`, `Humanoid.h`, `Vehicle.h`, `Coupling.h` | [[Physics]] |
-| Animation | `anim/Skeleton.h`, `anim/MotionClip.h`, `anim/PoseBlend.h`, `Skinning.h` | [[Animation and Characters|Animation-and-Characters]] |
-| Sound | `Audio.h`, `SoundBank.h`, `Acoustics.h`, `Reverb.h`, `Music.h`, `Speech.h` | [[Audio]] |
-| Reliability | `Crash.h` (crash reports and minidumps), `Log.h` | [[Troubleshooting]] |
+| Windows, input, gamepads | `Window.h` | [Controls](Controls) |
+| Rendering | `Graphics.h`, `Renderer.h`, `Mesh.h`, `MeshBuilder.h`, `Textures.h`, `Model.h`, `Skinning.h`, `Neon.h`, `Overlay.h`, `Font.h`, `Clusters.h`, `Occlusion.h`, `Frustum.h` | [Rendering](Rendering) |
+| World streaming and caches | `WorldStreamer.h`, `physics/CollisionStreamer.h`, `DiskCache.h`, `ShaderBake.h`, `Profiler.h` | [Streaming and Performance](Streaming-and-Performance) |
+| Physics | `physics/PhysicsWorld.h`, `CharacterController.h`, `Humanoid.h`, `Vehicle.h`, `Coupling.h` | [Physics](Physics) |
+| Animation | `anim/Skeleton.h`, `anim/MotionClip.h`, `anim/PoseBlend.h`, `Skinning.h` | [Animation and Characters](Animation-and-Characters) |
+| Sound | `Audio.h`, `SoundBank.h`, `Acoustics.h`, `Reverb.h`, `Music.h`, `Speech.h` | [Audio](Audio) |
+| Reliability | `Crash.h` (crash reports and minidumps), `Log.h` | [Troubleshooting](Troubleshooting) |
 
 ## How a frame runs
 
-1. **Input.** `Window` polls GLFW; the game asks it about *actions* (rebindable, see [[Controls]]),
+1. **Input.** `Window` polls GLFW; the game asks it about *actions* (rebindable, see [Controls](Controls)),
    never raw keys.
 2. **Simulation.** `Simulation` steps at a fixed rate: physics (Jolt), the player, traffic, people,
    police, weather, destruction and every other system, each a class in its own folder that the
@@ -79,6 +79,6 @@ hash, so a fresh clone builds with nothing preinstalled but Visual Studio.
 - **Metres, Y up.** True real-world scale everywhere (a door is 2.1 m, a lane 3.5 m).
 - **World coordinates**: X east, Z south (yaw 0 looks north along -Z, yaw 90 east along +X).
 - **Plain English in comments.** Headers open with a comment saying what the thing is and why, often
-  with the real-world reference it is built from. The [[Source Map|Source-Map]] quotes them.
+  with the real-world reference it is built from. The [Source Map](Source-Map) quotes them.
 - **No game code in `engine/`.** If the engine needs to know about something game-specific, it takes
   it as data or a callback.

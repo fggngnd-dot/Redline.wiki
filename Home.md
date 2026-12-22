@@ -23,12 +23,12 @@ redrawn every day from `main`.
 
 | I want to... | Go to |
 | --- | --- |
-| Build it and play it on Windows | [[Getting Started|Getting-Started]], then [[Controls]] |
-| Jump straight to a feature (a crash, a storm, a chase) | [[Getting Started|Getting-Started]] (the `tools/windows` shortcuts) and [[Command-Line Flags|Command-Line-Flags]] |
-| Understand how the engine works | [[Engine Overview|Engine-Overview]] |
-| Find the code for a feature | [[Game Systems|Game-Systems]] and the [[Source Map|Source-Map]] |
-| Know what's being built right now | [[Work in Progress|Work-in-Progress]] and [[Recent Changes|Recent-Changes]] |
-| Add something | [[Contributing]], [[Assets and Sourcing|Assets-and-Sourcing]], [[Testing and CI|Testing-and-CI]] |
+| Build it and play it on Windows | [Getting Started](Getting-Started), then [Controls](Controls) |
+| Jump straight to a feature (a crash, a storm, a chase) | [Getting Started](Getting-Started) (the `tools/windows` shortcuts) and [Command-Line Flags](Command-Line-Flags) |
+| Understand how the engine works | [Engine Overview](Engine-Overview) |
+| Find the code for a feature | [Game Systems](Game-Systems) and the [Source Map](Source-Map) |
+| Know what's being built right now | [Work in Progress](Work-in-Progress) and [Recent Changes](Recent-Changes) |
+| Add something | [Contributing](Contributing), [Assets and Sourcing](Assets-and-Sourcing), [Testing and CI](Testing-and-CI) |
 
 ## The game in a few lines
 
@@ -37,31 +37,31 @@ redrawn every day from `main`.
 - **The world**: Kaskaw is a whole state on its own island, 20 km across, split into counties with
   their own towns: Shy Town and its Loop on Lake Kaskaw, the Kessick River, the El, suburbs and
   farmland, the Ironback Mountains in the west, a coast of bluffs, sea cliffs and keys, and a
-  nuclear plant at Kaskaw Point. See [[The World|The-World]].
+  nuclear plant at Kaskaw Point. See [The World](The-World).
 - **A city that runs without you**: traffic that obeys the lights, pedestrians with routines and
   memories, police, ambulances and fire engines that drive from real stations, garbage trucks, street
   sweepers, tow trucks, power grids that fail. See
-  [[People and the Living City|People-and-the-Living-City]].
+  [People and the Living City](People-and-the-Living-City).
 - **Crime with consequences**: the police only know what callers saw, a description fades, dogs follow
   your scent, detectives work cases after the fact. See
-  [[Police, Crime and Combat|Police-Crime-and-Combat]].
+  [Police, Crime and Combat](Police-Crime-and-Combat).
 - **Physics everywhere**: soft-body car crashes, buildings and bridges that fall, real boat hulls on a
-  real sea, active ragdolls, dice that are actually thrown. See [[Vehicles]], [[Destruction]],
-  [[Water and Wildlife|Water-and-Wildlife]].
+  real sea, active ragdolls, dice that are actually thrown. See [Vehicles](Vehicles), [Destruction](Destruction),
+  [Water and Wildlife](Water-and-Wildlife).
 - **Seasons and weather**: thunderstorms and supercells with hail, snow that piles up and gets plowed, lake ice,
-  spring mud, summer heat, holidays. See [[Weather and Seasons|Weather-and-Seasons]].
+  spring mud, summer heat, holidays. See [Weather and Seasons](Weather-and-Seasons).
 - **Teo's life**: his phone, his body (food, sleep, habits, injuries), his looks, his equipment, his
-  saves. See [[Teo's Life|Teos-Life]].
+  saves. See [Teo's Life](Teos-Life).
 - **Things to do**: a branching story, side jobs, gig apps, bounty hunting, street dice, pool, darts,
-  karts, golf, chess hustlers. See [[Story, Jobs and Activities|Story-Jobs-and-Activities]].
+  karts, golf, chess hustlers. See [Story, Jobs and Activities](Story-Jobs-and-Activities).
 
 ## House rules (short version)
 
 - **Original, not a copy.** Inspired by GTA; our own city, names, characters and story.
 - **Plain names**, with puns and parodies only for food, snacks, pharmacies, ads, cities, towns and
-  places (and the radio stations). See [[Contributing]].
+  places (and the radio stations). See [Contributing](Contributing).
 - **Ethically sourced assets.** Everything is made by hand (Blender, code, procedural tools) or comes
   from properly licensed real sources (CC0 or commercial-OK). No AI-generated art, sound or voices
-  except as a named last resort. See [[Assets and Sourcing|Assets-and-Sourcing]].
+  except as a named last resort. See [Assets and Sourcing](Assets-and-Sourcing).
 - **Runs from a fresh clone** in Visual Studio on Windows, every time. CI checks it on every pull
-  request. See [[Testing and CI|Testing-and-CI]].
+  request. See [Testing and CI](Testing-and-CI).

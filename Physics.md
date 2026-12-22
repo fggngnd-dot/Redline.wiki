@@ -13,7 +13,7 @@ behaviour needs more than rigid bodies.
 | `Humanoid.h` | A human body at real size: 14 physics bones, real joint limits, and the ragdoll built from them, with muscles (joint motors) so a body can stay alive while it falls; limbs can be severed |
 | `Vehicle.h` | Four-wheeled cars and trucks on Jolt's vehicle constraint: springs, tyres with weight transfer, an engine with a torque curve, gearbox, brakes, punctures and flats, and hooks for crash damage (bent hull, wheel alignment, a wheel torn off, lost power) |
 | `Coupling.h` | Things that join vehicles: a semi-trailer's kingpin in the tractor's fifth wheel, and riders inside a vehicle |
-| `CollisionStreamer.h` | Solid world only near things that move (see [[Streaming and Performance|Streaming-and-Performance]]) |
+| `CollisionStreamer.h` | Solid world only near things that move (see [Streaming and Performance](Streaming-and-Performance)) |
 
 ## Game-side simulations
 
@@ -29,7 +29,7 @@ behaviour needs more than rigid bodies.
 | The body in the cold | `game/src/weather/BodyCold` | A heat balance of the body in watts per square metre of skin |
 
 Every one of these has a headless check program that plays it forward and checks the numbers (see
-[[Headless Checks|Headless-Checks]]); most also check that the same input gives the same result.
+[Headless Checks](Headless-Checks)); most also check that the same input gives the same result.
 
 ## Real-physics rule
 

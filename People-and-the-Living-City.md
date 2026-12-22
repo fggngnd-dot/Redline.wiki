@@ -35,7 +35,7 @@ impound (yours too: pay to get it back), snow plows and salt spreaders in winter
 trucks with booms on the power lines, open hydrants in a heat wave.
 
 No floating icons or caution symbols over people: awareness is a glow at the screen edge (see
-[[Police, Crime and Combat|Police-Crime-and-Combat]]).
+[Police, Crime and Combat](Police-Crime-and-Combat)).
 
 Checks: `RedlineTrafficChecks`, `RedlineAmbientChecks`, `RedlineLifeChecks`, `RedlineMemoryChecks`,
 `RedlineCityServicesChecks`.

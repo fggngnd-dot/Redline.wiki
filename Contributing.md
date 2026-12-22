@@ -6,9 +6,9 @@ milestone is something you can run and look at.
 ## The flow
 
 1. **Branch** from `main`.
-2. **Build the milestone** with its headless check (see [[Testing and CI|Testing-and-CI]]) and,
+2. **Build the milestone** with its headless check (see [Testing and CI](Testing-and-CI)) and,
    where it fits, a command-line flag that stages it for screenshots (see
-   [[Command-Line Flags|Command-Line-Flags]]) and a dev-menu entry.
+   [Command-Line Flags](Command-Line-Flags)) and a dev-menu entry.
 3. **Show it.** If people can see the change (a place, a model, an effect, weather, a menu), add or
    update its shot in `tools/readme/shots/*.txt` in the same pull request: one line,
    `name | caption | RedlineSandbox arguments | options`. The README shots job draws it every day from
@@ -31,7 +31,7 @@ milestone is something you can run and look at.
   apps, TV channels, landmarks, people) gets a plain, made-up name. No real brands, no puns on real
   people's names.
 - **Ethically sourced assets**, real sounds only, no AI-generated art or voices except as a named last
-  resort. See [[Assets and Sourcing|Assets-and-Sourcing]].
+  resort. See [Assets and Sourcing](Assets-and-Sourcing).
 - **Only our own renders** in the README, `docs/` and this wiki.
 - **True-to-life scale and detail.** Nothing blocky; every little detail matters. Real physics on
   anything that moves in real life (clothes, jewellery, flags, hair).
@@ -46,12 +46,12 @@ milestone is something you can run and look at.
 - C++20, the formatting of the surrounding code, `#pragma once`, namespaces `redline` (engine) and
   `sandbox` (game).
 - Every header opens with a comment in plain English: what the thing is, how it works and why, and
-  the real-world source of its numbers. Those comments are what the [[Source Map|Source-Map]] quotes.
+  the real-world source of its numbers. Those comments are what the [Source Map](Source-Map) quotes.
 - Rules apart from drawing: simulation classes have no rendering in them so a check can run them.
 - Metres, seconds, kilograms, Y up. Comments say the unit when it isn't obvious.
 - Flags go through `parseOptions` in `game/src/main.cpp` with a `// --flag ARGS  what it does` comment
-  next to the option; that comment becomes the description on [[Command-Line Flags|Command-Line-Flags]].
-- New rebindable actions go in `game/src/ui/Controls.cpp`; they appear on [[Controls]] by themselves.
+  next to the option; that comment becomes the description on [Command-Line Flags](Command-Line-Flags).
+- New rebindable actions go in `game/src/ui/Controls.cpp`; they appear on [Controls](Controls) by themselves.
 
 ## Where to ask
 

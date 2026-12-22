@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every time `main` changes. Edit the code (or the script), not this page._
 
-Redline has **57 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [[Testing and CI|Testing-and-CI]].
+Redline has **58 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [Testing and CI](Testing-and-CI).
 
 Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) or `out/build/unix-release/bin/RedlineMapChecks` (Linux).
 
@@ -35,6 +35,7 @@ Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) 
 | `RedlineIceChecks` | Winter S5: ice on the lake, the harbours and the river (growth, loads, waves, boats, the mesh, grip; walking out, falling through, climbing out). | [IceChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/IceChecks.cpp) |
 | `RedlineInvestigationChecks` | Detectives working his crimes afterwards (living city L5): case files, evidence, heat, sketches, names, warrants, sightings, linked guns, saves, and a street shooting. | [InvestigationChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/InvestigationChecks.cpp) |
 | `RedlineIslandChecks` | The State of Kaskaw's shape: the coast, the keys, barrier islands and lake islands. | [IslandChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/IslandChecks.cpp) |
+| `RedlineLifeChangesChecks` | Lives that move on (living city L12): the city's turnover, the dead staying dead, funerals, leaving town, quitting, the neighbourhood news, saves, and a funeral in the street. | [LifeChangesChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/LifeChangesChecks.cpp) |
 | `RedlineLifeChecks` | The living city (life/): the census of residents and jobs, day plans that follow the hour-by-hour working day, weekends, nights out to closing time, game days, beaches by season, crowds by block and hour, and the people on the street being residents with homes, names and somewhere to be. | [LifeChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/LifeChecks.cpp) |
 | `RedlineLookChecks` | How the picture is developed: the filmic curve matches the old look by default, time-of-day grades stay sane, weather greys/cools/warms the grade. | [LookChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/LookChecks.cpp) |
 | `RedlineMapChecks` | The minimap and the full map: every place on it, land shapes that match the island, GPS routes that stay on the roads, and drawing that stays light. | [MapChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/MapChecks.cpp) |

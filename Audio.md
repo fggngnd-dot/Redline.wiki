@@ -45,4 +45,4 @@ hardware drum machines count as real.
    `assets/sounds/`, and add its credit line to `assets/sounds/CREDITS.md`.
 3. Never commit an API key (the Freesound key stays on the PC it was made for).
 
-See [[Assets and Sourcing|Assets-and-Sourcing]] for the full sourcing rules.
+See [Assets and Sourcing](Assets-and-Sourcing) for the full sourcing rules.

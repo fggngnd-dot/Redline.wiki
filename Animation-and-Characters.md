@@ -35,11 +35,11 @@
 - **Shy Town's people** are built from MakeHuman targets (CC0) with many body shapes, faces, skin tones
   and outfits; crowds get cheaper LODs far away.
 - **Looks are not cosmetic only**: clothes, hair, tattoos and grime change how people and the police
-  read Teo (see [[Teo's Life|Teos-Life]]).
+  read Teo (see [Teo's Life](Teos-Life)).
 
 ## Rules
 
 - Mocap only from properly licensed sources (CMU's database here; licensed clips that may not be
   redistributed are kept out of this public repository).
 - No AI-generated faces, bodies or textures. Faces and skin come from MakeHuman's CC0 data and our own
-  Blender work. See [[Assets and Sourcing|Assets-and-Sourcing]].
+  Blender work. See [Assets and Sourcing](Assets-and-Sourcing).

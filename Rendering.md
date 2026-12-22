@@ -52,7 +52,7 @@ the same data; a feature normally lands in both.
 - **DLSS** (Super Resolution, DLAA, Frame Generation 2x to 4x on RTX 50) and **Reflex** through
   NVIDIA Streamline, when the SDK was downloaded and the card supports it.
 
-More on budgets and measuring on [[Streaming and Performance|Streaming-and-Performance]].
+More on budgets and measuring on [Streaming and Performance](Streaming-and-Performance).
 
 ## Draw flags
 

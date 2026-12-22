@@ -2,10 +2,12 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-22 03:12 UTC** there are **45 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-22 03:36 UTC** there are **44 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#261](https://github.com/fggngnd-dot/Redline/pull/261) | Time travel: one era at a time, 1920s and 1871 Shy Town first look | 2026-12-22 |  |
+| [#260](https://github.com/fggngnd-dot/Redline/pull/260) | Time travel game: Springfield, Missouri, and a working time panel | 2026-12-22 |  |
 | [#259](https://github.com/fggngnd-dot/Redline/pull/259) | Skyscraper dust: jets from every crushed storey and a surge down the streets (S3a) | 2026-12-22 |  |
 | [#257](https://github.com/fggngnd-dot/Redline/pull/257) | Clouds C3 part 1: cirrus layer, softer stratocumulus decks, rounded cumulus | 2026-12-22 |  |
 | [#256](https://github.com/fggngnd-dot/Redline/pull/256) | Time travel game: a time car that jumps, hovers and flies | 2026-12-22 |  |
@@ -17,7 +19,6 @@ As of **2026-12-22 03:12 UTC** there are **45 open pull requests**: features tha
 | [#245](https://github.com/fggngnd-dot/Redline/pull/245) | CI: run Windows on three runners (checks + two halves of the D3D12 frames) | 2026-12-21 |  |
 | [#243](https://github.com/fggngnd-dot/Redline/pull/243) | Sunday night playtest fixes: one hip-hop title song, settings Apply prompt, unbreakable painted windows, no slow motion | 2026-12-21 |  |
 | [#242](https://github.com/fggngnd-dot/Redline/pull/242) | Prop kits PK1-PK10 (less PK8) and the zone layer: roofs, wall lights, back lots, fences, shopfronts, loading bays, farms, billboards, district wealth | 2026-12-21 |  |
-| [#240](https://github.com/fggngnd-dot/Redline/pull/240) | C10: every NPC's clothes move (cloth guides as GPU skin bones) | 2026-12-21 |  |
 | [#239](https://github.com/fggngnd-dot/Redline/pull/239) | Fleet F3: motorbikes and dirt bikes | 2026-12-20 |  |
 | [#238](https://github.com/fggngnd-dot/Redline/pull/238) | Water W1/W2 (FFT detail, depth colour, shore foam, ripples) + Boats B2 (waterjets, three jet skis in Blender) | 2026-12-20 |  |
 | [#237](https://github.com/fggngnd-dot/Redline/pull/237) | Virtual geometry G3: cluster detail levels (LOD DAG) + geometry cache | 2026-12-20 |  |
@@ -34,13 +35,11 @@ As of **2026-12-22 03:12 UTC** there are **45 open pull requests**: features tha
 | [#214](https://github.com/fggngnd-dot/Redline/pull/214) | Pause map: street map, building footprints, 3D view with rising buildings, fog of war | 2026-12-20 |  |
 | [#212](https://github.com/fggngnd-dot/Redline/pull/212) | Saving S1-S6: versioned save sections, slots, autosave, quicksave, stats and 100% data, save pictures | 2026-12-20 |  |
 | [#211](https://github.com/fggngnd-dot/Redline/pull/211) | Asset sourcing audit: no-AI check in CI, credits for our own assets, real voice takes | 2026-12-20 |  |
-| [#210](https://github.com/fggngnd-dot/Redline/pull/210) | Teo and clothes after the Sunday playtest: matte, not oily | 2026-12-20 |  |
 | [#208](https://github.com/fggngnd-dot/Redline/pull/208) | Trees T9-T13: town greenery, farmland, prairie and marsh, terrain detail, footprints and bending plants | 2026-12-20 |  |
 | [#207](https://github.com/fggngnd-dot/Redline/pull/207) | Fighting F4 + F5 + F6: the ground ladder, damage that lasts, gun disarms that are a fight (+ main's fight-check fixes) | 2026-12-20 |  |
 | [#202](https://github.com/fggngnd-dot/Redline/pull/202) | HUD H1-H5: camera hand-off, pop-ups, subtitles, death screen, pause sidebar, weapon grid, workouts | 2026-12-20 |  |
 | [#201](https://github.com/fggngnd-dot/Redline/pull/201) | Audio A9+A10: stealth, fight and car-chase cues, story stingers | 2026-12-20 |  |
 | [#193](https://github.com/fggngnd-dot/Redline/pull/193) | Infra M1: Kessick bascule bridges that open for boats | 2026-12-20 |  |
-| [#191](https://github.com/fggngnd-dot/Redline/pull/191) | C7: Shy Town's people library (40 bodies and faces in refitted real garments) | 2026-12-20 |  |
 | [#190](https://github.com/fggngnd-dot/Redline/pull/190) | Teo's phone P3: the news, Squawk and Flexagram react to what happens | 2026-12-20 |  |
 | [#188](https://github.com/fggngnd-dot/Redline/pull/188) | Interiors I1–I8a: floor plans, furnishing, clutter, businesses, working doors and lifts | 2026-12-20 |  |
 | [#187](https://github.com/fggngnd-dot/Redline/pull/187) | Crowds C1-C2b: game days, nightlife, and inside Prism | 2026-12-20 |  |
