@@ -2,11 +2,11 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-22 16:26 UTC** there are **47 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-22 20:15 UTC** there are **46 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
-| [#291](https://github.com/fggngnd-dot/Redline/pull/291) | Nine vehicles remodelled in full: saloons, pickup, muscle car, bucket truck and three trailers | 2026-12-22 |  |
+| [#291](https://github.com/fggngnd-dot/Redline/pull/291) | Blender vehicles: 41 of the game's own with working equipment, 24 custom cars, and wipers that wipe | 2026-12-22 |  |
 | [#288](https://github.com/fggngnd-dot/Redline/pull/288) | Speed: car re-bend cap (#283) + lake ice settled across threads (#285) | 2026-12-22 |  |
 | [#285](https://github.com/fggngnd-dot/Redline/pull/285) | Lake ice: settle the winter's ice across threads at start-up | 2026-12-22 |  |
 | [#283](https://github.com/fggngnd-dot/Redline/pull/283) | Damaged cars: re-bend each wreck at most every 0.12 s, within 3 ms a frame | 2026-12-22 |  |
@@ -36,7 +36,6 @@ As of **2026-12-22 16:26 UTC** there are **47 open pull requests**: features tha
 | [#217](https://github.com/fggngnd-dot/Redline/pull/217) | Looks LB1-LB4: looks and heat, barbers, tattoo parlours, piercings and jewelry | 2026-12-20 |  |
 | [#216](https://github.com/fggngnd-dot/Redline/pull/216) | Rooms behind every window, and neon all over Shy Town | 2026-12-20 |  |
 | [#215](https://github.com/fggngnd-dot/Redline/pull/215) | Gunplay G1-G6: real bullets, recoil, reloads and jams, 26 modelled guns, flash and brass, real gun sounds | 2026-12-20 |  |
-| [#214](https://github.com/fggngnd-dot/Redline/pull/214) | Pause map: street map, building footprints, 3D view with rising buildings, fog of war | 2026-12-20 |  |
 | [#212](https://github.com/fggngnd-dot/Redline/pull/212) | Saving S1-S6: versioned save sections, slots, autosave, quicksave, stats and 100% data, save pictures | 2026-12-20 |  |
 | [#211](https://github.com/fggngnd-dot/Redline/pull/211) | Asset sourcing audit: no-AI check in CI, credits for our own assets, real voice takes | 2026-12-20 |  |
 | [#208](https://github.com/fggngnd-dot/Redline/pull/208) | Trees T9-T13: town greenery, farmland, prairie and marsh, terrain detail, footprints and bending plants | 2026-12-20 |  |

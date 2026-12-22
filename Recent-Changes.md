@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-22 | [#214](https://github.com/fggngnd-dot/Redline/pull/214) | Pause map: street map, building footprints, 3D view with rising buildings, fog of war |
 | 2026-12-22 | [#273](https://github.com/fggngnd-dot/Redline/pull/273) | 1955 reacts to the time car, and nothing modern goes back with it |
 | 2026-12-22 | [#290](https://github.com/fggngnd-dot/Redline/pull/290) | Springfield's police and ambulance drive 1950s cars |
 | 2026-12-22 | [#284](https://github.com/fggngnd-dot/Redline/pull/284) | Real Springfield shops and glass neon signs for the past |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#165](https://github.com/fggngnd-dot/Redline/pull/165) | Living city L1-L6: residents, their days, memory, reputation, case files and detectives |
 | 2026-12-20 | [#198](https://github.com/fggngnd-dot/Redline/pull/198) | Storm glass: wind breaks windows only across its path |
 | 2026-12-20 | [#185](https://github.com/fggngnd-dot/Redline/pull/185) | Fighting F1-F3: bodies and impact, counters and catches, holds on Teo |
-| 2026-12-20 | [#195](https://github.com/fggngnd-dot/Redline/pull/195) | City services M8: TV news live trucks and the news helicopter |
