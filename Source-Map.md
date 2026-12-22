@@ -4,7 +4,7 @@ _This page is generated from the code by `tools/wiki/build_wiki.py` every time `
 
 Where everything lives, folder by folder, with its size. The engine (`engine/`) is a reusable library with no game code in it; the game (`game/src/`) is built on top of it. See [Engine Overview](Engine-Overview) and [Game Systems](Game-Systems) for what the pieces do.
 
-**270,036 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
+**270,193 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
 
 
 ## Engine
@@ -27,7 +27,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 114 | 59,164 | AmbientScene, AmbientView, Animation, Bench, CarAudio, CarModels, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, CityGlow, ClothSim, Clutter, CrowdMeshes, ... (57 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
+| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 114 | 59,244 | AmbientScene, AmbientView, Animation, Bench, CarAudio, CarModels, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, CityGlow, ClothSim, Clutter, CrowdMeshes, ... (57 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
 | [`game/src/acoustics/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/acoustics) | 2 | 992 | SceneAcoustics | How Kaskaw's sounds reach your ears (audio milestone A1). One per game, made current with makeCurrent(); every positioned sound asks it where it is heard from (redline/Acoustics.h does the physics): *... |
 | [`game/src/activities/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/activities) | 64 | 11,508 | BarCornhole, BarDarts, BarDice, BarDiceView, BarShuffle, Batting, BattingCage, CageView, Chess, ChessView, Cornhole, CornholeView, Darts, DartsView, ... (32 in all) | Bags at the beer garden (gigs J8): Teo against a regular on one of the lanes (PlaceDesign's SpotKind::Cornhole), singles, to 21, for money. * Walk up to the near board: E to play, W/S the stake, E to... |
 | [`game/src/bikes/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/bikes) | 7 | 3,781 | BikeAudio, BikeMeshes, Bikes | What bikes sound like (fleet F1), all cut from real recordings (assets/sounds/CREDITS.md): * the player's bike: the freewheel ticking while coasting, the chain and hub under the pedals, tyres and wind... |
@@ -63,7 +63,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`game/src/programs/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/programs) | 2 | 8 | RedlineSandbox, RedlineTimeTravel |  |
 | [`game/src/radio/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/radio) | 6 | 1,829 | GameRadio, RadioVoice, Station | Redline's radio in play (radio R1): every station's clock running, your car's radio, and the radios out in the world. * Car radio: each car remembers its station (a new car comes on to its owner's fav... |
 | [`game/src/roads/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/roads) | 7 | 2,832 | LandRouter, RoadMeshes, RoadNetwork | Finding a way for a road over the land as it lies (R2.5): no cutting into the hills. A search over a grid of the island's natural ground in which every step keeps within the road's grade and the groun... |
-| [`game/src/services/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/services) | 29 | 10,212 | AirSupport, DispatchRadio, HelicopterModel, K9, Places, PursuitTactics, RadioEditor, RadioScript, ServiceView, Services, Stations, TrafficLaw, TrafficStopView, Wanted | The police helicopter, Air One. Shy Town P.D. has exactly one: it lives on the pad behind the 1st District station, takes a while to spool up, flies the whole way, and goes home for fuel. From three s... |
+| [`game/src/services/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/services) | 29 | 10,289 | AirSupport, DispatchRadio, HelicopterModel, K9, Places, PursuitTactics, RadioEditor, RadioScript, ServiceView, Services, Stations, TrafficLaw, TrafficStopView, Wanted | The police helicopter, Air One. Shy Town P.D. has exactly one: it lives on the pad behind the 1st District station, takes a while to spool up, flies the whole way, and goes home for fuel. From three s... |
 | [`game/src/springfield/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/springfield) | 12 | 3,826 | HouseSurfaces, Houses, ShopSigns, Springfield, Square, StreetDressing | The skins of Springfield's houses, painted in code at startup (no photos): clapboard, painted trim, asbestos-cement siding shingles, asphalt roof tabs, the Ozarks' sandstone-slab "giraffe rock" with i... |
 | [`game/src/stealth/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/stealth) | 6 | 1,343 | Stealth, StealthPoses, StealthView | Being seen, or not. Everyone with eyes (people in the street, police officers, security cameras) has a detection meter for the player that fills gradually while they can see you doing something worth... |
 | [`game/src/story/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/story) | 12 | 5,182 | MissionScript, MissionView, MissionVoice, Missions, SaveGame, StoryState | Missions as data: the .mission files in assets/missions, read when the game starts (and again from the dev menu, so a writer can change one and replay it without rebuilding). Story missions, side jobs... |
@@ -82,7 +82,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 65 | 33,915 | AcousticsChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ColdChecks, ... (65 in all) |  |
+| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 65 | 33,941 | AcousticsChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ColdChecks, ... (65 in all) |  |
 
 ## Tools
 
@@ -96,7 +96,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`tools/cars/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/cars) | 1 | 2,823 | build_car |  |
 | [`tools/cars/aeon/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/cars/aeon) | 14 | 2,942 | build_time_car, cabin, check_pack, detail, hover, kit, lower, packview, panel, power, render, shell, wheels |  |
 | [`tools/cars/designs/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/cars/designs) | 9 | 0 |  |  |
-| [`tools/cars/period/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/cars/period) | 6 | 2,018 | body, build_period_car, details, models, picture, shapes |  |
+| [`tools/cars/period/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/cars/period) | 7 | 2,173 | body, build_period_car, details, models, picture, service, shapes |  |
 | [`tools/cars/styles/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/cars/styles) | 9 | 0 |  |  |
 | [`tools/characters/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/characters) | 8 | 3,608 | build_character, build_face, build_groom, build_people, build_tattoos, build_wardrobe |  |
 | [`tools/characters/period/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/characters/period) | 6 | 2,610 | build_period_clothes, cloth, fabric, form, garments, picture |  |
