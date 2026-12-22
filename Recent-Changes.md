@@ -6,6 +6,9 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-22 | [#284](https://github.com/fggngnd-dot/Redline/pull/284) | Real Springfield shops and glass neon signs for the past |
+| 2026-12-22 | [#184](https://github.com/fggngnd-dot/Redline/pull/184) | Radio R1-R6a: station engine, 81 songs, news engine, traffic radios (no AI voices) |
+| 2026-12-22 | [#286](https://github.com/fggngnd-dot/Redline/pull/286) | The car radio plays the year you land in |
 | 2026-12-22 | [#287](https://github.com/fggngnd-dot/Redline/pull/287) | Fix a crash after a world swap; HUD date follows the season calendar |
 | 2026-12-22 | [#282](https://github.com/fggngnd-dot/Redline/pull/282) | Letter every sign in one font (Oswald), set in one place |
 | 2026-12-22 | [#281](https://github.com/fggngnd-dot/Redline/pull/281) | DLSS: treat Streamline's out-of-VRAM warning as a warning |
@@ -63,6 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#195](https://github.com/fggngnd-dot/Redline/pull/195) | City services M8: TV news live trucks and the news helicopter |
 | 2026-12-20 | [#189](https://github.com/fggngnd-dot/Redline/pull/189) | Audio A7+A8: score cues beyond Heat, smooth hand-overs, tuned players |
 | 2026-12-20 | [#178](https://github.com/fggngnd-dot/Redline/pull/178) | Coast plants: mangroves, pitch pine, salt-pruned cedar, dunes, marsh |
-| 2026-12-20 | [#192](https://github.com/fggngnd-dot/Redline/pull/192) | Wildlife W1: real fur, wet eyes and noses |
-| 2026-12-20 | [#194](https://github.com/fggngnd-dot/Redline/pull/194) | Destruction M7: bridges and the El come down |
-| 2026-12-20 | [#179](https://github.com/fggngnd-dot/Redline/pull/179) | Crash reports, minidumps, GPU DRED breadcrumbs, log file — P6 |

@@ -2,16 +2,14 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-22 15:20 UTC** there are **52 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-22 15:55 UTC** there are **49 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
 | [#291](https://github.com/fggngnd-dot/Redline/pull/291) | Nine vehicles remodelled in full: saloons, pickup, muscle car, bucket truck and three trailers | 2026-12-22 |  |
 | [#290](https://github.com/fggngnd-dot/Redline/pull/290) | Springfield's police and ambulance drive 1950s cars | 2026-12-22 |  |
 | [#288](https://github.com/fggngnd-dot/Redline/pull/288) | Speed: car re-bend cap (#283) + lake ice settled across threads (#285) | 2026-12-22 |  |
-| [#286](https://github.com/fggngnd-dot/Redline/pull/286) | The car radio plays the year you land in | 2026-12-22 |  |
 | [#285](https://github.com/fggngnd-dot/Redline/pull/285) | Lake ice: settle the winter's ice across threads at start-up | 2026-12-22 |  |
-| [#284](https://github.com/fggngnd-dot/Redline/pull/284) | Real Springfield shops and glass neon signs for the past | 2026-12-22 |  |
 | [#283](https://github.com/fggngnd-dot/Redline/pull/283) | Damaged cars: re-bend each wreck at most every 0.12 s, within 3 ms a frame | 2026-12-22 |  |
 | [#280](https://github.com/fggngnd-dot/Redline/pull/280) | Speed fixes from the playtests: loading screen, people pile-up, boat traffic, blood pools | 2026-12-22 |  |
 | [#277](https://github.com/fggngnd-dot/Redline/pull/277) | What you change in 1955 is there in 2026: a saved sign, an oak, a parking lot, and a newspaper | 2026-12-22 |  |
@@ -52,7 +50,6 @@ As of **2026-12-22 15:20 UTC** there are **52 open pull requests**: features tha
 | [#188](https://github.com/fggngnd-dot/Redline/pull/188) | Interiors I1–I8a: floor plans, furnishing, clutter, businesses, working doors and lifts | 2026-12-20 |  |
 | [#187](https://github.com/fggngnd-dot/Redline/pull/187) | Crowds C1-C2b: game days, nightlife, and inside Prism | 2026-12-20 |  |
 | [#186](https://github.com/fggngnd-dot/Redline/pull/186) | Map shape M7b + M8 + M9: harbour boats, a vast Neverglades with the Thousand-ish Islands, Kaskaw International hub | 2026-12-20 |  |
-| [#184](https://github.com/fggngnd-dot/Redline/pull/184) | Radio R1-R6a: station engine, 81 songs, news engine, traffic radios (no AI voices) | 2026-12-20 |  |
 | [#180](https://github.com/fggngnd-dot/Redline/pull/180) | Storm damage SD1-SD4 and dynamic wetness W5 | 2026-12-20 |  |
 | [#174](https://github.com/fggngnd-dot/Redline/pull/174) | Claude/water main breaks | 2026-12-20 |  |
 | [#169](https://github.com/fggngnd-dot/Redline/pull/169) | News crews: KSHY-7 Eyewitless News goes live at big scenes, and Sky 7… | 2026-12-20 |  |
