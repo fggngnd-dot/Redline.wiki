@@ -2,13 +2,14 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-22 02:30 UTC** there are **44 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-22 03:12 UTC** there are **45 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#259](https://github.com/fggngnd-dot/Redline/pull/259) | Skyscraper dust: jets from every crushed storey and a surge down the streets (S3a) | 2026-12-22 |  |
+| [#257](https://github.com/fggngnd-dot/Redline/pull/257) | Clouds C3 part 1: cirrus layer, softer stratocumulus decks, rounded cumulus | 2026-12-22 |  |
 | [#256](https://github.com/fggngnd-dot/Redline/pull/256) | Time travel game: a time car that jumps, hovers and flies | 2026-12-22 |  |
 | [#255](https://github.com/fggngnd-dot/Redline/pull/255) | Build: inline fully in MSVC RelWithDebInfo (/Ob1 to /Ob2) | 2026-12-22 |  |
-| [#254](https://github.com/fggngnd-dot/Redline/pull/254) | Living city L12: lives that move on (deaths stick, funerals, turnover, leaving town) | 2026-12-21 |  |
 | [#253](https://github.com/fggngnd-dot/Redline/pull/253) | HF1: expression wrinkles, blood flow and light through thin skin | 2026-12-21 |  |
 | [#251](https://github.com/fggngnd-dot/Redline/pull/251) | Unreal 5.9 U1 local exposure + U6 calibrated look (PBR range view, real light fixtures, sky glow grid, film curve) | 2026-12-21 |  |
 | [#248](https://github.com/fggngnd-dot/Redline/pull/248) | Bring vvslov's Heroine into Redline, fix lips, dress the crowd by lifestyle | 2026-12-21 |  |

@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every time `main` changes. Edit the code (or the script), not this page._
 
-`RedlineSandbox` takes **307 flags**. Most exist so a scene can be set up and photographed or tested without touching the keyboard: the README shots job, the Windows CI frames and the `tools/windows/*.bat` shortcuts are all built from them. In Visual Studio, add them under *Debug and Launch Settings* (`"args": [ ... ]`); from a terminal, put them after `RedlineSandbox.exe`.
+`RedlineSandbox` takes **309 flags**. Most exist so a scene can be set up and photographed or tested without touching the keyboard: the README shots job, the Windows CI frames and the `tools/windows/*.bat` shortcuts are all built from them. In Visual Studio, add them under *Debug and Launch Settings* (`"args": [ ... ]`); from a terminal, put them after `RedlineSandbox.exe`.
 
 Handy ones: `--frames N` (quit after N frames), `--pause-at N`, `--screenshot-at N file.bmp`, `--camera X Y Z YAW PITCH` with `--fly-at N` (yaw 0 = north / -Z, 90 = east / +X), `--time 0-3` (noon, golden hour, dusk, night), `--wet`, `--opengl` / `--d3d12`, `--skip-menu`, `--place N`, `--wanted N`.
 
@@ -10,313 +10,315 @@ The "Args" column is how many values follow the flag. The description is the com
 
 | Flag | Args | What it does | Code |
 | --- | --- | --- | --- |
-| `--acoustics-demo` |  | --acoustics-demo FILE.wav  write the 3D sound demo (siren passing, steps circling, a shot behind a wall), then quit | [main.cpp:1163](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1163) |
-| `--acoustics-demo-phones` |  | --acoustics-demo-phones FILE.wav  the same through the headphone head model | [main.cpp:1163](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1163) |
-| `--aim` |  | --aim                      hold the aim button | [main.cpp:1192](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1192) |
-| `--air` | 1 | --air F                    at frame F the police helicopter is overhead (with --wanted 3 or more it stays) | [main.cpp:1584](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1584) |
-| `--air-cam` | 3 | --air-cam D A H            film it from D metres, A degrees off its nose, H metres above it | [main.cpp:1586](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1586) |
-| `--animal-cam` | 4 |  | [main.cpp:1520](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1520) |
-| `--animals` | 1 | --animals D                frame 1: every species posing in rows D m ahead (screenshots) | [main.cpp:1633](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1633) |
-| `--animals-page` | 1 | --animals-page N           with --animals: one row only (0 small, 1 woods/hills, 2 big game, 3 exotic hunters, 4 exotic giants) | [main.cpp:1635](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1635) |
-| `--army-air` | 1 | --army-air F               at frame F the National Guard's gunship is overhead (--air-cam films it instead) | [main.cpp:1212](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1212) |
-| `--army-roadblock` | 2 | --army-roadblock F N       at frame F a Guard roadblock stands N junctions ahead (--roadblock-cam films it) | [main.cpp:1214](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1214) |
-| `--audio-demo` | 1 | --audio-demo FILE.wav      write every engine, a tyre slide and a crash to a WAV file, then quit | [main.cpp:1161](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1161) |
-| `--aurora` | 1 | --aurora A / --clouds C    force the northern lights (0..1) / cloud cover (0 clear .. 1 overcast) | [main.cpp:1151](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1151) |
-| `--autopilot` | 1 | --autopilot S              fly straight ahead at S metres per second | [main.cpp:954](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L954) |
-| `--bags-demo` | 1 | --bags-demo F: at frame F, a game of bags at the beer garden (Teo to toss) | [main.cpp:1276](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1276) |
-| `--bags-toss` | 1 | --bags-toss F: Teo's swing held for frames [F-48, F) (let go at the top) | [main.cpp:1278](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1278) |
-| `--bar-dice-demo` | 1 | --bar-dice-demo F: at frame F, bar dice with the bartender (Teo's second shake to come) | [main.cpp:1280](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1280) |
-| `--bench` | 1 | Benchmark runs (--bench FILE): after the warm-up, records every frame's | [main.cpp:1041](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1041) |
-| `--bench-flythrough` |  | --bench-flythrough         ... over the dev menu's 40 s fly-through of Shy Town, then quit | [main.cpp:1108](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1108) |
-| `--bench-label` | 1 | --bench-label TEXT         ... naming the scene in the report | [main.cpp:1110](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1110) |
-| `--bike` |  | A bike of this model on the ground just ahead of the player, ready to ride (--bike MODEL). | [main.cpp:1407](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1407) |
-| `--bike-cam` | 4 | --bike-cam F dist angle height: from frame F, a screenshot camera on the player's bike | [main.cpp:1415](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1415) |
-| `--bike-hop-at` | 1 | --bike-hop-at N: bunny hop at frame N | [main.cpp:1420](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1420) |
-| `--bike-lean` | 1 | --bike-lean F: hold the rider's weight back (-) or forward (+) | [main.cpp:1413](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1413) |
-| `--birds` | 3 | --birds K N D              frame 1: a flock of N birds of kind K (0..19) landed D m ahead | [main.cpp:1640](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1640) |
-| `--blackout` | 1 | --blackout N               at frame 3, substation N trips (its district goes dark; a crew comes to fix it) | [main.cpp:1624](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1624) |
-| `--blast-ahead` | 1 | metres in front of Teo the B key's blast goes off (--blast-ahead) | [main.cpp:995](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L995) |
-| `--blast-at` | 1 | set: the B-key / --blast-at blast goes off here (x, z on the ground), not in front of Teo (--blast-spot X Z) | [main.cpp:986](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L986) |
-| `--blast-spot` | 2 | set: the B-key / --blast-at blast goes off here (x, z on the ground), not in front of Teo (--blast-spot X Z) | [main.cpp:992](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L992) |
-| `--blow` | 1 | --blow N                   at frame 3, substation N's transformers blow up (fire, longer repair) | [main.cpp:1626](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1626) |
-| `--boat` |  | A boat of this model in open water just off the end of Navel Pier, heading out (--boat MODEL), | [main.cpp:1422](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1422) |
-| `--boat-holes` | 1 | --boat-holes N             with --boat: N rifle rounds fired down through its cockpit at the start | [main.cpp:1403](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1403) |
-| `--body` | 1 | --body "drunk 6;break leg": body dev commands at frame 2 | [main.cpp:1311](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1311) |
-| `--body-panel` |  | --body-panel: the body / pocket panel open | [main.cpp:1317](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1317) |
-| `--bounty-board` | 1 | --bounty-board N           opens Brandt Bail Bonds' board of skip files at frame N (gigs/Bounty.h) | [main.cpp:1332](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1332) |
-| `--bounty-take` | 1 | --bounty-take N            takes the picked skip file at frame N (the hunt starts) | [main.cpp:1334](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1334) |
-| `--brake-at` | 1 | --brake-at N               stamp on the brakes from frame N | [main.cpp:1027](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1027) |
-| `--build-speed` | 1 | --build-speed S: construction work S times faster | [main.cpp:1467](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1467) |
-| `--cage-demo` | 2 | --cage-demo F C: at frame F, batting in cage C (0-4: 40-75 mph) | [main.cpp:1263](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1263) |
-| `--cage-swing` | 1 | --cage-swing F: swing at frame F | [main.cpp:1266](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1266) |
-| `--camera` | 5 | --camera x y z yaw pitch   start the camera here | [main.cpp:947](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L947) |
-| `--car-age` | 1 | --car-age N                ... that worn (0 showroom .. 3 rust bucket) | [main.cpp:1011](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1011) |
-| `--car-dirt` | 1 | --car-dirt F               ... that dirty (0 just washed .. 1 filthy) | [main.cpp:1013](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1013) |
-| `--car-fire-at` | 1 | --car-fire-at N            set the nearest car on fire at frame N (the fire department comes) | [main.cpp:1553](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1553) |
-| `--carry` |  | --carry                    start carrying a black duffel bag (as after a bank job) | [main.cpp:1610](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1610) |
-| `--charge` | 1 | > 0: that blast is a high-explosive charge of this many kg TNT (--charge KG) | [main.cpp:988](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L988) |
-| `--chess-demo` | 1 | --chess-demo: sits Teo down at the nearest table, a few moves in, a piece in hand. | [main.cpp:1274](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1274) |
-| `--choose` | 1 | --choose N                 answer mission choices with option N (0: wait at the choice, for screenshots) | [main.cpp:1307](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1307) |
-| `--city-cam` | 5 | --city-cam F WHO D A H     from frame F, a screenshot camera on the newest city crew: WHO 0 its truck, 1 its | [main.cpp:1473](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1473) |
-| `--city-crew` | 2 | --city-crew K N            at frame N send a city crew to where you stand: 0 garbage truck, 1 street sweeper, | [main.cpp:1501](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1501) |
-| `--clock` | 1 | --clock S                  start the traffic lights' clock at S seconds | [main.cpp:1614](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1614) |
-| `--clouds` | 1 | --aurora A / --clouds C    force the northern lights (0..1) / cloud cover (0 clear .. 1 overcast) | [main.cpp:1153](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1153) |
-| `--cold` | 1 | --cold C                   push the temperature C degrees (negative: a cold snap) | [main.cpp:1453](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1453) |
-| `--collection` | 1 | --collection N: the first N of The Collection count as found (screenshots, testing) | [main.cpp:1604](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1604) |
-| `--cpu-skinning` |  | --cpu-skinning             bend people's bodies on the CPU instead of the GPU (to compare) | [main.cpp:1045](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1045) |
-| `--crash-demo` | 1 | --crash-demo N             crash test scene by the start: at frame N, cars hit a concrete barrier, each | [main.cpp:1157](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1157) |
-| `--crash-test` | 1 | --crash-test segv\|abort\|throw\|divide\|stack: crash on purpose at frame 3 | [main.cpp:1087](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1087) |
-| `--crater` | 4 | --crater FRAME X Z KG: a high-explosive charge on the ground there (for crater shots) | [main.cpp:1220](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1220) |
-| `--crater-stage` | 1 | --crater-stage S: then the city's response at once (0 open, 1 coned, 2 plated, 3 patched) | [main.cpp:1228](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1228) |
-| `--crime-scene` | 1 | --crime-scene F            at frame F a shooting 2 m ahead of Teo, gone quiet: tape, evidence tents, detectives | [main.cpp:1186](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1186) |
-| `--crouch` |  | --crouch                   start crouched (sneaking) | [main.cpp:1628](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1628) |
-| `--d3d12` |  | --opengl / --d3d12         pick the renderer (default: Direct3D 12 on Windows) | [main.cpp:958](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L958) |
-| `--darts-demo` | 1 | --darts-demo F: at frame F, a leg of 301 at the nearest board (Teo to throw) | [main.cpp:1256](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1256) |
-| `--darts-throw` | 1 | --darts-throw F: Teo throws at frames F, F+60, F+120 | [main.cpp:1288](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1288) |
-| `--date` | 1 | --date MM-DD               a fixed date instead (winter S1), e.g. --date 01-20 | [main.cpp:1436](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1436) |
-| `--demolish` | 1 | --demolish FRAME: bring down the nearest breakable building | [main.cpp:1134](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1134) |
-| `--dev-test` | 2 | --dev-test LABEL FRAME: press a dev menu button (screenshots) | [main.cpp:1680](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1680) |
-| `--dice` | 2 | Dev menu, --dice and tests: a game near the player (0 = nowhere for one); somebody shouts "cops!". | [main.cpp:1479](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1479) |
-| `--dice-cam` | 3 | --dice-cam D A H           with --dice: the camera D m from the pit, A degrees round from the street, H m up | [main.cpp:1497](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1497) |
-| `--dlss` | 1 | --dlss off\|dlaa\|quality\|balanced\|performance\|ultra (or 0-5); -1 = the setting | [main.cpp:1093](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1093) |
-| `--dof` | 2 | --dof F A                  depth of field focused at F metres, aperture A (blur pixels at 1080p) | [main.cpp:1105](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1105) |
-| `--doors-open` | 1 | --doors-open F             ... with its doors held open F (0..1) | [main.cpp:1009](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1009) |
-| `--drive` | 1 | --drive M                  start at the wheel of car model M (0-7) on the road by the start | [main.cpp:1007](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1007) |
-| `--dummies` |  | --dummies                  stand a row of range dummies ahead at the start | [main.cpp:1210](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1210) |
-| `--emote` | 2 | --emote E FRAME            Teo starts emote E (motion/Emotes.h order) at FRAME | [main.cpp:1358](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1358) |
-| `--encounter` | 2 | Dev menu, --encounter and the checks: one near Teo now (0 if there was nobody to stage it with). | [main.cpp:1482](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1482) |
-| `--encounter-cam` | 2 | breakdown, foot_chase), whatever the hour; --encounter-cam D H frames it | [main.cpp:1485](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1485) |
-| `--enter-at` | 1 | --enter-at N               press F at frame N (get into the nearest car / out) | [main.cpp:1035](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1035) |
-| `--export-car-designs` | 1 | RedlineSandbox --export-car-designs DIR writes them. | [main.cpp:1687](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1687) |
-| `--facade-blast` | 2 | --facade-blast FRAME KG: a car bomb at the kerb by the nearest tall building (camera put across the street) | [main.cpp:1225](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1225) |
-| `--face` | 1 | --face MOOD                hold Teo's face in a mood (pain, anger, fear, effort, talk, out; screenshots of C3) | [main.cpp:1504](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1504) |
-| `--fall` | 1 | --fall H                   start on foot H metres up in the air (tests hard landings) | [main.cpp:997](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L997) |
-| `--fell-trees` | 1 | --fell-trees FRAME         bring down ~14 trees 45 m ahead of the view at FRAME (they fall for real, across the view) | [main.cpp:1696](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1696) |
-| `--felony-stop` | 1 | --felony-stop F            the same, but the car comes back stolen (a high-risk stop) | [main.cpp:1597](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1597) |
-| `--fight-demo` | 2 |  | [main.cpp:1196](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1196) |
-| `--fight-style` | 1 |  | [main.cpp:1199](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1199) |
-| `--fire-at` | 1 | --fire-at N --fire-for M   pull the trigger at frame N, holding it for M frames (default 1) | [main.cpp:1194](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1194) |
-| `--fire-for` | 1 | --fire-at N --fire-for M   pull the trigger at frame N, holding it for M frames (default 1) | [main.cpp:1208](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1208) |
-| `--fire-speed` | 1 | --fire-speed S: building fires grow S times faster (screenshots) | [main.cpp:1149](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1149) |
-| `--fireworks` | 1 | --fireworks S: start a lakefront show now, S seconds already under way (S12) | [main.cpp:1710](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1710) |
-| `--fly` |  | --fly                      start with the fly camera instead of on foot | [main.cpp:977](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L977) |
-| `--fly-at` | 1 | --fly-at N                 test runs: switch to the fly camera (placed by --camera) at frame N | [main.cpp:1037](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1037) |
-| `--frame-gen` | 1 | --frame-gen 1-4 (frames shown per rendered one; 1 = off); -1 = the setting | [main.cpp:1089](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1089) |
-| `--frames` | 1 | --frames N                 quit after N frames | [main.cpp:950](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L950) |
-| `--fresh` |  | --fresh: don't load the saved game | [main.cpp:1296](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1296) |
-| `--frost` | 1 | --frost F (0..1 hoar frost, for screenshots) | [main.cpp:1439](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1439) |
-| `--gear` | 1 | Equipment (gear/): --gear-all owns everything; --gear KEY puts it in his hands (or on him) at | [main.cpp:1534](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1534) |
-| `--gear-all` |  | every item and every mask (dev menu, --gear-all) | [main.cpp:1532](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1532) |
-| `--gear-at` | 1 | --gear-at F (default 2); --gear-raise F holds the right mouse from F (binoculars/camera up, | [main.cpp:1537](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1537) |
-| `--gear-look` | 2 | --gear-look YAW PITCH: the follow camera from --gear-at (screenshots) | [main.cpp:1546](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1546) |
-| `--gear-mask` | 1 | --gear-mask K wears mask K (0 balaclava, 1 hockey, 2 bandana, 3 clown). | [main.cpp:1550](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1550) |
-| `--gear-raise` | 1 | --gear-at F (default 2); --gear-raise F holds the right mouse from F (binoculars/camera up, | [main.cpp:1539](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1539) |
-| `--gear-use` | 1 | flashlight pointed); --gear-use F clicks it once; --gear-wheel F holds the gear wheel open; | [main.cpp:1541](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1541) |
-| `--gear-wheel` | 1 | screenshots (--gear-wheel): as if J were held | [main.cpp:1543](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1543) |
-| `--gig` | 1 | --gig APP                  goes online in a gig app at frame 2 (doordosh\|amazoom\|lyfted\|all); an offer pings soon after | [main.cpp:1328](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1328) |
-| `--gig-accept` | 1 | --gig-accept N             accepts the offer showing at frame N (the run starts) | [main.cpp:1330](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1330) |
-| `--go` | 2 | --go X Z                   put the player on foot at X Z (world metres) at frame 2 | [main.cpp:1469](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1469) |
-| `--golf-demo` | 2 | --golf-demo H: on the tee of hole H (1-9), lined up. | [main.cpp:1258](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1258) |
-| `--golf-putt` | 1 | --golf-putt F: let go of the putter at frame F (held from F-50: ~70% on the meter) | [main.cpp:1261](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1261) |
-| `--gore` | 1 | Full; the settings menu (and --gore off\|reduced\|full) can turn it down. | [main.cpp:1557](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1557) |
-| `--gore-cam` | 4 | --gore-cam F D A H         from frame F, frame the --gore-demo scene from D m away, A degrees round from | [main.cpp:1566](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1566) |
-| `--gore-demo` | 2 | Staged wounds for screenshots and the headless checks (--gore-demo N F): | [main.cpp:1561](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1561) |
-| `--gore-focus` | 1 | --gore-focus N             with --gore-cam: frame the demo's Nth person (0..) instead of the middle | [main.cpp:1564](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1564) |
-| `--grab-at` |  |  | [main.cpp:1201](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1201) |
-| `--green-river` | 1 | --green-river G (0..1: the St. Patrick's dye in the river, S12 screenshots) | [main.cpp:1708](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1708) |
-| `--greet-at` | 1 | --greet-at N: say hello to the person in front at frame N (screenshots) | [main.cpp:1689](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1689) |
-| `--grime` | 1 | --grime S / --no-grime     weathering strength on walls and pavement (1 = normal) | [main.cpp:1103](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1103) |
-| `--grime-look` | 1 | --grime-look L             Teo soaked, sweaty, dirty or bloodied at once: wet, rain, sweat, dirt, mud, blood, beaten, all | [main.cpp:1508](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1508) |
-| `--guard-at` | 2 |  | [main.cpp:1202](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1202) |
-| `--gun-audio-demo` | 1 | --gun-audio-demo FILE.wav  write every gun, reload and impact sound to a WAV file, then quit | [main.cpp:1176](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1176) |
-| `--handbrake-at` | 1 | --handbrake-at N           pull the handbrake from frame N for a second | [main.cpp:1033](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1033) |
-| `--herd` | 3 | --herd S N D               frame 1: a group of N of species S (0 deer, 1 elk, 2 wolf, 3 coyote, 4 bear, | [main.cpp:1644](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1644) |
-| `--hero-collapse` | 1 | Dev menu / --hero-collapse: bring down the nearest hero within `reach` m (falling toward the player). Its name or empty. | [main.cpp:1463](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1463) |
-| `--hero-skip` | 1 | --hero-skip S: ... and run it S seconds on at once | [main.cpp:1465](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1465) |
-| `--hold-e-from` | 1 | --press-e-at N             press E at frame N (hold it with --hold-e-from N) | [main.cpp:1655](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1655) |
-| `--hour` | 1 | --hour H                   the hour (0-24) people live by (default: from the time of day) | [main.cpp:1381](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1381) |
-| `--house-fire` | 1 | Dev menu / --house-fire: a fire in the nearest breakable building's | [main.cpp:1147](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1147) |
-| `--hud-demo` |  | --hud-demo                 the HUD's test pattern: police glow behind you, a caller to your right, | [main.cpp:1246](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1246) |
-| `--hydrants` | 1 | Dev/--hydrants: opens every hydrant within `radius` m for `hours`. | [main.cpp:1704](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1704) |
-| `--ice` | 1 | --ice CM                   CM centimetres of ice on the sheltered lake shore, harbours and river | [main.cpp:1451](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1451) |
-| `--ice-run` | 1 | --ice-run M (spring S9: the rivers broken up, floes M thick, jams at the mouths) | [main.cpp:1449](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1449) |
-| `--injure-at` | 1 | --injure-at N              at frame N the nearest person collapses, hurt (an ambulance comes) | [main.cpp:1555](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1555) |
-| `--kart-demo` | 2 | --kart-demo F S: at frame F, a race at Lead Foot Raceway S seconds in (0: on the grid) | [main.cpp:1271](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1271) |
-| `--kick-at` |  |  | [main.cpp:1201](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1201) |
-| `--knock-props` | 1 | knocks over the street furniture round Teo as a car would (dev, --knock-props) | [main.cpp:990](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L990) |
-| `--land-at` | 1 | --land-at N: leave the fly camera at frame N (as if V was pressed) | [main.cpp:1039](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1039) |
-| `--leaves` | 1 | --leaves L (0..1 fallen leaves on the ground, autumn S11 screenshots) | [main.cpp:1706](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1706) |
-| `--legend` | 2 | --legend I D               frame 1: legendary animal I (0 Old Ironjaw, 1 the Kessick Ghost) D m ahead | [main.cpp:1648](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1648) |
-| `--licence` |  | --licence                  start with a hunting licence | [main.cpp:1660](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1660) |
-| `--lineup` | 1 | Screenshot helper (--lineup): the given looks standing in a row in | [main.cpp:1121](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1121) |
-| `--lineup-grips` | 1 | lineupGrips >= 0 (--lineup-grips G): their forearms raised in front of | [main.cpp:1132](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1132) |
-| `--look-at-animal` |  | --look-at-animal           keep the on-foot camera turned toward the nearest animal (screenshots) | [main.cpp:1664](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1664) |
-| `--loot-demo` | 1 | --loot-demo N              at frame N, a spread of valuables (gems, bullion, coins, jewelry, cash, papers) on the ground | [main.cpp:1493](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1493) |
-| `--loot-demo-kind` | 1 | in front of Teo, settling under the loot physics; --loot-demo-kind ID puts down one kind only | [main.cpp:1495](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1495) |
-| `--map-at` | 1 | --map-at N                 open the full map at frame N | [main.cpp:1236](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1236) |
-| `--map-cursor` | 2 | --map-cursor X Y           the map's cursor at these screen pixels (screenshots) | [main.cpp:1242](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1242) |
-| `--map-view` | 3 | --map-view X Z PX          with --map-at: centre the map on world X Z at PX pixels per metre | [main.cpp:1238](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1238) |
-| `--meltdown` | 1 | --meltdown FRAME: Unit 0 at Kaskaw Point loses offsite power | [main.cpp:1136](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1136) |
-| `--meltdown-skip` | 1 | --meltdown-skip S: at --meltdown, run the reactor S of its seconds ahead at once | [main.cpp:1138](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1138) |
-| `--meltdown-speed` | 1 | --meltdown-speed S: how much faster than real the reactor runs | [main.cpp:1140](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1140) |
-| `--memorial` | 1 | --memorial F               at frame F a street memorial 2.5 m ahead of Teo (candles, flowers, balloons) and a vigil | [main.cpp:1188](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1188) |
-| `--menu` | 1 | --menu SCREEN              screenshots of the front end: intro, title, main, settings, pause, credits, dev | [main.cpp:1668](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1668) |
-| `--menu-audio-demo` | 1 | --menu-audio-demo FILE.wav write the logo sting and a minute of the menu theme to a WAV file, then quit | [main.cpp:1676](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1676) |
-| `--menu-row` | 1 | --menu-row N               with --menu: move the selection down N rows | [main.cpp:1672](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1672) |
-| `--menu-time` | 1 | --menu-time S              with --menu intro: start the intro S seconds in | [main.cpp:1674](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1674) |
-| `--minimap-3d` |  | --minimap-3d               start with the minimap's 3D buildings on | [main.cpp:1248](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1248) |
-| `--mission` | 1 | --mission ID               start a mission at frame 2 (e.g. out); --new-story: the story from the beginning | [main.cpp:1298](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1298) |
-| `--mission-autoplay` |  | --mission-autoplay         play the mission like a very fast player (teleports to each objective) | [main.cpp:1305](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1305) |
-| `--month` | 1 | --month M                  the month the weather plays to, 1..12 (default: the season setting; | [main.cpp:1434](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1434) |
-| `--motion-blur` | 1 | --motion-blur S            motion blur strength (0 off; default: the setting) | [main.cpp:1071](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1071) |
-| `--mud` | 1 | --mud M (0..1 spring mud season on unpaved ground, for screenshots) | [main.cpp:1443](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1443) |
-| `--music-demo` | 1 | --music-demo FILE.wav  audio A4/A8: the score following a scripted day (exploring, stealth, a fist fight, car and foot chases, a gunfight, wasted, night and storm exploring) | [main.cpp:1165](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1165) |
-| `--mute` |  | --mute                     no sound | [main.cpp:1159](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1159) |
-| `--needle-at` | 1 | --needle-at N: needle them instead | [main.cpp:1691](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1691) |
-| `--neon-demo` |  | A wall of neon signs to show off the neon tech (--neon-demo, dev menu WORLD > | [main.cpp:1063](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1063) |
-| `--new-story` |  | --mission ID               start a mission at frame 2 (e.g. out); --new-story: the story from the beginning | [main.cpp:1300](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1300) |
-| `--no-anim-lod` |  | --no-anim-lod              work out every person's pose every step, however far away | [main.cpp:1047](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1047) |
-| `--no-auto-exposure` |  | --no-auto-exposure         fixed exposure per time of day (no eye adaptation) | [main.cpp:1067](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1067) |
-| `--no-bike-docks` |  | --no-bike-docks | [main.cpp:1411](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1411) |
-| `--no-boat-traffic` |  | --no-boat-traffic          no boats out on the lake round the player | [main.cpp:1405](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1405) |
-| `--no-clusters` |  | --no-clusters              draw every mesh whole: no per-cluster culling (virtual geometry G1; to compare) | [main.cpp:1059](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1059) |
-| `--no-clutter` |  | --no-clutter: no street litter or wind-blown paper | [main.cpp:1051](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1051) |
-| `--no-dash-cam` |  | --no-dash-cam              stay on the normal camera when pulled over | [main.cpp:1600](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1600) |
-| `--no-encounters` |  | the director picks new events (dev menu, REDLINE_NO_ENCOUNTERS=1, --no-encounters) | [main.cpp:1489](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1489) |
-| `--no-gpu-culling` |  | --no-gpu-culling           Direct3D 12: cull clusters on the CPU (G1) instead of the GPU (G2, two-pass Hi-Z) | [main.cpp:1061](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1061) |
-| `--no-grade` |  | --no-grade                 the plain filmic curve, no colour grade per time of day/weather (to compare) | [main.cpp:1069](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1069) |
-| `--no-grime` |  | --grime S / --no-grime     weathering strength on walls and pavement (1 = normal) | [main.cpp:1077](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1077) |
-| `--no-instancing` |  | --no-instancing            one draw call per copy of a mesh (to measure what instancing saves) | [main.cpp:1049](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1049) |
-| `--no-lens` |  | --no-lens                  no lens dirt, colour fringing or ghosts | [main.cpp:1073](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1073) |
-| `--no-life` |  | --no-life                  street people are random strangers, not the city's residents | [main.cpp:1184](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1184) |
-| `--no-live-stats` |  | --no-live-stats turn it off. | [main.cpp:1055](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1055) |
-| `--no-occlusion` |  | --no-occlusion             don't skip meshes hidden behind buildings (to measure what it saves) | [main.cpp:1057](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1057) |
-| `--no-patrols` |  | --no-patrols               no police cars come (only K9, fire and EMS): for K9 screenshots with --wanted; | [main.cpp:1577](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1577) |
-| `--no-probe` |  | --no-probe                 reflections show only the sky (no scene probe; to compare) | [main.cpp:1053](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1053) |
-| `--no-taa` |  | --no-taa                   FXAA instead of temporal anti-aliasing | [main.cpp:1065](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1065) |
-| `--no-volumetrics` |  | --no-volumetrics           no sun shafts or lamp halos (volumetric light) | [main.cpp:1075](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1075) |
-| `--noambient` |  | --noambient                people only walk (no benches, groups, buskers, phones, dogs...) | [main.cpp:1379](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1379) |
-| `--nobody` |  | --nobody: no body simulation | [main.cpp:1319](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1319) |
-| `--nopeople` |  | --notraffic / --nopeople   empty streets | [main.cpp:1182](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1182) |
-| `--noprops` |  | --noprops                  don't put props around the start | [main.cpp:1001](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1001) |
-| `--noradio` |  | --noradio                  no police radio sound (dispatch callouts) | [main.cpp:1606](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1606) |
-| `--noservices` |  | --noservices               no police, ambulances or fire engines | [main.cpp:1602](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1602) |
-| `--notraffic` |  | --notraffic / --nopeople   empty streets | [main.cpp:1180](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1180) |
-| `--novsync` |  | --novsync                  don't wait for the monitor (shows the real FPS) | [main.cpp:975](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L975) |
-| `--nowildlife` |  | --nowildlife               no animals or birds | [main.cpp:1616](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1616) |
-| `--occupied-car` | 1 | --occupied-car M           a car of model M at the kerb by the start with people sitting in it | [main.cpp:1017](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1017) |
-| `--opengl` |  | --opengl / --d3d12         pick the renderer (default: Direct3D 12 on Windows) | [main.cpp:956](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L956) |
-| `--orbit` | 3 | --orbit A D H              with --fly-at: put the fly camera D m from the player, A degrees round | [main.cpp:1321](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1321) |
-| `--outfit` | 1 | --outfit a,b,c             what Teo wears from his pack (tee, jeans, bomber, trainers) | [main.cpp:1506](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1506) |
-| `--own-homes` |  | --own-homes: every home already bought (screenshots) | [main.cpp:1309](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1309) |
-| `--pathing` |  |  | [main.cpp:1173](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1173) |
-| `--pathing-demo` |  | --pathing-demo FILE.wav    audio A6: round a corner, through a shop door, a helicopter overhead | [main.cpp:1164](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1164) |
-| `--pathing-demo-phones` |  | --pathing-demo-phones FILE.wav  the same on headphones (the measured KEMAR head) | [main.cpp:1164](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1164) |
-| `--pause-at` | 1 | --pause-at N               freeze the simulation at frame N (keeps drawing; for screenshots) | [main.cpp:999](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L999) |
-| `--ped-cam` | 4 | --shove-at N S             shove the person --ped-cam frames, sideways at S m/s worth (active ragdoll) | [main.cpp:1525](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1525) |
-| `--phone` | 1 | --phone FRAME              Teo takes his phone out at FRAME | [main.cpp:1324](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1324) |
-| `--phone-911` | 2 | --phone-911 KIND FRAME     Teo calls 911 at FRAME: 1 police, 2 ambulance, 3 fire | [main.cpp:1355](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1355) |
-| `--phone-answer` |  | --phone-ring FRAME         Ma calls at FRAME (--phone-answer: he picks up a second later) | [main.cpp:1353](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1353) |
-| `--phone-app` | 1 | --phone-app NAME           ... and opens home\|contacts\|911\|yapp\|thread\|settings\|camera\|selfie\|gallery\|photo\|doordosh\|amazoom\|lyfted | [main.cpp:1326](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1326) |
-| `--phone-filter` | 1 | --phone-filter N           the camera filter (phone::photoFilters order) | [main.cpp:1349](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1349) |
-| `--phone-pose` | 1 | --phone-pose N             the selfie pose (phone::SelfiePose: 0 smile, 1 peace, 2 thumbs up, 3 point, 4 tough, 5 wave) | [main.cpp:1347](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1347) |
-| `--phone-ring` | 1 | --phone-ring FRAME         Ma calls at FRAME (--phone-answer: he picks up a second later) | [main.cpp:1351](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1351) |
-| `--phone-shoot` | 1 | --phone-shoot FRAME        the phone's camera takes a photo at FRAME (with --phone-app camera or selfie) | [main.cpp:1342](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1342) |
-| `--phone-then` | 2 | --phone-then APP FRAME     switch the phone to APP (gallery, photo, camera...) at FRAME, e.g. after --phone-shoot | [main.cpp:1344](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1344) |
-| `--pistol` |  | --pistol                   start with the pistol in hand (same as --weapon 3) | [main.cpp:1190](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1190) |
-| `--place` | 1 | --place N: start at a place's front door | [main.cpp:1294](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1294) |
-| `--player-at` | 3 | --swim                     with --player-at out on the lake: start in the water, swimming | [main.cpp:1630](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1630) |
-| `--player-cam` | 4 | --player-cam N D A H [L]   from frame N, frame Teo: camera D m away, A degrees round from his front, H m up, | [main.cpp:1513](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1513) |
-| `--poi` | 2 | --poi K D                  start on foot D m in front of wild-country place K, facing it (0 Ironback Outdoor | [main.cpp:1618](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1618) |
-| `--police-lights` | 1 | --police-lights S          brightness of the light bars' wash on the street (1 = normal, 0..3) | [main.cpp:1081](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1081) |
-| `--pool-aim` | 1 | --pool-aim A: turn Teo's aim by A radians first | [main.cpp:1292](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1292) |
-| `--pool-demo` | 1 | Screenshots and checks (--pool-demo): a game with the nearest table's regular, Teo to break. | [main.cpp:1254](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1254) |
-| `--pool-shoot` | 1 | --pool-shoot F: Teo lets the break go at frame F (full power) | [main.cpp:1290](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1290) |
-| `--pose` |  | --pose                     animals spawned by these flags stand still for the camera | [main.cpp:1662](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1662) |
-| `--press-e-at` | 1 | --press-e-at N             press E at frame N (hold it with --hold-e-from N) | [main.cpp:1653](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1653) |
-| `--puddles` | 1 | --puddles P (0..1 standing water, frozen if cold) | [main.cpp:1441](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1441) |
-| `--pump-fire` | 1 | Dev menu / --pump-fire: knock over the nearest pump with its valve failed and light it. Station or -1. | [main.cpp:1142](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1142) |
-| `--punch-at` |  |  | [main.cpp:1201](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1201) |
-| `--radio-demo` | 1 | --radio-demo FILE.wav      write a sample dispatcher callout through the radio to a WAV file, then quit | [main.cpp:1612](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1612) |
-| `--ragdoll-at` | 1 | --ragdoll-at N             on foot: go limp at frame N | [main.cpp:984](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L984) |
-| `--rain` | 1 | --rain R                   falling rain, 0..1 (wets the streets; ripples in the puddles), whatever the weather | [main.cpp:1100](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1100) |
-| `--ray-tracing` |  | --ray-tracing              ray-traced ambient occlusion (Direct3D 12 + DXR 1.1 card) | [main.cpp:1079](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1079) |
-| `--rebuild` | 2 | Dev / --rebuild / tests: wreck the nearest breakable building (within | [main.cpp:1459](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1459) |
-| `--rebuild-gas` | 2 | --rebuild-gas FRAME STAGE: the same for the nearest gas station | [main.cpp:1459](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1459) |
-| `--reflection-strength` | 1 | --reflection-strength S    how strongly glass/water/paint mirror (1 = true to life, 0..2) | [main.cpp:1083](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1083) |
-| `--reflex` | 1 | --reflex 0\|1\|2; -1 = the setting | [main.cpp:1091](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1091) |
-| `--render-scale` | 1 | --render-scale S           draw the world at S x the window's pixels (0.5..1), then upscale | [main.cpp:1085](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1085) |
-| `--repo-board` | 1 | --repo-board N             opens Hook & Crook Recovery's clipboard of repo orders at frame N (gigs/Repo.h) | [main.cpp:1336](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1336) |
-| `--repo-take` | 1 | --repo-take N              takes the picked repo order at frame N | [main.cpp:1338](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1338) |
-| `--require-d3d12` |  | --require-d3d12            quit with an error if Direct3D 12 can't start (instead of falling back to OpenGL) | [main.cpp:960](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L960) |
-| `--road-snow` | 1 | --road-snow MM             then leave MM (water) of packed snow on the roads, unplowed (Snow Command's | [main.cpp:1447](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1447) |
-| `--roadblock` | 2 | --roadblock F N            at frame F, two police cars stand across the road N junctions ahead (drive first: --drive) | [main.cpp:1581](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1581) |
-| `--roadblock-cam` | 4 | --army-roadblock F N       at frame F a Guard roadblock stands N junctions ahead (--roadblock-cam films it) | [main.cpp:1594](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1594) |
-| `--roadblock-spikes` |  | --roadblock-spikes         with --roadblock: a spike strip already out in front of it | [main.cpp:1592](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1592) |
-| `--runtime-body` |  | --runtime-body             Teo without his Blender-built character pack (the body made at startup) | [main.cpp:1003](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1003) |
-| `--scene` | 2 | --scene K N                at frame N, set up a street-life scene near the player and point | [main.cpp:1383](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1383) |
-| `--scissor-doors` |  | --scissor-doors            every car's doors swing up and forward (supercar doors, for a look) | [main.cpp:1015](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1015) |
-| `--screenshot-at` | 2 | --screenshot-at N FILE     save frame N (HUD included) as a .bmp (repeat for more frames) | [main.cpp:963](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L963) |
-| `--sea` | 1 | --sea WIND [FROM]          force the wind over the water (m/s; FROM = compass bearing it blows | [main.cpp:1397](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1397) |
-| `--seed` | 1 | --seed N                   world seed | [main.cpp:952](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L952) |
-| `--semi` | 1 | --semi K: the trailer behind a tractor driven with --drive (0 dry van, 1 tanker, 2 flatbed) | [main.cpp:1019](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1019) |
-| `--sense` |  | --sense                    hold the hunter's eye (C) | [main.cpp:1651](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1651) |
-| `--service-cam` | 5 | --service-cam F W D A H    from frame F, frame the first emergency responder of kind W | [main.cpp:1571](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1571) |
-| `--settings-file` | 1 | --settings-file PATH       read and write settings here instead of the usual place | [main.cpp:1694](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1694) |
-| `--settings-tab` | 1 | --settings-tab N           with --menu settings: which tab (0 display .. 6 accessibility) | [main.cpp:1670](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1670) |
-| `--shoot-ped-at` | 2 | --shoot-ped-at N SEV       shoot the person --ped-cam frames in the chest (SEV 0..1; over 0.55 the legs give out) | [main.cpp:1373](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1373) |
-| `--shove-at` | 2 | --shove-at N S             shove the person --ped-cam frames, sideways at S m/s worth (active ragdoll) | [main.cpp:1370](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1370) |
-| `--shove-player-at` | 2 | --shove-player-at N S      shove the player sideways at S m/s worth (stagger, or down) | [main.cpp:1376](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1376) |
-| `--showroom` |  | --showroom                 line every car model up along the street by the start | [main.cpp:1155](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1155) |
-| `--shuffle-demo` | 1 | --shuffle-demo F: at frame F, a game of shuffleboard (Teo to shoot) | [main.cpp:1282](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1282) |
-| `--shuffle-power` | 1 | --shuffle-shoot F: Teo's swing held for frames [F-N, F) (N from --shuffle-power) | [main.cpp:1286](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1286) |
-| `--shuffle-shoot` | 1 | --shuffle-shoot F: Teo's swing held for frames [F-N, F) (N from --shuffle-power) | [main.cpp:1284](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1284) |
-| `--skate-demo` | 2 | --skate-demo F L: at frame F, a scripted line at the Grindhouse (SkateSession::demo) | [main.cpp:1268](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1268) |
-| `--skip-menu` |  | --skip-menu                straight into the game (test runs with --frames, --pause-at, --camera... skip it anyway) | [main.cpp:1666](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1666) |
-| `--snake` | 2 | --snake K D                frame 1: a snake of kind K (0 rattler .. 5 cobra) D m ahead | [main.cpp:1637](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1637) |
-| `--snow` | 1 | --snow D                   start with D metres of snow on the ground wherever it is cold enough, | [main.cpp:1445](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1445) |
-| `--sound-gaps-demo` | 1 | --sound-gaps-demo FILE.wav  audio A3: wet road, spray, flat tyre, roller shutter, vault job, tills, new animals | [main.cpp:1165](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1165) |
-| `--span-collapse` | 2 | Dev menu / --span-collapse: bring down the nearest bridge deck (bridge) or El bent within `reach` m. What, or empty. | [main.cpp:1217](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1217) |
-| `--speed-trap` | 2 | --speed-trap F N           at frame F, a patrol car sits with its radar on N junctions ahead | [main.cpp:1589](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1589) |
-| `--steer` | 1 | A/D wheel, F steps off onto a dock or the shore); --throttle/--steer drive it. | [main.cpp:1025](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1025) |
-| `--store-pick-at` | 2 | --store-pick-at N K        at the counter: pick menu line K (1-8) at frame N | [main.cpp:1657](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1657) |
-| `--storm-here` |  | --storm-here               a mature thunderstorm over the player at the start (--supercell-here: a supercell) | [main.cpp:1395](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1395) |
-| `--story-set` | 2 | --story-set KEY VALUE (screenshots, tests) | [main.cpp:1302](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1302) |
-| `--substation` | 2 | --substation N D           start on foot D m in front of substation N's gate (0-10), facing it | [main.cpp:1621](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1621) |
-| `--subtitles` |  | --subtitles                start with subtitles on (the radio's words, the call log and what the police know; U toggles) | [main.cpp:1608](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1608) |
-| `--supercell-here` |  | --storm-here               a mature thunderstorm over the player at the start (--supercell-here: a supercell) | [main.cpp:1426](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1426) |
-| `--swim` |  | --swim                     with --player-at out on the lake: start in the water, swimming | [main.cpp:1401](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1401) |
-| `--tattoo` | 2 | --tattoo D S               ink on Teo (repeatable): design D (0-8, body::tattooDesigns), spot S (0-9, body::BodySpot) | [main.cpp:1510](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1510) |
-| `--textures` | 1 | --textures N               texture size in pixels (512, 1024, 2048; 0 = flat colours only) | [main.cpp:1005](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1005) |
-| `--throttle` | 1 | A/D wheel, F steps off onto a dock or the shore); --throttle/--steer drive it. | [main.cpp:1023](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1023) |
-| `--time` | 1 | --time N                   time of day: 0 noon, 1 golden hour, 2 dusk, 3 night | [main.cpp:966](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L966) |
-| `--tow-demo` | 1 | --tow-demo N               parks a rollback with a car on its deck 9 m ahead of Teo at frame N | [main.cpp:1340](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1340) |
-| `--tower-fire` | 2 | --tower-fire FRAME STOREY: the nearest framed building catches on that storey (+ --hero-skip S) | [main.cpp:1144](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1144) |
-| `--tracks-demo` | 2 | --tracks-demo X Z          lay a sample of tracks in the snow round (X, Z): boots, deer, tyres, a body, birds | [main.cpp:1455](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1455) |
-| `--traffic-stop` | 1 | --traffic-stop F           at frame F a patrol car pulls in behind the player's car and lights it up (drive first: --drive) | [main.cpp:1579](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1579) |
-| `--tyres-at` | 3 | --tyres-at F MASK STATE: at frame F, the player's car's wheels in MASK (1 FL, 2 FR, 4 RL, 8 RR) | [main.cpp:1029](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1029) |
-| `--vehicle-command` | 2 | --vehicle-command F NAME   work a car switch at frame F (signal_left, hazards, lights, high_beams, windows...; repeat) | [main.cpp:1365](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1365) |
-| `--vehicle-menu` | 3 | --vehicle-menu F PAGE TILE the vehicle menu open from frame F on a page (0 radio, 1 vehicle, 2 drive), tile picked | [main.cpp:1361](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1361) |
-| `--vendor` | 1 | --vendor N: stand at a body vendor's counter (frame 3) | [main.cpp:1313](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1313) |
-| `--vendor-pick` | 1 | --vendor-pick N: highlight row N of its menu | [main.cpp:1315](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1315) |
-| `--view` | 3 | --view yaw pitch distance  on-foot camera angle (degrees) and distance | [main.cpp:979](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L979) |
-| `--walk` | 1 | --walk S                   on foot: keep moving forward (S: 1 walk, 2 jog, 3 sprint) | [main.cpp:982](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L982) |
-| `--wanted` | 1 | --wanted N                 at frame 2, somebody calls the police on you (N stars, 1-5) | [main.cpp:1530](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1530) |
-| `--warmup` | 1 | --warmup N                 test runs: simulate the first N frames without drawing them | [main.cpp:1112](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1112) |
-| `--waypoint` | 2 | --waypoint X Z             start with a waypoint here (world metres) | [main.cpp:1250](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1250) |
-| `--weapon` | 1 | --weapon N                 start holding weapon N (0 fists, 1 knife, 2 bat, 3 pistol, 4 SMG, 5 rifle, 6 shotgun, | [main.cpp:1178](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1178) |
-| `--weather` | 1 | --weather NAME             start in this weather: fair, overcast, showery, rainy, thunderstorms, | [main.cpp:1393](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1393) |
-| `--weather-freeze` |  | --weather-speed S          the weather clock runs S x game time (default 8); --weather-freeze holds it still | [main.cpp:1430](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1430) |
-| `--weather-skip` | 1 | --weather-skip S           run the weather S seconds forward before the first frame | [main.cpp:1432](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1432) |
-| `--weather-speed` | 1 | --weather-speed S          the weather clock runs S x game time (default 8); --weather-freeze holds it still | [main.cpp:1428](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1428) |
-| `--wet` |  | --wet                      start with rain-wet streets | [main.cpp:969](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L969) |
-| `--wheel-at` | 1 | --wheel-at N               open the weapon wheel from frame N (for screenshots) | [main.cpp:1368](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1368) |
-| `--wind` | 2 | if set: this wind everywhere instead (--wind) // hair is simulated this close; further, it just follows the head | [main.cpp:971](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L971) |
-| `--world-audio-demo` | 1 | --world-audio-demo FILE.wav write every ambience bed, footsteps on each surface, the El and the animals, then quit | [main.cpp:1678](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1678) |
-| `--world-detail` | 1 | --world-detail M           full building detail (modelled windows) within M metres (default: the setting; 450 = before) | [main.cpp:1043](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1043) |
-| `--write-encounter-script` | 1 | this table (RedlineSandbox --write-encounter-script FILE). | [main.cpp:1491](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1491) |
-| `--write-handling` | 1 | --write-handling FILE: every car's built-in handling as a handling file, then quit | [main.cpp:1683](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1683) |
-| `--write-population` | 1 | The whole table as a population file (`RedlineSandbox --write-population FILE`). | [main.cpp:1685](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1685) |
+| `--acoustics-demo` |  | --acoustics-demo FILE.wav  write the 3D sound demo (siren passing, steps circling, a shot behind a wall), then quit | [main.cpp:1167](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1167) |
+| `--acoustics-demo-phones` |  | --acoustics-demo-phones FILE.wav  the same through the headphone head model | [main.cpp:1167](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1167) |
+| `--aim` |  | --aim                      hold the aim button | [main.cpp:1196](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1196) |
+| `--air` | 1 | --air F                    at frame F the police helicopter is overhead (with --wanted 3 or more it stays) | [main.cpp:1593](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1593) |
+| `--air-cam` | 3 | --air-cam D A H            film it from D metres, A degrees off its nose, H metres above it | [main.cpp:1595](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1595) |
+| `--animal-cam` | 4 |  | [main.cpp:1529](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1529) |
+| `--animals` | 1 | --animals D                frame 1: every species posing in rows D m ahead (screenshots) | [main.cpp:1642](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1642) |
+| `--animals-page` | 1 | --animals-page N           with --animals: one row only (0 small, 1 woods/hills, 2 big game, 3 exotic hunters, 4 exotic giants) | [main.cpp:1644](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1644) |
+| `--army-air` | 1 | --army-air F               at frame F the National Guard's gunship is overhead (--air-cam films it instead) | [main.cpp:1216](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1216) |
+| `--army-roadblock` | 2 | --army-roadblock F N       at frame F a Guard roadblock stands N junctions ahead (--roadblock-cam films it) | [main.cpp:1218](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1218) |
+| `--audio-demo` | 1 | --audio-demo FILE.wav      write every engine, a tyre slide and a crash to a WAV file, then quit | [main.cpp:1165](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1165) |
+| `--aurora` | 1 | --aurora A / --clouds C    force the northern lights (0..1) / cloud cover (0 clear .. 1 overcast) | [main.cpp:1155](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1155) |
+| `--autopilot` | 1 | --autopilot S              fly straight ahead at S metres per second | [main.cpp:958](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L958) |
+| `--bags-demo` | 1 | --bags-demo F: at frame F, a game of bags at the beer garden (Teo to toss) | [main.cpp:1285](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1285) |
+| `--bags-toss` | 1 | --bags-toss F: Teo's swing held for frames [F-48, F) (let go at the top) | [main.cpp:1287](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1287) |
+| `--bar-dice-demo` | 1 | --bar-dice-demo F: at frame F, bar dice with the bartender (Teo's second shake to come) | [main.cpp:1289](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1289) |
+| `--bench` | 1 | Benchmark runs (--bench FILE): after the warm-up, records every frame's | [main.cpp:1045](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1045) |
+| `--bench-flythrough` |  | --bench-flythrough         ... over the dev menu's 40 s fly-through of Shy Town, then quit | [main.cpp:1112](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1112) |
+| `--bench-label` | 1 | --bench-label TEXT         ... naming the scene in the report | [main.cpp:1114](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1114) |
+| `--bike` |  | A bike of this model on the ground just ahead of the player, ready to ride (--bike MODEL). | [main.cpp:1416](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1416) |
+| `--bike-cam` | 4 | --bike-cam F dist angle height: from frame F, a screenshot camera on the player's bike | [main.cpp:1424](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1424) |
+| `--bike-hop-at` | 1 | --bike-hop-at N: bunny hop at frame N | [main.cpp:1429](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1429) |
+| `--bike-lean` | 1 | --bike-lean F: hold the rider's weight back (-) or forward (+) | [main.cpp:1422](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1422) |
+| `--birds` | 3 | --birds K N D              frame 1: a flock of N birds of kind K (0..19) landed D m ahead | [main.cpp:1649](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1649) |
+| `--blackout` | 1 | --blackout N               at frame 3, substation N trips (its district goes dark; a crew comes to fix it) | [main.cpp:1633](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1633) |
+| `--blast-ahead` | 1 | metres in front of Teo the B key's blast goes off (--blast-ahead) | [main.cpp:999](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L999) |
+| `--blast-at` | 1 | set: the B-key / --blast-at blast goes off here (x, z on the ground), not in front of Teo (--blast-spot X Z) | [main.cpp:990](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L990) |
+| `--blast-spot` | 2 | set: the B-key / --blast-at blast goes off here (x, z on the ground), not in front of Teo (--blast-spot X Z) | [main.cpp:996](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L996) |
+| `--blow` | 1 | --blow N                   at frame 3, substation N's transformers blow up (fire, longer repair) | [main.cpp:1635](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1635) |
+| `--boat` |  | A boat of this model in open water just off the end of Navel Pier, heading out (--boat MODEL), | [main.cpp:1431](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1431) |
+| `--boat-holes` | 1 | --boat-holes N             with --boat: N rifle rounds fired down through its cockpit at the start | [main.cpp:1412](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1412) |
+| `--body` | 1 | --body "drunk 6;break leg": body dev commands at frame 2 | [main.cpp:1320](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1320) |
+| `--body-panel` |  | --body-panel: the body / pocket panel open | [main.cpp:1326](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1326) |
+| `--bounty-board` | 1 | --bounty-board N           opens Brandt Bail Bonds' board of skip files at frame N (gigs/Bounty.h) | [main.cpp:1341](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1341) |
+| `--bounty-take` | 1 | --bounty-take N            takes the picked skip file at frame N (the hunt starts) | [main.cpp:1343](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1343) |
+| `--brake-at` | 1 | --brake-at N               stamp on the brakes from frame N | [main.cpp:1031](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1031) |
+| `--build-speed` | 1 | --build-speed S: construction work S times faster | [main.cpp:1476](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1476) |
+| `--cage-demo` | 2 | --cage-demo F C: at frame F, batting in cage C (0-4: 40-75 mph) | [main.cpp:1272](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1272) |
+| `--cage-swing` | 1 | --cage-swing F: swing at frame F | [main.cpp:1275](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1275) |
+| `--camera` | 5 | --camera x y z yaw pitch   start the camera here | [main.cpp:951](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L951) |
+| `--car-age` | 1 | --car-age N                ... that worn (0 showroom .. 3 rust bucket) | [main.cpp:1015](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1015) |
+| `--car-dirt` | 1 | --car-dirt F               ... that dirty (0 just washed .. 1 filthy) | [main.cpp:1017](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1017) |
+| `--car-fire-at` | 1 | --car-fire-at N            set the nearest car on fire at frame N (the fire department comes) | [main.cpp:1562](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1562) |
+| `--carry` |  | --carry                    start carrying a black duffel bag (as after a bank job) | [main.cpp:1619](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1619) |
+| `--charge` | 1 | > 0: that blast is a high-explosive charge of this many kg TNT (--charge KG) | [main.cpp:992](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L992) |
+| `--chess-demo` | 1 | --chess-demo: sits Teo down at the nearest table, a few moves in, a piece in hand. | [main.cpp:1283](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1283) |
+| `--choose` | 1 | --choose N                 answer mission choices with option N (0: wait at the choice, for screenshots) | [main.cpp:1316](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1316) |
+| `--city-cam` | 5 | --city-cam F WHO D A H     from frame F, a screenshot camera on the newest city crew: WHO 0 its truck, 1 its | [main.cpp:1482](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1482) |
+| `--city-crew` | 2 | --city-crew K N            at frame N send a city crew to where you stand: 0 garbage truck, 1 street sweeper, | [main.cpp:1510](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1510) |
+| `--clock` | 1 | --clock S                  start the traffic lights' clock at S seconds | [main.cpp:1623](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1623) |
+| `--clouds` | 1 | --aurora A / --clouds C    force the northern lights (0..1) / cloud cover (0 clear .. 1 overcast) | [main.cpp:1157](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1157) |
+| `--cold` | 1 | --cold C                   push the temperature C degrees (negative: a cold snap) | [main.cpp:1462](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1462) |
+| `--collection` | 1 | --collection N: the first N of The Collection count as found (screenshots, testing) | [main.cpp:1613](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1613) |
+| `--cpu-skinning` |  | --cpu-skinning             bend people's bodies on the CPU instead of the GPU (to compare) | [main.cpp:1049](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1049) |
+| `--crash-demo` | 1 | --crash-demo N             crash test scene by the start: at frame N, cars hit a concrete barrier, each | [main.cpp:1161](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1161) |
+| `--crash-test` | 1 | --crash-test segv\|abort\|throw\|divide\|stack: crash on purpose at frame 3 | [main.cpp:1091](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1091) |
+| `--crater` | 4 | --crater FRAME X Z KG: a high-explosive charge on the ground there (for crater shots) | [main.cpp:1229](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1229) |
+| `--crater-stage` | 1 | --crater-stage S: then the city's response at once (0 open, 1 coned, 2 plated, 3 patched) | [main.cpp:1237](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1237) |
+| `--crime-scene` | 1 | --crime-scene F            at frame F a shooting 2 m ahead of Teo, gone quiet: tape, evidence tents, detectives | [main.cpp:1190](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1190) |
+| `--crouch` |  | --crouch                   start crouched (sneaking) | [main.cpp:1637](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1637) |
+| `--d3d12` |  | --opengl / --d3d12         pick the renderer (default: Direct3D 12 on Windows) | [main.cpp:962](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L962) |
+| `--darts-demo` | 1 | --darts-demo F: at frame F, a leg of 301 at the nearest board (Teo to throw) | [main.cpp:1265](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1265) |
+| `--darts-throw` | 1 | --darts-throw F: Teo throws at frames F, F+60, F+120 | [main.cpp:1297](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1297) |
+| `--date` | 1 | --date MM-DD               a fixed date instead (winter S1), e.g. --date 01-20 | [main.cpp:1445](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1445) |
+| `--demolish` | 1 | --demolish FRAME: bring down the nearest breakable building | [main.cpp:1138](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1138) |
+| `--dev-test` | 2 | --dev-test LABEL FRAME: press a dev menu button (screenshots) | [main.cpp:1689](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1689) |
+| `--dice` | 2 | Dev menu, --dice and tests: a game near the player (0 = nowhere for one); somebody shouts "cops!". | [main.cpp:1488](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1488) |
+| `--dice-cam` | 3 | --dice-cam D A H           with --dice: the camera D m from the pit, A degrees round from the street, H m up | [main.cpp:1506](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1506) |
+| `--dlss` | 1 | --dlss off\|dlaa\|quality\|balanced\|performance\|ultra (or 0-5); -1 = the setting | [main.cpp:1097](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1097) |
+| `--dof` | 2 | --dof F A                  depth of field focused at F metres, aperture A (blur pixels at 1080p) | [main.cpp:1109](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1109) |
+| `--doors-open` | 1 | --doors-open F             ... with its doors held open F (0..1) | [main.cpp:1013](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1013) |
+| `--drive` | 1 | --drive M                  start at the wheel of car model M (0-7) on the road by the start | [main.cpp:1011](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1011) |
+| `--dummies` |  | --dummies                  stand a row of range dummies ahead at the start | [main.cpp:1214](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1214) |
+| `--emote` | 2 | --emote E FRAME            Teo starts emote E (motion/Emotes.h order) at FRAME | [main.cpp:1367](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1367) |
+| `--encounter` | 2 | Dev menu, --encounter and the checks: one near Teo now (0 if there was nobody to stage it with). | [main.cpp:1491](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1491) |
+| `--encounter-cam` | 2 | breakdown, foot_chase), whatever the hour; --encounter-cam D H frames it | [main.cpp:1494](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1494) |
+| `--enter-at` | 1 | --enter-at N               press F at frame N (get into the nearest car / out) | [main.cpp:1039](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1039) |
+| `--export-car-designs` | 1 | RedlineSandbox --export-car-designs DIR writes them. | [main.cpp:1696](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1696) |
+| `--facade-blast` | 2 | --facade-blast FRAME KG: a car bomb at the kerb by the nearest tall building (camera put across the street) | [main.cpp:1234](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1234) |
+| `--face` | 1 | --face MOOD                hold Teo's face in a mood (pain, anger, fear, effort, talk, out; screenshots of C3) | [main.cpp:1513](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1513) |
+| `--fall` | 1 | --fall H                   start on foot H metres up in the air (tests hard landings) | [main.cpp:1001](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1001) |
+| `--fell-trees` | 1 | --fell-trees FRAME         bring down ~14 trees 45 m ahead of the view at FRAME (they fall for real, across the view) | [main.cpp:1705](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1705) |
+| `--felony-stop` | 1 | --felony-stop F            the same, but the car comes back stolen (a high-risk stop) | [main.cpp:1606](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1606) |
+| `--fight-demo` | 2 |  | [main.cpp:1200](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1200) |
+| `--fight-style` | 1 |  | [main.cpp:1203](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1203) |
+| `--fire-at` | 1 | --fire-at N --fire-for M   pull the trigger at frame N, holding it for M frames (default 1) | [main.cpp:1198](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1198) |
+| `--fire-for` | 1 | --fire-at N --fire-for M   pull the trigger at frame N, holding it for M frames (default 1) | [main.cpp:1212](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1212) |
+| `--fire-speed` | 1 | --fire-speed S: building fires grow S times faster (screenshots) | [main.cpp:1153](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1153) |
+| `--fireworks` | 1 | --fireworks S: start a lakefront show now, S seconds already under way (S12) | [main.cpp:1719](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1719) |
+| `--fly` |  | --fly                      start with the fly camera instead of on foot | [main.cpp:981](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L981) |
+| `--fly-at` | 1 | --fly-at N                 test runs: switch to the fly camera (placed by --camera) at frame N | [main.cpp:1041](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1041) |
+| `--frame-gen` | 1 | --frame-gen 1-4 (frames shown per rendered one; 1 = off); -1 = the setting | [main.cpp:1093](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1093) |
+| `--frames` | 1 | --frames N                 quit after N frames | [main.cpp:954](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L954) |
+| `--fresh` |  | --fresh: don't load the saved game | [main.cpp:1305](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1305) |
+| `--frost` | 1 | --frost F (0..1 hoar frost, for screenshots) | [main.cpp:1448](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1448) |
+| `--gear` | 1 | Equipment (gear/): --gear-all owns everything; --gear KEY puts it in his hands (or on him) at | [main.cpp:1543](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1543) |
+| `--gear-all` |  | every item and every mask (dev menu, --gear-all) | [main.cpp:1541](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1541) |
+| `--gear-at` | 1 | --gear-at F (default 2); --gear-raise F holds the right mouse from F (binoculars/camera up, | [main.cpp:1546](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1546) |
+| `--gear-look` | 2 | --gear-look YAW PITCH: the follow camera from --gear-at (screenshots) | [main.cpp:1555](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1555) |
+| `--gear-mask` | 1 | --gear-mask K wears mask K (0 balaclava, 1 hockey, 2 bandana, 3 clown). | [main.cpp:1559](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1559) |
+| `--gear-raise` | 1 | --gear-at F (default 2); --gear-raise F holds the right mouse from F (binoculars/camera up, | [main.cpp:1548](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1548) |
+| `--gear-use` | 1 | flashlight pointed); --gear-use F clicks it once; --gear-wheel F holds the gear wheel open; | [main.cpp:1550](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1550) |
+| `--gear-wheel` | 1 | screenshots (--gear-wheel): as if J were held | [main.cpp:1552](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1552) |
+| `--gig` | 1 | --gig APP                  goes online in a gig app at frame 2 (doordosh\|amazoom\|lyfted\|all); an offer pings soon after | [main.cpp:1337](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1337) |
+| `--gig-accept` | 1 | --gig-accept N             accepts the offer showing at frame N (the run starts) | [main.cpp:1339](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1339) |
+| `--go` | 2 | --go X Z                   put the player on foot at X Z (world metres) at frame 2 | [main.cpp:1478](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1478) |
+| `--golf-demo` | 2 | --golf-demo H: on the tee of hole H (1-9), lined up. | [main.cpp:1267](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1267) |
+| `--golf-putt` | 1 | --golf-putt F: let go of the putter at frame F (held from F-50: ~70% on the meter) | [main.cpp:1270](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1270) |
+| `--gore` | 1 | Full; the settings menu (and --gore off\|reduced\|full) can turn it down. | [main.cpp:1566](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1566) |
+| `--gore-cam` | 4 | --gore-cam F D A H         from frame F, frame the --gore-demo scene from D m away, A degrees round from | [main.cpp:1575](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1575) |
+| `--gore-demo` | 2 | Staged wounds for screenshots and the headless checks (--gore-demo N F): | [main.cpp:1570](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1570) |
+| `--gore-focus` | 1 | --gore-focus N             with --gore-cam: frame the demo's Nth person (0..) instead of the middle | [main.cpp:1573](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1573) |
+| `--grab-at` |  |  | [main.cpp:1205](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1205) |
+| `--green-river` | 1 | --green-river G (0..1: the St. Patrick's dye in the river, S12 screenshots) | [main.cpp:1717](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1717) |
+| `--greet-at` | 1 | --greet-at N: say hello to the person in front at frame N (screenshots) | [main.cpp:1698](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1698) |
+| `--grime` | 1 | --grime S / --no-grime     weathering strength on walls and pavement (1 = normal) | [main.cpp:1107](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1107) |
+| `--grime-look` | 1 | --grime-look L             Teo soaked, sweaty, dirty or bloodied at once: wet, rain, sweat, dirt, mud, blood, beaten, all | [main.cpp:1517](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1517) |
+| `--guard-at` | 2 |  | [main.cpp:1206](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1206) |
+| `--gun-audio-demo` | 1 | --gun-audio-demo FILE.wav  write every gun, reload and impact sound to a WAV file, then quit | [main.cpp:1180](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1180) |
+| `--handbrake-at` | 1 | --handbrake-at N           pull the handbrake from frame N for a second | [main.cpp:1037](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1037) |
+| `--herd` | 3 | --herd S N D               frame 1: a group of N of species S (0 deer, 1 elk, 2 wolf, 3 coyote, 4 bear, | [main.cpp:1653](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1653) |
+| `--hero-collapse` | 1 | Dev menu / --hero-collapse: bring down the nearest hero within `reach` m (falling toward the player). Its name or empty. | [main.cpp:1472](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1472) |
+| `--hero-skip` | 1 | --hero-skip S: ... and run it S seconds on at once | [main.cpp:1474](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1474) |
+| `--hold-e-from` | 1 | --press-e-at N             press E at frame N (hold it with --hold-e-from N) | [main.cpp:1664](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1664) |
+| `--hour` | 1 | --hour H                   the hour (0-24) people live by (default: from the time of day) | [main.cpp:1390](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1390) |
+| `--house-fire` | 1 | Dev menu / --house-fire: a fire in the nearest breakable building's | [main.cpp:1151](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1151) |
+| `--hud-demo` |  | --hud-demo                 the HUD's test pattern: police glow behind you, a caller to your right, | [main.cpp:1255](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1255) |
+| `--hydrants` | 1 | Dev/--hydrants: opens every hydrant within `radius` m for `hours`. | [main.cpp:1713](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1713) |
+| `--ice` | 1 | --ice CM                   CM centimetres of ice on the sheltered lake shore, harbours and river | [main.cpp:1460](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1460) |
+| `--ice-run` | 1 | --ice-run M (spring S9: the rivers broken up, floes M thick, jams at the mouths) | [main.cpp:1458](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1458) |
+| `--injure-at` | 1 | --injure-at N              at frame N the nearest person collapses, hurt (an ambulance comes) | [main.cpp:1564](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1564) |
+| `--kart-demo` | 2 | --kart-demo F S: at frame F, a race at Lead Foot Raceway S seconds in (0: on the grid) | [main.cpp:1280](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1280) |
+| `--kick-at` |  |  | [main.cpp:1205](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1205) |
+| `--knock-props` | 1 | knocks over the street furniture round Teo as a car would (dev, --knock-props) | [main.cpp:994](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L994) |
+| `--land-at` | 1 | --land-at N: leave the fly camera at frame N (as if V was pressed) | [main.cpp:1043](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1043) |
+| `--leaves` | 1 | --leaves L (0..1 fallen leaves on the ground, autumn S11 screenshots) | [main.cpp:1715](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1715) |
+| `--legend` | 2 | --legend I D               frame 1: legendary animal I (0 Old Ironjaw, 1 the Kessick Ghost) D m ahead | [main.cpp:1657](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1657) |
+| `--licence` |  | --licence                  start with a hunting licence | [main.cpp:1669](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1669) |
+| `--lineup` | 1 | Screenshot helper (--lineup): the given looks standing in a row in | [main.cpp:1125](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1125) |
+| `--lineup-grips` | 1 | lineupGrips >= 0 (--lineup-grips G): their forearms raised in front of | [main.cpp:1136](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1136) |
+| `--look-at-animal` |  | --look-at-animal           keep the on-foot camera turned toward the nearest animal (screenshots) | [main.cpp:1673](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1673) |
+| `--loot-demo` | 1 | --loot-demo N              at frame N, a spread of valuables (gems, bullion, coins, jewelry, cash, papers) on the ground | [main.cpp:1502](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1502) |
+| `--loot-demo-kind` | 1 | in front of Teo, settling under the loot physics; --loot-demo-kind ID puts down one kind only | [main.cpp:1504](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1504) |
+| `--map-at` | 1 | --map-at N                 open the full map at frame N | [main.cpp:1245](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1245) |
+| `--map-cursor` | 2 | --map-cursor X Y           the map's cursor at these screen pixels (screenshots) | [main.cpp:1251](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1251) |
+| `--map-view` | 3 | --map-view X Z PX          with --map-at: centre the map on world X Z at PX pixels per metre | [main.cpp:1247](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1247) |
+| `--meltdown` | 1 | --meltdown FRAME: Unit 0 at Kaskaw Point loses offsite power | [main.cpp:1140](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1140) |
+| `--meltdown-skip` | 1 | --meltdown-skip S: at --meltdown, run the reactor S of its seconds ahead at once | [main.cpp:1142](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1142) |
+| `--meltdown-speed` | 1 | --meltdown-speed S: how much faster than real the reactor runs | [main.cpp:1144](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1144) |
+| `--memorial` | 1 | --memorial F               at frame F a street memorial 2.5 m ahead of Teo (candles, flowers, balloons) and a vigil | [main.cpp:1192](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1192) |
+| `--menu` | 1 | --menu SCREEN              screenshots of the front end: intro, title, main, settings, pause, credits, dev | [main.cpp:1677](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1677) |
+| `--menu-audio-demo` | 1 | --menu-audio-demo FILE.wav write the logo sting and a minute of the menu theme to a WAV file, then quit | [main.cpp:1685](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1685) |
+| `--menu-row` | 1 | --menu-row N               with --menu: move the selection down N rows | [main.cpp:1681](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1681) |
+| `--menu-time` | 1 | --menu-time S              with --menu intro: start the intro S seconds in | [main.cpp:1683](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1683) |
+| `--minimap-3d` |  | --minimap-3d               start with the minimap's 3D buildings on | [main.cpp:1257](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1257) |
+| `--mission` | 1 | --mission ID               start a mission at frame 2 (e.g. out); --new-story: the story from the beginning | [main.cpp:1307](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1307) |
+| `--mission-autoplay` |  | --mission-autoplay         play the mission like a very fast player (teleports to each objective) | [main.cpp:1314](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1314) |
+| `--month` | 1 | --month M                  the month the weather plays to, 1..12 (default: the season setting; | [main.cpp:1443](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1443) |
+| `--motion-blur` | 1 | --motion-blur S            motion blur strength (0 off; default: the setting) | [main.cpp:1075](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1075) |
+| `--mud` | 1 | --mud M (0..1 spring mud season on unpaved ground, for screenshots) | [main.cpp:1452](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1452) |
+| `--music-demo` | 1 | --music-demo FILE.wav  audio A4/A8: the score following a scripted day (exploring, stealth, a fist fight, car and foot chases, a gunfight, wasted, night and storm exploring) | [main.cpp:1169](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1169) |
+| `--mute` |  | --mute                     no sound | [main.cpp:1163](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1163) |
+| `--needle-at` | 1 | --needle-at N: needle them instead | [main.cpp:1700](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1700) |
+| `--neon-demo` |  | A wall of neon signs to show off the neon tech (--neon-demo, dev menu WORLD > | [main.cpp:1067](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1067) |
+| `--new-story` |  | --mission ID               start a mission at frame 2 (e.g. out); --new-story: the story from the beginning | [main.cpp:1309](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1309) |
+| `--no-anim-lod` |  | --no-anim-lod              work out every person's pose every step, however far away | [main.cpp:1051](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1051) |
+| `--no-auto-exposure` |  | --no-auto-exposure         fixed exposure per time of day (no eye adaptation) | [main.cpp:1071](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1071) |
+| `--no-bike-docks` |  | --no-bike-docks | [main.cpp:1420](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1420) |
+| `--no-boat-traffic` |  | --no-boat-traffic          no boats out on the lake round the player | [main.cpp:1414](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1414) |
+| `--no-clusters` |  | --no-clusters              draw every mesh whole: no per-cluster culling (virtual geometry G1; to compare) | [main.cpp:1063](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1063) |
+| `--no-clutter` |  | --no-clutter: no street litter or wind-blown paper | [main.cpp:1055](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1055) |
+| `--no-dash-cam` |  | --no-dash-cam              stay on the normal camera when pulled over | [main.cpp:1609](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1609) |
+| `--no-encounters` |  | the director picks new events (dev menu, REDLINE_NO_ENCOUNTERS=1, --no-encounters) | [main.cpp:1498](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1498) |
+| `--no-gpu-culling` |  | --no-gpu-culling           Direct3D 12: cull clusters on the CPU (G1) instead of the GPU (G2, two-pass Hi-Z) | [main.cpp:1065](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1065) |
+| `--no-grade` |  | --no-grade                 the plain filmic curve, no colour grade per time of day/weather (to compare) | [main.cpp:1073](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1073) |
+| `--no-grime` |  | --grime S / --no-grime     weathering strength on walls and pavement (1 = normal) | [main.cpp:1081](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1081) |
+| `--no-instancing` |  | --no-instancing            one draw call per copy of a mesh (to measure what instancing saves) | [main.cpp:1053](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1053) |
+| `--no-lens` |  | --no-lens                  no lens dirt, colour fringing or ghosts | [main.cpp:1077](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1077) |
+| `--no-life` |  | --no-life                  street people are random strangers, not the city's residents | [main.cpp:1188](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1188) |
+| `--no-live-stats` |  | --no-live-stats turn it off. | [main.cpp:1059](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1059) |
+| `--no-occlusion` |  | --no-occlusion             don't skip meshes hidden behind buildings (to measure what it saves) | [main.cpp:1061](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1061) |
+| `--no-patrols` |  | --no-patrols               no police cars come (only K9, fire and EMS): for K9 screenshots with --wanted; | [main.cpp:1586](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1586) |
+| `--no-probe` |  | --no-probe                 reflections show only the sky (no scene probe; to compare) | [main.cpp:1057](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1057) |
+| `--no-taa` |  | --no-taa                   FXAA instead of temporal anti-aliasing | [main.cpp:1069](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1069) |
+| `--no-volumetrics` |  | --no-volumetrics           no sun shafts or lamp halos (volumetric light) | [main.cpp:1079](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1079) |
+| `--noambient` |  | --noambient                people only walk (no benches, groups, buskers, phones, dogs...) | [main.cpp:1388](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1388) |
+| `--nobody` |  | --nobody: no body simulation | [main.cpp:1328](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1328) |
+| `--nopeople` |  | --notraffic / --nopeople   empty streets | [main.cpp:1186](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1186) |
+| `--noprops` |  | --noprops                  don't put props around the start | [main.cpp:1005](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1005) |
+| `--noradio` |  | --noradio                  no police radio sound (dispatch callouts) | [main.cpp:1615](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1615) |
+| `--noservices` |  | --noservices               no police, ambulances or fire engines | [main.cpp:1611](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1611) |
+| `--notraffic` |  | --notraffic / --nopeople   empty streets | [main.cpp:1184](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1184) |
+| `--novsync` |  | --novsync                  don't wait for the monitor (shows the real FPS) | [main.cpp:979](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L979) |
+| `--nowildlife` |  | --nowildlife               no animals or birds | [main.cpp:1625](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1625) |
+| `--occupied-car` | 1 | --occupied-car M           a car of model M at the kerb by the start with people sitting in it | [main.cpp:1021](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1021) |
+| `--opengl` |  | --opengl / --d3d12         pick the renderer (default: Direct3D 12 on Windows) | [main.cpp:960](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L960) |
+| `--orbit` | 3 | --orbit A D H              with --fly-at: put the fly camera D m from the player, A degrees round | [main.cpp:1330](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1330) |
+| `--outfit` | 1 | --outfit a,b,c             what Teo wears from his pack (tee, jeans, bomber, trainers) | [main.cpp:1515](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1515) |
+| `--own-homes` |  | --own-homes: every home already bought (screenshots) | [main.cpp:1318](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1318) |
+| `--pathing` |  |  | [main.cpp:1177](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1177) |
+| `--pathing-demo` |  | --pathing-demo FILE.wav    audio A6: round a corner, through a shop door, a helicopter overhead | [main.cpp:1168](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1168) |
+| `--pathing-demo-phones` |  | --pathing-demo-phones FILE.wav  the same on headphones (the measured KEMAR head) | [main.cpp:1168](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1168) |
+| `--pause-at` | 1 | --pause-at N               freeze the simulation at frame N (keeps drawing; for screenshots) | [main.cpp:1003](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1003) |
+| `--ped-cam` | 4 | --shove-at N S             shove the person --ped-cam frames, sideways at S m/s worth (active ragdoll) | [main.cpp:1534](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1534) |
+| `--phone` | 1 | --phone FRAME              Teo takes his phone out at FRAME | [main.cpp:1333](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1333) |
+| `--phone-911` | 2 | --phone-911 KIND FRAME     Teo calls 911 at FRAME: 1 police, 2 ambulance, 3 fire | [main.cpp:1364](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1364) |
+| `--phone-answer` |  | --phone-ring FRAME         Ma calls at FRAME (--phone-answer: he picks up a second later) | [main.cpp:1362](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1362) |
+| `--phone-app` | 1 | --phone-app NAME           ... and opens home\|contacts\|911\|yapp\|thread\|settings\|camera\|selfie\|gallery\|photo\|doordosh\|amazoom\|lyfted | [main.cpp:1335](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1335) |
+| `--phone-filter` | 1 | --phone-filter N           the camera filter (phone::photoFilters order) | [main.cpp:1358](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1358) |
+| `--phone-pose` | 1 | --phone-pose N             the selfie pose (phone::SelfiePose: 0 smile, 1 peace, 2 thumbs up, 3 point, 4 tough, 5 wave) | [main.cpp:1356](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1356) |
+| `--phone-ring` | 1 | --phone-ring FRAME         Ma calls at FRAME (--phone-answer: he picks up a second later) | [main.cpp:1360](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1360) |
+| `--phone-shoot` | 1 | --phone-shoot FRAME        the phone's camera takes a photo at FRAME (with --phone-app camera or selfie) | [main.cpp:1351](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1351) |
+| `--phone-then` | 2 | --phone-then APP FRAME     switch the phone to APP (gallery, photo, camera...) at FRAME, e.g. after --phone-shoot | [main.cpp:1353](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1353) |
+| `--pistol` |  | --pistol                   start with the pistol in hand (same as --weapon 3) | [main.cpp:1194](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1194) |
+| `--place` | 1 | --place N: start at a place's front door | [main.cpp:1303](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1303) |
+| `--player-at` | 3 | --swim                     with --player-at out on the lake: start in the water, swimming | [main.cpp:1639](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1639) |
+| `--player-cam` | 4 | --player-cam N D A H [L]   from frame N, frame Teo: camera D m away, A degrees round from his front, H m up, | [main.cpp:1522](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1522) |
+| `--poi` | 2 | --poi K D                  start on foot D m in front of wild-country place K, facing it (0 Ironback Outdoor | [main.cpp:1627](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1627) |
+| `--police-lights` | 1 | --police-lights S          brightness of the light bars' wash on the street (1 = normal, 0..3) | [main.cpp:1085](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1085) |
+| `--pool-aim` | 1 | --pool-aim A: turn Teo's aim by A radians first | [main.cpp:1301](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1301) |
+| `--pool-demo` | 1 | Screenshots and checks (--pool-demo): a game with the nearest table's regular, Teo to break. | [main.cpp:1263](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1263) |
+| `--pool-shoot` | 1 | --pool-shoot F: Teo lets the break go at frame F (full power) | [main.cpp:1299](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1299) |
+| `--pose` |  | --pose                     animals spawned by these flags stand still for the camera | [main.cpp:1671](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1671) |
+| `--press-e-at` | 1 | --press-e-at N             press E at frame N (hold it with --hold-e-from N) | [main.cpp:1662](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1662) |
+| `--puddles` | 1 | --puddles P (0..1 standing water, frozen if cold) | [main.cpp:1450](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1450) |
+| `--pump-fire` | 1 | Dev menu / --pump-fire: knock over the nearest pump with its valve failed and light it. Station or -1. | [main.cpp:1146](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1146) |
+| `--punch-at` |  |  | [main.cpp:1205](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1205) |
+| `--radio-demo` | 1 | --radio-demo FILE.wav      write a sample dispatcher callout through the radio to a WAV file, then quit | [main.cpp:1621](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1621) |
+| `--ragdoll-at` | 1 | --ragdoll-at N             on foot: go limp at frame N | [main.cpp:988](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L988) |
+| `--rain` | 1 | --rain R                   falling rain, 0..1 (wets the streets; ripples in the puddles), whatever the weather | [main.cpp:1104](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1104) |
+| `--ray-tracing` |  | --ray-tracing              ray-traced ambient occlusion (Direct3D 12 + DXR 1.1 card) | [main.cpp:1083](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1083) |
+| `--rebuild` | 2 | Dev / --rebuild / tests: wreck the nearest breakable building (within | [main.cpp:1468](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1468) |
+| `--rebuild-gas` | 2 | --rebuild-gas FRAME STAGE: the same for the nearest gas station | [main.cpp:1468](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1468) |
+| `--reflection-strength` | 1 | --reflection-strength S    how strongly glass/water/paint mirror (1 = true to life, 0..2) | [main.cpp:1087](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1087) |
+| `--reflex` | 1 | --reflex 0\|1\|2; -1 = the setting | [main.cpp:1095](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1095) |
+| `--render-scale` | 1 | --render-scale S           draw the world at S x the window's pixels (0.5..1), then upscale | [main.cpp:1089](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1089) |
+| `--repo-board` | 1 | --repo-board N             opens Hook & Crook Recovery's clipboard of repo orders at frame N (gigs/Repo.h) | [main.cpp:1345](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1345) |
+| `--repo-take` | 1 | --repo-take N              takes the picked repo order at frame N | [main.cpp:1347](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1347) |
+| `--require-d3d12` |  | --require-d3d12            quit with an error if Direct3D 12 can't start (instead of falling back to OpenGL) | [main.cpp:964](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L964) |
+| `--road-snow` | 1 | --road-snow MM             then leave MM (water) of packed snow on the roads, unplowed (Snow Command's | [main.cpp:1456](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1456) |
+| `--roadblock` | 2 | --roadblock F N            at frame F, two police cars stand across the road N junctions ahead (drive first: --drive) | [main.cpp:1590](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1590) |
+| `--roadblock-cam` | 4 | --army-roadblock F N       at frame F a Guard roadblock stands N junctions ahead (--roadblock-cam films it) | [main.cpp:1603](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1603) |
+| `--roadblock-spikes` |  | --roadblock-spikes         with --roadblock: a spike strip already out in front of it | [main.cpp:1601](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1601) |
+| `--runtime-body` |  | --runtime-body             Teo without his Blender-built character pack (the body made at startup) | [main.cpp:1007](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1007) |
+| `--scene` | 2 | --scene K N                at frame N, set up a street-life scene near the player and point | [main.cpp:1392](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1392) |
+| `--scissor-doors` |  | --scissor-doors            every car's doors swing up and forward (supercar doors, for a look) | [main.cpp:1019](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1019) |
+| `--screenshot-at` | 2 | --screenshot-at N FILE     save frame N (HUD included) as a .bmp (repeat for more frames) | [main.cpp:967](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L967) |
+| `--sea` | 1 | --sea WIND [FROM]          force the wind over the water (m/s; FROM = compass bearing it blows | [main.cpp:1406](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1406) |
+| `--seed` | 1 | --seed N                   world seed | [main.cpp:956](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L956) |
+| `--semi` | 1 | --semi K: the trailer behind a tractor driven with --drive (0 dry van, 1 tanker, 2 flatbed) | [main.cpp:1023](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1023) |
+| `--sense` |  | --sense                    hold the hunter's eye (C) | [main.cpp:1660](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1660) |
+| `--service-cam` | 5 | --service-cam F W D A H    from frame F, frame the first emergency responder of kind W | [main.cpp:1580](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1580) |
+| `--settings-file` | 1 | --settings-file PATH       read and write settings here instead of the usual place | [main.cpp:1703](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1703) |
+| `--settings-tab` | 1 | --settings-tab N           with --menu settings: which tab (0 display .. 6 accessibility) | [main.cpp:1679](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1679) |
+| `--shoot-ped-at` | 2 | --shoot-ped-at N SEV       shoot the person --ped-cam frames in the chest (SEV 0..1; over 0.55 the legs give out) | [main.cpp:1382](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1382) |
+| `--shove-at` | 2 | --shove-at N S             shove the person --ped-cam frames, sideways at S m/s worth (active ragdoll) | [main.cpp:1379](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1379) |
+| `--shove-player-at` | 2 | --shove-player-at N S      shove the player sideways at S m/s worth (stagger, or down) | [main.cpp:1385](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1385) |
+| `--showroom` |  | --showroom                 line every car model up along the street by the start | [main.cpp:1159](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1159) |
+| `--shuffle-demo` | 1 | --shuffle-demo F: at frame F, a game of shuffleboard (Teo to shoot) | [main.cpp:1291](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1291) |
+| `--shuffle-power` | 1 | --shuffle-shoot F: Teo's swing held for frames [F-N, F) (N from --shuffle-power) | [main.cpp:1295](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1295) |
+| `--shuffle-shoot` | 1 | --shuffle-shoot F: Teo's swing held for frames [F-N, F) (N from --shuffle-power) | [main.cpp:1293](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1293) |
+| `--skate-demo` | 2 | --skate-demo F L: at frame F, a scripted line at the Grindhouse (SkateSession::demo) | [main.cpp:1277](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1277) |
+| `--skip-menu` |  | --skip-menu                straight into the game (test runs with --frames, --pause-at, --camera... skip it anyway) | [main.cpp:1675](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1675) |
+| `--skyscraper` | 2 | Dev / tests / --skyscraper: bring the tower nearest `at` down. how: | [main.cpp:1221](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1221) |
+| `--skyscraper-storey` | 1 | --skyscraper-storey K: the storey whose columns go (default: see bringDownNearest) | [main.cpp:1224](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1224) |
+| `--snake` | 2 | --snake K D                frame 1: a snake of kind K (0 rattler .. 5 cobra) D m ahead | [main.cpp:1646](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1646) |
+| `--snow` | 1 | --snow D                   start with D metres of snow on the ground wherever it is cold enough, | [main.cpp:1454](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1454) |
+| `--sound-gaps-demo` | 1 | --sound-gaps-demo FILE.wav  audio A3: wet road, spray, flat tyre, roller shutter, vault job, tills, new animals | [main.cpp:1169](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1169) |
+| `--span-collapse` | 2 | Dev menu / --span-collapse: bring down the nearest bridge deck (bridge) or El bent within `reach` m. What, or empty. | [main.cpp:1226](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1226) |
+| `--speed-trap` | 2 | --speed-trap F N           at frame F, a patrol car sits with its radar on N junctions ahead | [main.cpp:1598](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1598) |
+| `--steer` | 1 | A/D wheel, F steps off onto a dock or the shore); --throttle/--steer drive it. | [main.cpp:1029](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1029) |
+| `--store-pick-at` | 2 | --store-pick-at N K        at the counter: pick menu line K (1-8) at frame N | [main.cpp:1666](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1666) |
+| `--storm-here` |  | --storm-here               a mature thunderstorm over the player at the start (--supercell-here: a supercell) | [main.cpp:1404](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1404) |
+| `--story-set` | 2 | --story-set KEY VALUE (screenshots, tests) | [main.cpp:1311](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1311) |
+| `--substation` | 2 | --substation N D           start on foot D m in front of substation N's gate (0-10), facing it | [main.cpp:1630](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1630) |
+| `--subtitles` |  | --subtitles                start with subtitles on (the radio's words, the call log and what the police know; U toggles) | [main.cpp:1617](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1617) |
+| `--supercell-here` |  | --storm-here               a mature thunderstorm over the player at the start (--supercell-here: a supercell) | [main.cpp:1435](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1435) |
+| `--swim` |  | --swim                     with --player-at out on the lake: start in the water, swimming | [main.cpp:1410](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1410) |
+| `--tattoo` | 2 | --tattoo D S               ink on Teo (repeatable): design D (0-8, body::tattooDesigns), spot S (0-9, body::BodySpot) | [main.cpp:1519](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1519) |
+| `--textures` | 1 | --textures N               texture size in pixels (512, 1024, 2048; 0 = flat colours only) | [main.cpp:1009](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1009) |
+| `--throttle` | 1 | A/D wheel, F steps off onto a dock or the shore); --throttle/--steer drive it. | [main.cpp:1027](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1027) |
+| `--time` | 1 | --time N                   time of day: 0 noon, 1 golden hour, 2 dusk, 3 night | [main.cpp:970](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L970) |
+| `--tow-demo` | 1 | --tow-demo N               parks a rollback with a car on its deck 9 m ahead of Teo at frame N | [main.cpp:1349](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1349) |
+| `--tower-fire` | 2 | --tower-fire FRAME STOREY: the nearest framed building catches on that storey (+ --hero-skip S) | [main.cpp:1148](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1148) |
+| `--tracks-demo` | 2 | --tracks-demo X Z          lay a sample of tracks in the snow round (X, Z): boots, deer, tyres, a body, birds | [main.cpp:1464](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1464) |
+| `--traffic-stop` | 1 | --traffic-stop F           at frame F a patrol car pulls in behind the player's car and lights it up (drive first: --drive) | [main.cpp:1588](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1588) |
+| `--tyres-at` | 3 | --tyres-at F MASK STATE: at frame F, the player's car's wheels in MASK (1 FL, 2 FR, 4 RL, 8 RR) | [main.cpp:1033](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1033) |
+| `--vehicle-command` | 2 | --vehicle-command F NAME   work a car switch at frame F (signal_left, hazards, lights, high_beams, windows...; repeat) | [main.cpp:1374](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1374) |
+| `--vehicle-menu` | 3 | --vehicle-menu F PAGE TILE the vehicle menu open from frame F on a page (0 radio, 1 vehicle, 2 drive), tile picked | [main.cpp:1370](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1370) |
+| `--vendor` | 1 | --vendor N: stand at a body vendor's counter (frame 3) | [main.cpp:1322](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1322) |
+| `--vendor-pick` | 1 | --vendor-pick N: highlight row N of its menu | [main.cpp:1324](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1324) |
+| `--view` | 3 | --view yaw pitch distance  on-foot camera angle (degrees) and distance | [main.cpp:983](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L983) |
+| `--walk` | 1 | --walk S                   on foot: keep moving forward (S: 1 walk, 2 jog, 3 sprint) | [main.cpp:986](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L986) |
+| `--wanted` | 1 | --wanted N                 at frame 2, somebody calls the police on you (N stars, 1-5) | [main.cpp:1539](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1539) |
+| `--warmup` | 1 | --warmup N                 test runs: simulate the first N frames without drawing them | [main.cpp:1116](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1116) |
+| `--waypoint` | 2 | --waypoint X Z             start with a waypoint here (world metres) | [main.cpp:1259](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1259) |
+| `--weapon` | 1 | --weapon N                 start holding weapon N (0 fists, 1 knife, 2 bat, 3 pistol, 4 SMG, 5 rifle, 6 shotgun, | [main.cpp:1182](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1182) |
+| `--weather` | 1 | --weather NAME             start in this weather: fair, overcast, showery, rainy, thunderstorms, | [main.cpp:1402](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1402) |
+| `--weather-freeze` |  | --weather-speed S          the weather clock runs S x game time (default 8); --weather-freeze holds it still | [main.cpp:1439](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1439) |
+| `--weather-skip` | 1 | --weather-skip S           run the weather S seconds forward before the first frame | [main.cpp:1441](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1441) |
+| `--weather-speed` | 1 | --weather-speed S          the weather clock runs S x game time (default 8); --weather-freeze holds it still | [main.cpp:1437](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1437) |
+| `--wet` |  | --wet                      start with rain-wet streets | [main.cpp:973](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L973) |
+| `--wheel-at` | 1 | --wheel-at N               open the weapon wheel from frame N (for screenshots) | [main.cpp:1377](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1377) |
+| `--wind` | 2 | if set: this wind everywhere instead (--wind) // hair is simulated this close; further, it just follows the head | [main.cpp:975](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L975) |
+| `--world-audio-demo` | 1 | --world-audio-demo FILE.wav write every ambience bed, footsteps on each surface, the El and the animals, then quit | [main.cpp:1687](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1687) |
+| `--world-detail` | 1 | --world-detail M           full building detail (modelled windows) within M metres (default: the setting; 450 = before) | [main.cpp:1047](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1047) |
+| `--write-encounter-script` | 1 | this table (RedlineSandbox --write-encounter-script FILE). | [main.cpp:1500](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1500) |
+| `--write-handling` | 1 | --write-handling FILE: every car's built-in handling as a handling file, then quit | [main.cpp:1692](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1692) |
+| `--write-population` | 1 | The whole table as a population file (`RedlineSandbox --write-population FILE`). | [main.cpp:1694](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L1694) |
 
 ## Environment variables
 
@@ -327,40 +329,40 @@ The code reads **40** `REDLINE_*` environment variables (set them before startin
 | `REDLINE_ANIMAL_PACKS` |  | [AnimalPack.cpp:115](https://github.com/fggngnd-dot/Redline/blob/main/game/src/wildlife/AnimalPack.cpp#L115) |
 | `REDLINE_ASSETS` |  | [Textures.cpp:60](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/Textures.cpp#L60) |
 | `REDLINE_BIKE_DEBUG` |  | [BikeSim.cpp:470](https://github.com/fggngnd-dot/Redline/blob/main/game/src/bikes/BikeSim.cpp#L470) |
-| `REDLINE_BREATH_LOG` |  | [main.cpp:7764](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L7764) |
+| `REDLINE_BREATH_LOG` |  | [main.cpp:7819](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L7819) |
 | `REDLINE_CACHE_DIR` |  | [DiskCache.cpp:145](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/DiskCache.cpp#L145) |
 | `REDLINE_CASCADE_LOG` |  | [Graphics.cpp:777](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/Graphics.cpp#L777) |
-| `REDLINE_CLUTTER_LOG` |  | [main.cpp:8193](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L8193) |
+| `REDLINE_CLUTTER_LOG` |  | [main.cpp:8249](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L8249) |
 | `REDLINE_CRASH_DEBUG` |  | [CrashSystem.cpp:166](https://github.com/fggngnd-dot/Redline/blob/main/game/src/vehicles/softbody/CrashSystem.cpp#L166) |
 | `REDLINE_CRATER_LOG` |  | [DestructionSystem.cpp:276](https://github.com/fggngnd-dot/Redline/blob/main/game/src/destruction/DestructionSystem.cpp#L276) |
-| `REDLINE_D3D12_WARP` | Prefer the fastest graphics card (on laptops: the NVIDIA/AMD one, not the one built into the CPU). | [D3D12Renderer.cpp:961](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L961) |
+| `REDLINE_D3D12_WARP` | Prefer the fastest graphics card (on laptops: the NVIDIA/AMD one, not the one built into the CPU). | [D3D12Renderer.cpp:965](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L965) |
 | `REDLINE_DESTRUCTION_LOG` | REDLINE_DESTRUCTION_LOG=1: once a second, what each woken building is doing. | [DestructionSystem.cpp:1224](https://github.com/fggngnd-dot/Redline/blob/main/game/src/destruction/DestructionSystem.cpp#L1224) |
 | `REDLINE_DLSS_EMULATE` |  | [Streamline.cpp:50](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/Streamline.cpp#L50) |
-| `REDLINE_DLSS_JITTER_SIGN` | "1,-1" (default), for checking on a real card | [D3D12Renderer.cpp:3194](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L3194) |
-| `REDLINE_DLSS_MIP_BIAS` |  | [D3D12Renderer.cpp:2591](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L2591) |
+| `REDLINE_DLSS_JITTER_SIGN` | "1,-1" (default), for checking on a real card | [D3D12Renderer.cpp:3249](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L3249) |
+| `REDLINE_DLSS_MIP_BIAS` |  | [D3D12Renderer.cpp:2642](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L2642) |
 | `REDLINE_DUMP_SKIN` |  | [HumanDetail.cpp:627](https://github.com/fggngnd-dot/Redline/blob/main/game/src/HumanDetail.cpp#L627) |
-| `REDLINE_EXPOSURE_LOG` | tuning: print the measurement | [GLRenderer.cpp:1310](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L1310) |
+| `REDLINE_EXPOSURE_LOG` | tuning: print the measurement | [GLRenderer.cpp:1382](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L1382) |
 | `REDLINE_FACADE_LOG` |  | [Facades.cpp:505](https://github.com/fggngnd-dot/Redline/blob/main/game/src/destruction/Facades.cpp#L505) |
-| `REDLINE_FRAME_LOG` | Test runs: note how the car is doing once a second. | [main.cpp:9067](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L9067) |
+| `REDLINE_FRAME_LOG` | Test runs: note how the car is doing once a second. | [main.cpp:9123](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L9123) |
 | `REDLINE_FUR` | "off": plain coats (to compare) | [AnimalMeshes.cpp:402](https://github.com/fggngnd-dot/Redline/blob/main/game/src/wildlife/AnimalMeshes.cpp#L402) |
-| `REDLINE_HITCH_MS` | Frames slower than this are logged with their CPU breakdown and any first-use work (REDLINE_HITCH_MS overrides; 50 ms = a frame at 20 FPS, which anyone notices at 60). | [main.cpp:4537](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L4537) |
+| `REDLINE_HITCH_MS` | Frames slower than this are logged with their CPU breakdown and any first-use work (REDLINE_HITCH_MS overrides; 50 ms = a frame at 20 FPS, which anyone notices at 60). | [main.cpp:4567](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L4567) |
 | `REDLINE_HIT_LOG` |  | [Pedestrians.cpp:1576](https://github.com/fggngnd-dot/Redline/blob/main/game/src/Pedestrians.cpp#L1576) |
 | `REDLINE_MARKS_LOG` |  | [BlastMarks.cpp:154](https://github.com/fggngnd-dot/Redline/blob/main/game/src/destruction/BlastMarks.cpp#L154) |
 | `REDLINE_NO_CACHE` |  | [DiskCache.cpp:136](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/DiskCache.cpp#L136) |
-| `REDLINE_NO_CRASH_DIALOG` |  | [main.cpp:9129](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L9129) |
+| `REDLINE_NO_CRASH_DIALOG` |  | [main.cpp:9185](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L9185) |
 | `REDLINE_NO_DLSS` |  | [Streamline.cpp:268](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/Streamline.cpp#L268) |
-| `REDLINE_NO_DRED` |  | [D3D12Renderer.cpp:951](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L951) |
-| `REDLINE_NO_ENCOUNTERS` | Random street events (encounters/Encounters.h). | [main.cpp:2249](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L2249) |
+| `REDLINE_NO_DRED` |  | [D3D12Renderer.cpp:955](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L955) |
+| `REDLINE_NO_ENCOUNTERS` | Random street events (encounters/Encounters.h). | [main.cpp:2259](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L2259) |
 | `REDLINE_NO_LIFE` |  | [Simulation.cpp:382](https://github.com/fggngnd-dot/Redline/blob/main/game/src/Simulation.cpp#L382) |
 | `REDLINE_OCCLUSION_DUMP` |  | [Graphics.cpp:402](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/Graphics.cpp#L402) |
 | `REDLINE_PHOTO_DIR` |  | [PhoneView.cpp:695](https://github.com/fggngnd-dot/Redline/blob/main/game/src/phone/PhoneView.cpp#L695) |
-| `REDLINE_PROBE_DUMP` | Debugging (env REDLINE_PROBE_DUMP=1, on screenshot frames): draw every face and save them next to the screenshot. | [GLRenderer.cpp:813](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L813) |
+| `REDLINE_PROBE_DUMP` | Debugging (env REDLINE_PROBE_DUMP=1, on screenshot frames): draw every face and save them next to the screenshot. | [GLRenderer.cpp:883](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L883) |
 | `REDLINE_PROBE_LOG` |  | [Graphics.cpp:356](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/Graphics.cpp#L356) |
-| `REDLINE_REQUIRE_DXC` |  | [D3D12Renderer.cpp:1366](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1366) |
+| `REDLINE_REQUIRE_DXC` |  | [D3D12Renderer.cpp:1379](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1379) |
 | `REDLINE_ROUTER_DEBUG` |  | [LandRouter.cpp:332](https://github.com/fggngnd-dot/Redline/blob/main/game/src/roads/LandRouter.cpp#L332) |
 | `REDLINE_SAVE_DIR` |  | [SaveGame.cpp:41](https://github.com/fggngnd-dot/Redline/blob/main/game/src/story/SaveGame.cpp#L41) |
-| `REDLINE_SHADER_COMPILER` | "fxc" = stay on Shader Model 5.0 | [D3D12Renderer.cpp:1370](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1370) |
-| `REDLINE_SHOW_AO` | debugging: draw only the occlusion | [GLRenderer.cpp:1156](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L1156) |
-| `REDLINE_TREE_LOG` |  | [main.cpp:8098](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L8098) |
-| `REDLINE_TRI_REPORT` |  | [GLRenderer.cpp:787](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L787) |
-| `REDLINE_WATER_DEBUG` |  | [Simulation.cpp:933](https://github.com/fggngnd-dot/Redline/blob/main/game/src/Simulation.cpp#L933) |
+| `REDLINE_SHADER_COMPILER` | "fxc" = stay on Shader Model 5.0 | [D3D12Renderer.cpp:1383](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1383) |
+| `REDLINE_SHOW_AO` | debugging: draw only the occlusion | [GLRenderer.cpp:1228](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L1228) |
+| `REDLINE_TREE_LOG` |  | [main.cpp:8154](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L8154) |
+| `REDLINE_TRI_REPORT` |  | [GLRenderer.cpp:857](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L857) |
+| `REDLINE_WATER_DEBUG` |  | [Simulation.cpp:936](https://github.com/fggngnd-dot/Redline/blob/main/game/src/Simulation.cpp#L936) |

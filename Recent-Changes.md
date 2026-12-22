@@ -6,6 +6,8 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-22 | [#254](https://github.com/fggngnd-dot/Redline/pull/254) | Living city L12: lives that move on (deaths stick, funerals, turnover, leaving town) |
+| 2026-12-22 | [#258](https://github.com/fggngnd-dot/Redline/pull/258) | Wiki: links that work inside tables |
 | 2026-12-22 | [#252](https://github.com/fggngnd-dot/Redline/pull/252) | Clouds C2: cloud shadow map, ragged storm bases, glory rings, night city glow |
 | 2026-12-22 | [#250](https://github.com/fggngnd-dot/Redline/pull/250) | Skyscrapers that come down whole or in part (destruction S1+S2) |
 | 2026-12-22 | [#247](https://github.com/fggngnd-dot/Redline/pull/247) | A GitHub wiki for Redline, built from docs/wiki and the code |
@@ -64,5 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#162](https://github.com/fggngnd-dot/Redline/pull/162) | DLSS Frame Generation + NVIDIA Reflex (D3D12) — P4 |
 | 2026-12-20 | [#159](https://github.com/fggngnd-dot/Redline/pull/159) | Trees T7: Ironback rocks, crags, scree and real cliff faces |
 | 2026-12-20 | [#160](https://github.com/fggngnd-dot/Redline/pull/160) | Audio A1: 3D placement (air, Doppler, head model, walls) |
-| 2026-12-20 | [#158](https://github.com/fggngnd-dot/Redline/pull/158) | Characters C5: Teo's hair groom and real brows |
-| 2026-12-19 | [#157](https://github.com/fggngnd-dot/Redline/pull/157) | DLSS Super Resolution through NVIDIA Streamline (D3D12) — P3 |
