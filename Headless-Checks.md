@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every time `main` changes. Edit the code (or the script), not this page._
 
-Redline has **58 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [Testing and CI](Testing-and-CI).
+Redline has **60 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [Testing and CI](Testing-and-CI).
 
 Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) or `out/build/unix-release/bin/RedlineMapChecks` (Linux).
 
@@ -16,6 +16,7 @@ Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) 
 | `RedlineBodyChecks` | The player's body: cores, habits and withdrawal, injuries healing, sickness, fitness and weight, the experimental vial, saving. | [BodyChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/BodyChecks.cpp) |
 | `RedlineCameraChecks` | The cinematic camera: lenses, the operator's springs at any frame rate, cuts and blends, the 180-degree line, riding on fast cars, walls, `shot` steps. | [CameraChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/CameraChecks.cpp) |
 | `RedlineCharacterChecks` | Character packs built in Blender (tools/characters): Teo's pack loads with its own shape and skin maps on the shared skeleton. | [CharacterChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/CharacterChecks.cpp) |
+| `RedlineCityGlowChecks` | The island's night sky glow grid (for the clouds): lamps by fixture + windows. | [CityGlowChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/CityGlowChecks.cpp) |
 | `RedlineCityServicesChecks` | City services: the garbage and sweeping calendar, block faces, a garbage truck emptying a block's carts, a sweeper, a parking aide's ticket, a tow, and your own car towed to the auto pound and bought back. | [CityServicesChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/CityServicesChecks.cpp) |
 | `RedlineCloudChecks` | Volumetric clouds C1: the noise, the density, light through cloud, the game's weather map and the gameplay questions (in cloud, sight, visibility). | [CloudChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/CloudChecks.cpp) |
 | `RedlineClusterChecks` | Virtual geometry G1: clusters keep every triangle, culling never drops a visible one (frustum, facing away, behind occluders), draw ranges stay few, and a real downtown chunk: cluster count, build time, what a street camera skips. | [ClusterChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/ClusterChecks.cpp) |
@@ -46,6 +47,7 @@ Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) 
 | `RedlineNeonChecks` | Neon signs: lettering, tube meshes, line lights, flicker sums, chunk removal. | [NeonChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/NeonChecks.cpp) |
 | `RedlineNewsCrewChecks` |  | [NewsCrewChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/NewsCrewChecks.cpp) |
 | `RedlinePhoneChecks` | Teo's phone: calls in and out, texts, missed calls, busy and silent, 911 sending real units (and tracing false calls), the phone-at-the-wheel ticket, the keys while it's up, saving, and its real recorded sounds. | [PhoneChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/PhoneChecks.cpp) |
+| `RedlinePhotometryChecks` | Real light fixtures (Unreal 5.9 study U6): blackbody/sodium/mercury colours, white balance, lumens against measured street lighting, dying sodium cycle. | [PhotometryChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/PhotometryChecks.cpp) |
 | `RedlinePhysicsChecks` |  | [PhysicsChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/PhysicsChecks.cpp) |
 | `RedlinePlaytestChecks` | Fixes from the first Windows playtest: walking into cars, death and the hospital, panic fading. | [PlaytestChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/PlaytestChecks.cpp) |
 | `RedlinePoolChecks` | Bar games (gigs J7): the pool table's physics against real billiards numbers, eight-ball's rules, the computer players. | [PoolChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/PoolChecks.cpp) |

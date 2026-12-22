@@ -2,10 +2,13 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-22 05:03 UTC** there are **47 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-22 05:56 UTC** there are **50 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#268](https://github.com/fggngnd-dot/Redline/pull/268) | DLSS: set frame-based resource tagging so Streamline accepts our tags | 2026-12-22 |  |
+| [#267](https://github.com/fggngnd-dot/Redline/pull/267) | Springfield's streets by year: lamps, signals, meters, mailboxes, phone booths, stop signs | 2026-12-22 |  |
+| [#266](https://github.com/fggngnd-dot/Redline/pull/266) | The Collection: 24 one-off cars modelled in Blender | 2026-12-22 |  |
 | [#265](https://github.com/fggngnd-dot/Redline/pull/265) | Unreal 5.9: soft lamp glow, wall detail maps + damp, physical sky colours, kerb weeds | 2026-12-22 |  |
 | [#264](https://github.com/fggngnd-dot/Redline/pull/264) | Springfield's public square, building by building and year by year | 2026-12-22 |  |
 | [#263](https://github.com/fggngnd-dot/Redline/pull/263) | Living city L13: residents' own feuds (neighbours, exes, family, workmates) | 2026-12-22 |  |
