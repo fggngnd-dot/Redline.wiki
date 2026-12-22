@@ -2,18 +2,21 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-22 03:36 UTC** there are **44 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-22 05:03 UTC** there are **47 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#265](https://github.com/fggngnd-dot/Redline/pull/265) | Unreal 5.9: soft lamp glow, wall detail maps + damp, physical sky colours, kerb weeds | 2026-12-22 |  |
+| [#264](https://github.com/fggngnd-dot/Redline/pull/264) | Springfield's public square, building by building and year by year | 2026-12-22 |  |
+| [#263](https://github.com/fggngnd-dot/Redline/pull/263) | Living city L13: residents' own feuds (neighbours, exes, family, workmates) | 2026-12-22 |  |
+| [#262](https://github.com/fggngnd-dot/Redline/pull/262) | Time every part of the simulation step, and name what's left over | 2026-12-22 |  |
 | [#261](https://github.com/fggngnd-dot/Redline/pull/261) | Time travel: one era at a time, 1920s and 1871 Shy Town first look | 2026-12-22 |  |
 | [#260](https://github.com/fggngnd-dot/Redline/pull/260) | Time travel game: Springfield, Missouri, and a working time panel | 2026-12-22 |  |
 | [#259](https://github.com/fggngnd-dot/Redline/pull/259) | Skyscraper dust: jets from every crushed storey and a surge down the streets (S3a) | 2026-12-22 |  |
 | [#257](https://github.com/fggngnd-dot/Redline/pull/257) | Clouds C3 part 1: cirrus layer, softer stratocumulus decks, rounded cumulus | 2026-12-22 |  |
 | [#256](https://github.com/fggngnd-dot/Redline/pull/256) | Time travel game: a time car that jumps, hovers and flies | 2026-12-22 |  |
 | [#255](https://github.com/fggngnd-dot/Redline/pull/255) | Build: inline fully in MSVC RelWithDebInfo (/Ob1 to /Ob2) | 2026-12-22 |  |
-| [#253](https://github.com/fggngnd-dot/Redline/pull/253) | HF1: expression wrinkles, blood flow and light through thin skin | 2026-12-21 |  |
-| [#251](https://github.com/fggngnd-dot/Redline/pull/251) | Unreal 5.9 U1 local exposure + U6 calibrated look (PBR range view, real light fixtures, sky glow grid, film curve) | 2026-12-21 |  |
+| [#253](https://github.com/fggngnd-dot/Redline/pull/253) | Lifelike faces: wrinkle maps, blood flow, thin skin (HF1) + strand hair and lashes (HF6) | 2026-12-21 |  |
 | [#248](https://github.com/fggngnd-dot/Redline/pull/248) | Bring vvslov's Heroine into Redline, fix lips, dress the crowd by lifestyle | 2026-12-21 |  |
 | [#246](https://github.com/fggngnd-dot/Redline/pull/246) | Magic Formula tyres, traction control, the lifted F-1500 Ridgeback and Air One follow-through | 2026-12-21 |  |
 | [#245](https://github.com/fggngnd-dot/Redline/pull/245) | CI: run Windows on three runners (checks + two halves of the D3D12 frames) | 2026-12-21 |  |
@@ -29,7 +32,7 @@ As of **2026-12-22 03:36 UTC** there are **44 open pull requests**: features tha
 | [#224](https://github.com/fggngnd-dot/Redline/pull/224) | City services M9: storm-damage crews (chip truck, line crew, pump truck, sewer crew) | 2026-12-20 |  |
 | [#220](https://github.com/fggngnd-dot/Redline/pull/220) | Shops S1-S3: real refuelling, food marts, walk-in kiosks with clerks, Redline Customs | 2026-12-20 |  |
 | [#218](https://github.com/fggngnd-dot/Redline/pull/218) | Wildlife W2 part 2 to W9: sculpted bodies, IK, seasons, carcasses, roads, hunting depth, fishing, birds up close | 2026-12-20 |  |
-| [#217](https://github.com/fggngnd-dot/Redline/pull/217) | Looks LB1 + LB3 + LB4: looks feed the police, deeper body sim, tattoo parlours, piercings and jewelry physics | 2026-12-20 |  |
+| [#217](https://github.com/fggngnd-dot/Redline/pull/217) | Looks LB1-LB4: looks and heat, barbers, tattoo parlours, piercings and jewelry | 2026-12-20 |  |
 | [#216](https://github.com/fggngnd-dot/Redline/pull/216) | Rooms behind every window, and neon all over Shy Town | 2026-12-20 |  |
 | [#215](https://github.com/fggngnd-dot/Redline/pull/215) | Gunplay G1-G6: real bullets, recoil, reloads and jams, 26 modelled guns, flash and brass, real gun sounds | 2026-12-20 |  |
 | [#214](https://github.com/fggngnd-dot/Redline/pull/214) | Pause map: street map, building footprints, 3D view with rising buildings, fog of war | 2026-12-20 |  |
