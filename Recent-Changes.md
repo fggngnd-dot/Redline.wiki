@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-22 | [#245](https://github.com/fggngnd-dot/Redline/pull/245) | CI: run Windows on three runners (checks + two halves of the D3D12 frames) |
 | 2026-12-22 | [#251](https://github.com/fggngnd-dot/Redline/pull/251) | Unreal 5.9 U1 local exposure + U6 calibrated look (PBR range view, real light fixtures, sky glow grid, film curve) |
 | 2026-12-22 | [#240](https://github.com/fggngnd-dot/Redline/pull/240) | C10: every NPC's clothes move (cloth guides as GPU skin bones) |
 | 2026-12-22 | [#191](https://github.com/fggngnd-dot/Redline/pull/191) | C7: Shy Town's people library (40 bodies and faces in refitted real garments) |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#173](https://github.com/fggngnd-dot/Redline/pull/173) | Characters C6: rain, sweat, dirt, blood and tattoos on Teo |
 | 2026-12-20 | [#161](https://github.com/fggngnd-dot/Redline/pull/161) | Virtual geometry G1: clusters + per-cluster culling |
 | 2026-12-20 | [#167](https://github.com/fggngnd-dot/Redline/pull/167) | Audio A2-A5: real recorded spaces, sound gaps, adaptive score |
-| 2026-12-20 | [#164](https://github.com/fggngnd-dot/Redline/pull/164) | Map shape M7a: island towns get their own houses |
