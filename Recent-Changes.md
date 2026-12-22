@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-22 | [#277](https://github.com/fggngnd-dot/Redline/pull/277) | What you change in 1955 is there in 2026: a saved sign, an oak, a parking lot, and a newspaper |
 | 2026-12-22 | [#214](https://github.com/fggngnd-dot/Redline/pull/214) | Pause map: street map, building footprints, 3D view with rising buildings, fog of war |
 | 2026-12-22 | [#273](https://github.com/fggngnd-dot/Redline/pull/273) | 1955 reacts to the time car, and nothing modern goes back with it |
 | 2026-12-22 | [#290](https://github.com/fggngnd-dot/Redline/pull/290) | Springfield's police and ambulance drive 1950s cars |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#203](https://github.com/fggngnd-dot/Redline/pull/203) | Wildlife W2 part 1: sculpted whitetail, animal pack pipeline, heads face forward |
 | 2026-12-20 | [#165](https://github.com/fggngnd-dot/Redline/pull/165) | Living city L1-L6: residents, their days, memory, reputation, case files and detectives |
 | 2026-12-20 | [#198](https://github.com/fggngnd-dot/Redline/pull/198) | Storm glass: wind breaks windows only across its path |
-| 2026-12-20 | [#185](https://github.com/fggngnd-dot/Redline/pull/185) | Fighting F1-F3: bodies and impact, counters and catches, holds on Teo |

@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-22 20:15 UTC** there are **46 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-22 21:12 UTC** there are **45 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
@@ -11,7 +11,6 @@ As of **2026-12-22 20:15 UTC** there are **46 open pull requests**: features tha
 | [#285](https://github.com/fggngnd-dot/Redline/pull/285) | Lake ice: settle the winter's ice across threads at start-up | 2026-12-22 |  |
 | [#283](https://github.com/fggngnd-dot/Redline/pull/283) | Damaged cars: re-bend each wreck at most every 0.12 s, within 3 ms a frame | 2026-12-22 |  |
 | [#280](https://github.com/fggngnd-dot/Redline/pull/280) | Speed fixes from the playtests: loading screen, people pile-up, boat traffic, blood pools | 2026-12-22 |  |
-| [#277](https://github.com/fggngnd-dot/Redline/pull/277) | What you change in 1955 is there in 2026: a saved sign, an oak, a parking lot, and a newspaper | 2026-12-22 |  |
 | [#276](https://github.com/fggngnd-dot/Redline/pull/276) | Springfield's calendar: the 1953 cobra scare and live television in 1955 | 2026-12-22 |  |
 | [#271](https://github.com/fggngnd-dot/Redline/pull/271) | Build presets so cmake --build --preset x64-release works | 2026-12-22 |  |
 | [#269](https://github.com/fggngnd-dot/Redline/pull/269) | The Collection: 24 one-off cars, refined twice, with wheel fit and working parts | 2026-12-22 |  |
