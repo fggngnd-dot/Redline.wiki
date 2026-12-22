@@ -4,7 +4,7 @@ _This page is generated from the code by `tools/wiki/build_wiki.py` every time `
 
 Where everything lives, folder by folder, with its size. The engine (`engine/`) is a reusable library with no game code in it; the game (`game/src/`) is built on top of it. See [Engine Overview](Engine-Overview) and [Game Systems](Game-Systems) for what the pieces do.
 
-**258,912 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
+**258,916 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
 
 
 ## Engine
@@ -18,7 +18,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`engine/src/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src) | 24 | 7,208 | Clouds, Clusters, Crash, DiskCache, FlyCamera, Font, Frustum, Graphics, HersheyFonts, Image, LocalLights, Log, Mesh, MeshBuilder, ... (24 in all) |  |
 | [`engine/src/anim/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/anim) | 3 | 977 | MotionClip, PoseBlend, Skeleton |  |
 | [`engine/src/audio/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/audio) | 6 | 1,684 | Acoustics, Audio, Music, Reverb, SoundBank |  |
-| [`engine/src/d3d12/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/d3d12) | 8 | 9,943 | D3D12Renderer, DxcCompiler, Streamline | The Direct3D 12 renderer: Redline's main renderer on Windows. Frame, in order: 1. Shadows: four cascades (sharp up close, wide far away) from the sun. 2. Scene: every visible mesh, lit with physically... |
+| [`engine/src/d3d12/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/d3d12) | 8 | 9,947 | D3D12Renderer, DxcCompiler, Streamline | The Direct3D 12 renderer: Redline's main renderer on Windows. Frame, in order: 1. Shadows: four cascades (sharp up close, wide far away) from the sun. 2. Scene: every visible mesh, lit with physically... |
 | [`engine/src/gl/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/gl) | 8 | 6,388 | GL, GLRenderer, Shader | Redline's own tiny OpenGL 3.3 loader. OpenGL functions live in the graphics driver and must be looked up at runtime. Instead of pulling in a generated loader, we list exactly the functions the engine... |
 | [`engine/src/physics/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/physics) | 6 | 2,511 | CharacterController, CollisionStreamer, Coupling, Humanoid, PhysicsWorld, Vehicle |  |
 | [`engine/src/platform/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/platform) | 1 | 167 | Speech |  |

@@ -6,6 +6,11 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-22 | [#267](https://github.com/fggngnd-dot/Redline/pull/267) | Springfield's streets by year: lamps, signals, meters, mailboxes, phone booths, stop signs |
+| 2026-12-22 | [#264](https://github.com/fggngnd-dot/Redline/pull/264) | Springfield's public square, building by building and year by year |
+| 2026-12-22 | [#260](https://github.com/fggngnd-dot/Redline/pull/260) | Time travel game: Springfield, Missouri, and a working time panel |
+| 2026-12-22 | [#256](https://github.com/fggngnd-dot/Redline/pull/256) | Time travel game: a time car that jumps, hovers and flies |
+| 2026-12-22 | [#268](https://github.com/fggngnd-dot/Redline/pull/268) | DLSS: set frame-based resource tagging so Streamline accepts our tags |
 | 2026-12-22 | [#245](https://github.com/fggngnd-dot/Redline/pull/245) | CI: run Windows on three runners (checks + two halves of the D3D12 frames) |
 | 2026-12-22 | [#251](https://github.com/fggngnd-dot/Redline/pull/251) | Unreal 5.9 U1 local exposure + U6 calibrated look (PBR range view, real light fixtures, sky glow grid, film curve) |
 | 2026-12-22 | [#240](https://github.com/fggngnd-dot/Redline/pull/240) | C10: every NPC's clothes move (cloth guides as GPU skin bones) |
@@ -61,8 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#175](https://github.com/fggngnd-dot/Redline/pull/175) | Audio A6: sound round corners, through doors, and a measured head for headphones |
 | 2026-12-20 | [#166](https://github.com/fggngnd-dot/Redline/pull/166) | Teo's phone P2: camera, selfies and the Pix gallery |
 | 2026-12-20 | [#172](https://github.com/fggngnd-dot/Redline/pull/172) | Winter S5: lake and harbour ice |
-| 2026-12-20 | [#170](https://github.com/fggngnd-dot/Redline/pull/170) | Frame-time regression checks in CI + benchmark history — P5 |
-| 2026-12-20 | [#171](https://github.com/fggngnd-dot/Redline/pull/171) | Trees T8: felled trees on physics, windthrow, snow on the boughs |
-| 2026-12-20 | [#173](https://github.com/fggngnd-dot/Redline/pull/173) | Characters C6: rain, sweat, dirt, blood and tattoos on Teo |
-| 2026-12-20 | [#161](https://github.com/fggngnd-dot/Redline/pull/161) | Virtual geometry G1: clusters + per-cluster culling |
-| 2026-12-20 | [#167](https://github.com/fggngnd-dot/Redline/pull/167) | Audio A2-A5: real recorded spaces, sound gaps, adaptive score |
