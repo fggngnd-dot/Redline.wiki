@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-22 | [#281](https://github.com/fggngnd-dot/Redline/pull/281) | DLSS: treat Streamline's out-of-VRAM warning as a warning |
 | 2026-12-22 | [#289](https://github.com/fggngnd-dot/Redline/pull/289) | CI: newer pushes cancel a branch's older README pictures check |
 | 2026-12-22 | [#278](https://github.com/fggngnd-dot/Redline/pull/278) | Dress 1950s Springfield in real 1950s clothes |
 | 2026-12-22 | [#270](https://github.com/fggngnd-dot/Redline/pull/270) | 1950s cars in Springfield's streets |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#179](https://github.com/fggngnd-dot/Redline/pull/179) | Crash reports, minidumps, GPU DRED breadcrumbs, log file — P6 |
 | 2026-12-20 | [#177](https://github.com/fggngnd-dot/Redline/pull/177) | Destruction D9: gunfire, cars and storms break the street |
 | 2026-12-20 | [#182](https://github.com/fggngnd-dot/Redline/pull/182) | Winter S6: people in the cold |
-| 2026-12-20 | [#168](https://github.com/fggngnd-dot/Redline/pull/168) | City services M7: street vendors (paleteros, eloteros, tamales, hot dogs, StreetWiser, Mister Melty) |
