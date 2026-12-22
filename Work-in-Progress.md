@@ -2,10 +2,13 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-22 09:40 UTC** there are **54 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-22 11:03 UTC** there are **53 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#287](https://github.com/fggngnd-dot/Redline/pull/287) | Fix a crash after a world swap; HUD date follows the season calendar | 2026-12-22 |  |
+| [#286](https://github.com/fggngnd-dot/Redline/pull/286) | The car radio plays the year you land in | 2026-12-22 |  |
+| [#285](https://github.com/fggngnd-dot/Redline/pull/285) | Lake ice: settle the winter's ice across threads at start-up | 2026-12-22 |  |
 | [#284](https://github.com/fggngnd-dot/Redline/pull/284) | Real Springfield shops and glass neon signs for the past | 2026-12-22 |  |
 | [#283](https://github.com/fggngnd-dot/Redline/pull/283) | Damaged cars: re-bend each wreck at most every 0.12 s, within 3 ms a frame | 2026-12-22 |  |
 | [#282](https://github.com/fggngnd-dot/Redline/pull/282) | Letter every sign in one font (Oswald), set in one place | 2026-12-22 |  |
@@ -16,18 +19,14 @@ As of **2026-12-22 09:40 UTC** there are **54 open pull requests**: features tha
 | [#276](https://github.com/fggngnd-dot/Redline/pull/276) | Springfield's calendar: the 1953 cobra scare and live television in 1955 | 2026-12-22 |  |
 | [#273](https://github.com/fggngnd-dot/Redline/pull/273) | 1955 reacts to the time car, and nothing modern goes back with it | 2026-12-22 |  |
 | [#271](https://github.com/fggngnd-dot/Redline/pull/271) | Build presets so cmake --build --preset x64-release works | 2026-12-22 |  |
-| [#270](https://github.com/fggngnd-dot/Redline/pull/270) | 1950s cars in Springfield's streets | 2026-12-22 |  |
 | [#269](https://github.com/fggngnd-dot/Redline/pull/269) | The Collection: 24 one-off cars, refined twice, with wheel fit and working parts | 2026-12-22 |  |
 | [#265](https://github.com/fggngnd-dot/Redline/pull/265) | Unreal 5.9: soft lamp glow, wall detail maps + damp, physical sky colours, kerb weeds | 2026-12-22 |  |
 | [#263](https://github.com/fggngnd-dot/Redline/pull/263) | Living city L13: residents' own feuds (neighbours, exes, family, workmates) | 2026-12-22 |  |
-| [#261](https://github.com/fggngnd-dot/Redline/pull/261) | Time travel: one era at a time, 1920s and 1871 Shy Town first look | 2026-12-22 |  |
 | [#259](https://github.com/fggngnd-dot/Redline/pull/259) | Skyscraper dust: jets from every crushed storey and a surge down the streets (S3a) | 2026-12-22 |  |
 | [#257](https://github.com/fggngnd-dot/Redline/pull/257) | Clouds C3 part 1: cirrus layer, softer stratocumulus decks, rounded cumulus | 2026-12-22 |  |
-| [#255](https://github.com/fggngnd-dot/Redline/pull/255) | Build: inline fully in MSVC RelWithDebInfo (/Ob1 to /Ob2) | 2026-12-22 |  |
 | [#253](https://github.com/fggngnd-dot/Redline/pull/253) | Lifelike faces: wrinkle maps, blood flow, thin skin (HF1) + strand hair and lashes (HF6) | 2026-12-21 |  |
 | [#248](https://github.com/fggngnd-dot/Redline/pull/248) | Bring vvslov's Heroine into Redline, fix lips, dress the crowd by lifestyle | 2026-12-21 |  |
 | [#246](https://github.com/fggngnd-dot/Redline/pull/246) | Magic Formula tyres, traction control, the lifted F-1500 Ridgeback and Air One follow-through | 2026-12-21 |  |
-| [#243](https://github.com/fggngnd-dot/Redline/pull/243) | Sunday night playtest fixes: one hip-hop title song, settings Apply prompt, unbreakable painted windows, no slow motion | 2026-12-21 |  |
 | [#242](https://github.com/fggngnd-dot/Redline/pull/242) | Prop kits PK1-PK10 (less PK8) and the zone layer: roofs, wall lights, back lots, fences, shopfronts, loading bays, farms, billboards, district wealth | 2026-12-21 |  |
 | [#239](https://github.com/fggngnd-dot/Redline/pull/239) | Fleet F3: motorbikes and dirt bikes | 2026-12-20 |  |
 | [#238](https://github.com/fggngnd-dot/Redline/pull/238) | Water W1/W2 (FFT detail, depth colour, shore foam, ripples) + Boats B2 (waterjets, three jet skis in Blender) | 2026-12-20 |  |

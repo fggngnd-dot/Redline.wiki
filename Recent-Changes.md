@@ -6,6 +6,9 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-22 | [#270](https://github.com/fggngnd-dot/Redline/pull/270) | 1950s cars in Springfield's streets |
+| 2026-12-22 | [#243](https://github.com/fggngnd-dot/Redline/pull/243) | Sunday night playtest fixes: one hip-hop title song, settings Apply prompt, unbreakable painted windows, no slow motion |
+| 2026-12-22 | [#255](https://github.com/fggngnd-dot/Redline/pull/255) | Build: inline fully in MSVC RelWithDebInfo (/Ob1 to /Ob2) |
 | 2026-12-22 | [#267](https://github.com/fggngnd-dot/Redline/pull/267) | Springfield's streets by year: lamps, signals, meters, mailboxes, phone booths, stop signs |
 | 2026-12-22 | [#264](https://github.com/fggngnd-dot/Redline/pull/264) | Springfield's public square, building by building and year by year |
 | 2026-12-22 | [#260](https://github.com/fggngnd-dot/Redline/pull/260) | Time travel game: Springfield, Missouri, and a working time panel |
@@ -63,6 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#168](https://github.com/fggngnd-dot/Redline/pull/168) | City services M7: street vendors (paleteros, eloteros, tamales, hot dogs, StreetWiser, Mister Melty) |
 | 2026-12-20 | [#181](https://github.com/fggngnd-dot/Redline/pull/181) | Keep Teo's head on his neck (fix broken idle head data) |
 | 2026-12-20 | [#144](https://github.com/fggngnd-dot/Redline/pull/144) | B3: Building catalog (use, access tier, facade per lot) |
-| 2026-12-20 | [#175](https://github.com/fggngnd-dot/Redline/pull/175) | Audio A6: sound round corners, through doors, and a measured head for headphones |
-| 2026-12-20 | [#166](https://github.com/fggngnd-dot/Redline/pull/166) | Teo's phone P2: camera, selfies and the Pix gallery |
-| 2026-12-20 | [#172](https://github.com/fggngnd-dot/Redline/pull/172) | Winter S5: lake and harbour ice |
