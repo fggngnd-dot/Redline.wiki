@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every time `main` changes. Edit the code (or the script), not this page._
 
-Redline has **61 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [Testing and CI](Testing-and-CI).
+Redline has **62 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [Testing and CI](Testing-and-CI).
 
 Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) or `out/build/unix-release/bin/RedlineMapChecks` (Linux).
 
@@ -46,6 +46,7 @@ Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) 
 | `RedlineMusicChecks` | The adaptive score (audio A4/A5): the director, the cue, the player's timing, ducking. | [MusicChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/MusicChecks.cpp) |
 | `RedlineNeonChecks` | Neon signs: lettering, tube meshes, line lights, flicker sums, chunk removal. | [NeonChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/NeonChecks.cpp) |
 | `RedlineNewsCrewChecks` |  | [NewsCrewChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/NewsCrewChecks.cpp) |
+| `RedlinePeriodClothesChecks` | The clothes of the past: both wardrobes load sound, and everyone in 1955 is dressed from them for the weather, while today's crowd stays as it was. | [PeriodClothesChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/PeriodClothesChecks.cpp) |
 | `RedlinePhoneChecks` | Teo's phone: calls in and out, texts, missed calls, busy and silent, 911 sending real units (and tracing false calls), the phone-at-the-wheel ticket, the keys while it's up, saving, and its real recorded sounds. | [PhoneChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/PhoneChecks.cpp) |
 | `RedlinePhotometryChecks` | Real light fixtures (Unreal 5.9 study U6): blackbody/sodium/mercury colours, white balance, lumens against measured street lighting, dying sodium cycle. | [PhotometryChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/PhotometryChecks.cpp) |
 | `RedlinePhysicsChecks` |  | [PhysicsChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/PhysicsChecks.cpp) |
