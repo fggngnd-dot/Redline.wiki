@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-22 | [#230](https://github.com/fggngnd-dot/Redline/pull/230) | Perf round 2: hitch-free streaming + 8 GB budget, CPU budgets, MT recording + async compute, DirectStorage |
 | 2026-12-22 | [#257](https://github.com/fggngnd-dot/Redline/pull/257) | Clouds C3 part 1: cirrus layer, softer stratocumulus decks, rounded cumulus |
 | 2026-12-22 | [#280](https://github.com/fggngnd-dot/Redline/pull/280) | Speed fixes from the playtests: loading screen, people pile-up, boat traffic, blood pools |
 | 2026-12-22 | [#285](https://github.com/fggngnd-dot/Redline/pull/285) | Lake ice: settle the winter's ice across threads at start-up |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#222](https://github.com/fggngnd-dot/Redline/pull/222) | README: every picture redrawn from the game, hero at the top, per-area shot lists |
 | 2026-12-20 | [#199](https://github.com/fggngnd-dot/Redline/pull/199) | Fleet F1: rideable bicycles, share-bike docks, real bike sounds |
 | 2026-12-20 | [#155](https://github.com/fggngnd-dot/Redline/pull/155) | Roads R2.5: routes over the natural land, keys highway, Outer Blanks, island ferries |
-| 2026-12-20 | [#209](https://github.com/fggngnd-dot/Redline/pull/209) | Destruction D11-D14: craters, blown-out bays, high-rise fires floor by floor, car chain reactions |

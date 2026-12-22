@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-22 23:28 UTC** there are **43 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-22 23:31 UTC** there are **42 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
@@ -25,7 +25,6 @@ As of **2026-12-22 23:28 UTC** there are **43 open pull requests**: features tha
 | [#237](https://github.com/fggngnd-dot/Redline/pull/237) | Virtual geometry G3: cluster detail levels (LOD DAG) + geometry cache | 2026-12-20 |  |
 | [#232](https://github.com/fggngnd-dot/Redline/pull/232) | Instant cross-map cuts: streaming request lists and an island-wide title montage (FD1+FD2) | 2026-12-20 |  |
 | [#231](https://github.com/fggngnd-dot/Redline/pull/231) | GemProject G2: armored cash truck, stash bags and the trunk loadout | 2026-12-20 |  |
-| [#230](https://github.com/fggngnd-dot/Redline/pull/230) | Perf round 2: hitch-free streaming + 8 GB budget, CPU budgets, MT recording + async compute, DirectStorage | 2026-12-20 |  |
 | [#225](https://github.com/fggngnd-dot/Redline/pull/225) | Roads R3: system interchanges (cloverleafs, flyover T junctions) | 2026-12-20 |  |
 | [#224](https://github.com/fggngnd-dot/Redline/pull/224) | City services M9: storm-damage crews (chip truck, line crew, pump truck, sewer crew) | 2026-12-20 |  |
 | [#220](https://github.com/fggngnd-dot/Redline/pull/220) | Shops S1-S3: real refuelling, food marts, walk-in kiosks with clerks, Redline Customs | 2026-12-20 |  |
