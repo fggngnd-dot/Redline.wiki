@@ -1,0 +1,68 @@
+# Recent changes
+
+_This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
+
+The latest 60 pull requests merged into `main` (newest first). The full history is in the [pull requests](https://github.com/fggngnd-dot/Redline/pulls?q=is%3Apr+is%3Amerged) and, with pictures from each milestone, in [docs/HISTORY.md](https://github.com/fggngnd-dot/Redline/blob/main/docs/HISTORY.md).
+
+| Merged | PR | What |
+| --- | --- | --- |
+| 2026-12-22 | [#252](https://github.com/fggngnd-dot/Redline/pull/252) | Clouds C2: cloud shadow map, ragged storm bases, glory rings, night city glow |
+| 2026-12-22 | [#250](https://github.com/fggngnd-dot/Redline/pull/250) | Skyscrapers that come down whole or in part (destruction S1+S2) |
+| 2026-12-22 | [#247](https://github.com/fggngnd-dot/Redline/pull/247) | A GitHub wiki for Redline, built from docs/wiki and the code |
+| 2026-12-22 | [#249](https://github.com/fggngnd-dot/Redline/pull/249) | Missions: no kerb spots over expressway trenches (fixes Out's wrecked getaway car) |
+| 2026-12-21 | [#223](https://github.com/fggngnd-dot/Redline/pull/223) | Living city L7: kin, friends and revenge, memorials and vigils |
+| 2026-12-21 | [#234](https://github.com/fggngnd-dot/Redline/pull/234) | Volumetric clouds C1: real 3D clouds you can fly through |
+| 2026-12-21 | [#244](https://github.com/fggngnd-dot/Redline/pull/244) | Plain names for everything but food, snacks, pharmacies, ads and places |
+| 2026-12-21 | [#233](https://github.com/fggngnd-dot/Redline/pull/233) | Cars V4b: weathering + Revulto reshape + fix main's red FightChecks |
+| 2026-12-21 | [#235](https://github.com/fggngnd-dot/Redline/pull/235) | Street events E2: shoplifter, drunk ride, lost tourist, car fire rescue, valet |
+| 2026-12-21 | [#236](https://github.com/fggngnd-dot/Redline/pull/236) | Glass: build a blast's panes on a worker (fixes main's Windows destruction stall check) |
+| 2026-12-21 | [#196](https://github.com/fggngnd-dot/Redline/pull/196) | Vehicle controls VC1: menu (to vvslov's reference), car switches, blinking lamps, real switch sounds |
+| 2026-12-21 | [#183](https://github.com/fggngnd-dot/Redline/pull/183) | Gig jobs and side activities (J1-J8) |
+| 2026-12-21 | [#200](https://github.com/fggngnd-dot/Redline/pull/200) | Seasons S7-S12 + winter look: snow on the ground, spring thaw, summer heat, autumn leaves, a day-night cycle, holidays, fireworks, rutted streets and snowed-in cars |
+| 2026-12-21 | [#206](https://github.com/fggngnd-dot/Redline/pull/206) | Sunday playtest fixes: no frame-rate spiral, hue-only awareness, quiet intro, crossing guards, a quieter dispatcher with no synthetic voices |
+| 2026-12-20 | [#221](https://github.com/fggngnd-dot/Redline/pull/221) | Boats B1: walkable decks, real anchor, climb aboard, Blender boat packs (Big Shoulders 25) |
+| 2026-12-20 | [#229](https://github.com/fggngnd-dot/Redline/pull/229) | NEON: real neon signs (glass tubes, line lights, flicker, chaser bulbs) |
+| 2026-12-20 | [#227](https://github.com/fggngnd-dot/Redline/pull/227) | Teo's equipment T4: the metal detector, on land and on the lake bed |
+| 2026-12-20 | [#226](https://github.com/fggngnd-dot/Redline/pull/226) | Fleet F2: e-scooters, kick scooter, e-bikes and scooter corrals |
+| 2026-12-20 | [#219](https://github.com/fggngnd-dot/Redline/pull/219) | Random street events: purse snatch, mugging, carjack, collapse, breakdown, foot chase (E1) |
+| 2026-12-20 | [#134](https://github.com/fggngnd-dot/Redline/pull/134) | Vehicle overhaul V2-V4: semis, seated drivers, interiors, doors, paint, first supercar |
+| 2026-12-20 | [#228](https://github.com/fggngnd-dot/Redline/pull/228) | Fix main's street vendor and medical examiner checks |
+| 2026-12-20 | [#197](https://github.com/fggngnd-dot/Redline/pull/197) | Valuables G1: GemProject's gems, bullion, jewelry, cash and papers as physical loot |
+| 2026-12-20 | [#213](https://github.com/fggngnd-dot/Redline/pull/213) | CI: Windows headless checks four at a time, job cap 180 min |
+| 2026-12-20 | [#176](https://github.com/fggngnd-dot/Redline/pull/176) | Virtual geometry G2: GPU cluster culling with two-pass Hi-Z |
+| 2026-12-20 | [#205](https://github.com/fggngnd-dot/Redline/pull/205) | Teo's equipment T1: gear wheel, binoculars, camera, flashlight, masks, Blender kit |
+| 2026-12-20 | [#222](https://github.com/fggngnd-dot/Redline/pull/222) | README: every picture redrawn from the game, hero at the top, per-area shot lists |
+| 2026-12-20 | [#199](https://github.com/fggngnd-dot/Redline/pull/199) | Fleet F1: rideable bicycles, share-bike docks, real bike sounds |
+| 2026-12-20 | [#155](https://github.com/fggngnd-dot/Redline/pull/155) | Roads R2.5: routes over the natural land, keys highway, Outer Blanks, island ferries |
+| 2026-12-20 | [#209](https://github.com/fggngnd-dot/Redline/pull/209) | Destruction D11-D14: craters, blown-out bays, high-rise fires floor by floor, car chain reactions |
+| 2026-12-20 | [#204](https://github.com/fggngnd-dot/Redline/pull/204) | Excavators you can drive: climb in, work the arm, dig, climb out |
+| 2026-12-20 | [#203](https://github.com/fggngnd-dot/Redline/pull/203) | Wildlife W2 part 1: sculpted whitetail, animal pack pipeline, heads face forward |
+| 2026-12-20 | [#165](https://github.com/fggngnd-dot/Redline/pull/165) | Living city L1-L6: residents, their days, memory, reputation, case files and detectives |
+| 2026-12-20 | [#198](https://github.com/fggngnd-dot/Redline/pull/198) | Storm glass: wind breaks windows only across its path |
+| 2026-12-20 | [#185](https://github.com/fggngnd-dot/Redline/pull/185) | Fighting F1-F3: bodies and impact, counters and catches, holds on Teo |
+| 2026-12-20 | [#195](https://github.com/fggngnd-dot/Redline/pull/195) | City services M8: TV news live trucks and the news helicopter |
+| 2026-12-20 | [#189](https://github.com/fggngnd-dot/Redline/pull/189) | Audio A7+A8: score cues beyond Heat, smooth hand-overs, tuned players |
+| 2026-12-20 | [#178](https://github.com/fggngnd-dot/Redline/pull/178) | Coast plants: mangroves, pitch pine, salt-pruned cedar, dunes, marsh |
+| 2026-12-20 | [#192](https://github.com/fggngnd-dot/Redline/pull/192) | Wildlife W1: real fur, wet eyes and noses |
+| 2026-12-20 | [#194](https://github.com/fggngnd-dot/Redline/pull/194) | Destruction M7: bridges and the El come down |
+| 2026-12-20 | [#179](https://github.com/fggngnd-dot/Redline/pull/179) | Crash reports, minidumps, GPU DRED breadcrumbs, log file — P6 |
+| 2026-12-20 | [#177](https://github.com/fggngnd-dot/Redline/pull/177) | Destruction D9: gunfire, cars and storms break the street |
+| 2026-12-20 | [#182](https://github.com/fggngnd-dot/Redline/pull/182) | Winter S6: people in the cold |
+| 2026-12-20 | [#168](https://github.com/fggngnd-dot/Redline/pull/168) | City services M7: street vendors (paleteros, eloteros, tamales, hot dogs, StreetWiser, Mister Melty) |
+| 2026-12-20 | [#181](https://github.com/fggngnd-dot/Redline/pull/181) | Keep Teo's head on his neck (fix broken idle head data) |
+| 2026-12-20 | [#144](https://github.com/fggngnd-dot/Redline/pull/144) | B3: Building catalog (use, access tier, facade per lot) |
+| 2026-12-20 | [#175](https://github.com/fggngnd-dot/Redline/pull/175) | Audio A6: sound round corners, through doors, and a measured head for headphones |
+| 2026-12-20 | [#166](https://github.com/fggngnd-dot/Redline/pull/166) | Teo's phone P2: camera, selfies and the Pix gallery |
+| 2026-12-20 | [#172](https://github.com/fggngnd-dot/Redline/pull/172) | Winter S5: lake and harbour ice |
+| 2026-12-20 | [#170](https://github.com/fggngnd-dot/Redline/pull/170) | Frame-time regression checks in CI + benchmark history — P5 |
+| 2026-12-20 | [#171](https://github.com/fggngnd-dot/Redline/pull/171) | Trees T8: felled trees on physics, windthrow, snow on the boughs |
+| 2026-12-20 | [#173](https://github.com/fggngnd-dot/Redline/pull/173) | Characters C6: rain, sweat, dirt, blood and tattoos on Teo |
+| 2026-12-20 | [#161](https://github.com/fggngnd-dot/Redline/pull/161) | Virtual geometry G1: clusters + per-cluster culling |
+| 2026-12-20 | [#167](https://github.com/fggngnd-dot/Redline/pull/167) | Audio A2-A5: real recorded spaces, sound gaps, adaptive score |
+| 2026-12-20 | [#164](https://github.com/fggngnd-dot/Redline/pull/164) | Map shape M7a: island towns get their own houses |
+| 2026-12-20 | [#156](https://github.com/fggngnd-dot/Redline/pull/156) | Destruction D8: explosives, overpressure, city-wide glass and blast marks |
+| 2026-12-20 | [#162](https://github.com/fggngnd-dot/Redline/pull/162) | DLSS Frame Generation + NVIDIA Reflex (D3D12) — P4 |
+| 2026-12-20 | [#159](https://github.com/fggngnd-dot/Redline/pull/159) | Trees T7: Ironback rocks, crags, scree and real cliff faces |
+| 2026-12-20 | [#160](https://github.com/fggngnd-dot/Redline/pull/160) | Audio A1: 3D placement (air, Doppler, head model, walls) |
+| 2026-12-20 | [#158](https://github.com/fggngnd-dot/Redline/pull/158) | Characters C5: Teo's hair groom and real brows |
+| 2026-12-19 | [#157](https://github.com/fggngnd-dot/Redline/pull/157) | DLSS Super Resolution through NVIDIA Streamline (D3D12) — P3 |
