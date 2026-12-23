@@ -4,7 +4,7 @@ _This page is generated from the code by `tools/wiki/build_wiki.py` every time `
 
 Where everything lives, folder by folder, with its size. The engine (`engine/`) is a reusable library with no game code in it; the game (`game/src/`) is built on top of it. See [Engine Overview](Engine-Overview) and [Game Systems](Game-Systems) for what the pieces do.
 
-**292,193 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
+**293,456 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
 
 
 ## Engine
@@ -12,10 +12,10 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
 | [`engine/`](https://github.com/fggngnd-dot/Redline/tree/main/engine) | 1 | 0 | CMakeLists |  |
-| [`engine/include/redline/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/include/redline) | 34 | 4,113 | Acoustics, Audio, AudioStream, Clouds, Clusters, Crash, DiskCache, FlyCamera, Font, Frustum, Graphics, Image, Log, Mesh, ... (34 in all) | Where a sound is heard from: the physics of sound between a source and the listener's ears. Nothing here makes a sound; it only decides how a real recording reaches you (see SoundBank.h for the voices... |
+| [`engine/include/redline/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/include/redline) | 35 | 4,361 | Acoustics, Audio, AudioStream, Clouds, Clusters, Crash, DiskCache, FlyCamera, Font, Frustum, Graphics, Image, Log, Mesh, ... (35 in all) | Where a sound is heard from: the physics of sound between a source and the listener's ears. Nothing here makes a sound; it only decides how a real recording reaches you (see SoundBank.h for the voices... |
 | [`engine/include/redline/anim/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/include/redline/anim) | 3 | 335 | MotionClip, PoseBlend, Skeleton | Motion-captured movement for the 14-bone humanoid (physics/Humanoid.h). Clips come from real motion capture (the CMU Graphics Lab Motion Capture Database), retargeted offline onto Redline's skeleton b... |
 | [`engine/include/redline/physics/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/include/redline/physics) | 6 | 888 | CharacterController, CollisionStreamer, Coupling, Humanoid, PhysicsWorld, Vehicle | Moves a walking character through the physics world: walls stop it, kerbs and stairs are stepped up, slopes are walked, and props get pushed. Built on Jolt's CharacterVirtual. |
-| [`engine/src/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src) | 26 | 8,332 | Clouds, Clusters, Crash, DiskCache, FlyCamera, Font, Frustum, Graphics, HersheyFonts, Image, LocalLights, Log, Mesh, MeshBuilder, ... (26 in all) |  |
+| [`engine/src/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src) | 27 | 8,986 | Clouds, Clusters, Crash, DiskCache, FlyCamera, Font, Frustum, Graphics, HersheyFonts, Image, LocalLights, Log, Mesh, MeshBuilder, ... (27 in all) |  |
 | [`engine/src/anim/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/anim) | 3 | 977 | MotionClip, PoseBlend, Skeleton |  |
 | [`engine/src/audio/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/audio) | 7 | 1,935 | Acoustics, Audio, AudioStream, Music, Reverb, SoundBank |  |
 | [`engine/src/d3d12/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/d3d12) | 12 | 11,756 | D3D12Renderer, DirectStorage, DxcCompiler, GpuMemory, Streamline | The Direct3D 12 renderer: Redline's main renderer on Windows. Frame, in order: 1. Shadows: four cascades (sharp up close, wide far away) from the sun. 2. Scene: every visible mesh, lit with physically... |
@@ -27,7 +27,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 120 | 64,431 | AmbientScene, AmbientView, Animation, Bench, CarAudio, CarModels, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, CityGlow, ClothSim, Clutter, CrowdMeshes, ... (60 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
+| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 121 | 64,507 | AmbientScene, AmbientView, Animation, Bench, CarAudio, CarModels, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, CityGlow, ClothSim, Clutter, CrowdMeshes, ... (61 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
 | [`game/src/acoustics/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/acoustics) | 2 | 992 | SceneAcoustics | How Kaskaw's sounds reach your ears (audio milestone A1). One per game, made current with makeCurrent(); every positioned sound asks it where it is heard from (redline/Acoustics.h does the physics): *... |
 | [`game/src/activities/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/activities) | 64 | 11,508 | BarCornhole, BarDarts, BarDice, BarDiceView, BarShuffle, Batting, BattingCage, CageView, Chess, ChessView, Cornhole, CornholeView, Darts, DartsView, ... (32 in all) | Bags at the beer garden (gigs J8): Teo against a regular on one of the lanes (PlaceDesign's SpotKind::Cornhole), singles, to 21, for money. * Walk up to the near board: E to play, W/S the stake, E to... |
 | [`game/src/bikes/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/bikes) | 7 | 3,781 | BikeAudio, BikeMeshes, Bikes | What bikes sound like (fleet F1), all cut from real recordings (assets/sounds/CREDITS.md): * the player's bike: the freewheel ticking while coasting, the chain and hub under the pedals, tyres and wind... |
@@ -69,7 +69,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`game/src/story/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/story) | 12 | 5,182 | MissionScript, MissionView, MissionVoice, Missions, SaveGame, StoryState | Missions as data: the .mission files in assets/missions, read when the game starts (and again from the dev menu, so a writer can change one and replay it without rebuilding). Story missions, side jobs... |
 | [`game/src/timetravel/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/timetravel) | 25 | 6,200 | Era, HoverDrive, Newspaper, PeriodClothes, Purse, TimeCarEgg, TimeCarParts, TimeCircuits, TimePanel, TimeTravelGame, TownDeeds, TownRecord | What there was in a given year: phones to call on and film with, a number to dial, satellites to steer by, what a dollar bought, and what people made of a car in the air. Year 0 is today throughout (a... |
 | [`game/src/trees/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/trees) | 16 | 3,978 | Coast, CoastPlants, Impostors, Rocks, Species, TreeField, TreeSpots, Undergrowth | The coast's plant zones (after the islands thread's shape: keys, barrier islands, bluff isles, the salt marsh behind the Outer Blanks, the sandy ocean shore). From the water up: Keys:      a red mangr... |
-| [`game/src/ui/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/ui) | 26 | 5,159 | Captions, Controls, DevMenu, EmoteWheel, FrontEnd, LoadingScreen, Logo, MenuAudio, Settings, Theme, TitleScene, VehicleMenu, Widgets | Subtitles, and captions for sounds that matter (gunfire, sirens, horns, crashes, explosions): written out ("[Gunfire, behind you]") and/or shown as marks round the middle of the screen pointing toward... |
+| [`game/src/ui/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/ui) | 26 | 5,444 | Captions, Controls, DevMenu, EmoteWheel, FrontEnd, LoadingScreen, Logo, MenuAudio, Settings, Theme, TitleScene, VehicleMenu, Widgets | Subtitles, and captions for sounds that matter (gunfire, sirens, horns, crashes, explosions): written out ("[Gunfire, behind you]") and/or shown as marks round the middle of the screen pointing toward... |
 | [`game/src/valuables/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/valuables) | 10 | 2,114 | LootAudio, LootPhysics, LootSystem, LootView, Valuables | What loose valuables sound like, all from real recordings (assets/sounds/loot/, cut by tools/sounds/build_loot_sounds.py; credits in assets/sounds/CREDITS.md): coins ringing on the pavement, bullion k... |
 | [`game/src/vehicles/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/vehicles) | 10 | 2,380 | Handling, Occupants, VehicleAudio, VehicleControls, VehicleInput | The handling file (assets/handling/handling.txt): every car's engine, gearbox, brakes, springs, grip, drag and tyres as plain text, so a car can be tuned without rebuilding the game. Like a handling.m... |
 | [`game/src/vehicles/softbody/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/vehicles/softbody) | 11 | 3,252 | CarStructure, CrashSystem, DamageView, NodeBeam, Skin, WorkerPool | The crash structure of one car model: a node-and-beam lattice built from the model's own shape (CarModels.h: CarShape), at true size. - The body shell: a ring of six nodes (sill, belt and roof or hood... |
@@ -82,7 +82,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 76 | 38,519 | AcousticsChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ColdChecks, ... (76 in all) |  |
+| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 78 | 39,130 | AcousticsChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ColdChecks, ... (78 in all) |  |
 
 ## Tools
 
@@ -100,7 +100,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`tools/cars/styles/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/cars/styles) | 9 | 0 |  |  |
 | [`tools/characters/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/characters) | 8 | 3,608 | build_character, build_face, build_groom, build_people, build_tattoos, build_wardrobe |  |
 | [`tools/characters/period/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/characters/period) | 6 | 2,876 | build_period_clothes, cloth, fabric, form, garments, picture |  |
-| [`tools/ci/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/ci) | 1 | 106 | compare_frames |  |
+| [`tools/ci/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/ci) | 2 | 106 | compare_frames |  |
 | [`tools/gems/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/gems) | 1 | 504 | convert_gems |  |
 | [`tools/mocap/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/mocap) | 6 | 767 | bvh, clips, plot_ragdoll, preview, retarget |  |
 | [`tools/music/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/music) | 17 | 4,093 | band, compose, credits, fetch_band, fetch_samples, heat, instruments, licensed, programs, radio_voices, redline_band, score, sfz, springfield |  |
@@ -124,6 +124,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`tools/shaderbake/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/shaderbake) | 1 | 17 | ShaderBake |  |
 | [`tools/sounds/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/sounds) | 6 | 1,783 | build_dice_sounds, build_gear_sounds, build_loot_sounds, build_pool_sounds, build_sounds, make_hrtf |  |
 | [`tools/springfield/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/springfield) | 1 | 159 | bake_map |  |
+| [`tools/srl/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/srl) | 1 | 191 | draw_srl |  |
 | [`tools/valuables/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/valuables) | 3 | 1,287 | make_valuables_art, render_hall, render_portraits |  |
 | [`tools/valuables/portraits/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/valuables/portraits) | 6 | 0 |  |  |
 | [`tools/wiki/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/wiki) | 1 | 525 | build_wiki |  |
