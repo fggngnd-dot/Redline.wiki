@@ -389,7 +389,7 @@ The code reads **44** `REDLINE_*` environment variables (set them before startin
 | `REDLINE_MARKS_LOG` |  | [BlastMarks.cpp:154](https://github.com/fggngnd-dot/Redline/blob/main/game/src/destruction/BlastMarks.cpp#L154) |
 | `REDLINE_NO_CACHE` |  | [DiskCache.cpp:136](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/DiskCache.cpp#L136) |
 | `REDLINE_NO_COPY_QUEUE` |  | [D3D12Renderer.cpp:1063](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1063) |
-| `REDLINE_NO_CRASH_DIALOG` |  | [main.cpp:10527](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L10527) |
+| `REDLINE_NO_CRASH_DIALOG` |  | [main.cpp:10530](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L10530) |
 | `REDLINE_NO_DIRECTSTORAGE` |  | [DirectStorage.cpp:83](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/DirectStorage.cpp#L83) |
 | `REDLINE_NO_DLSS` |  | [Streamline.cpp:269](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/Streamline.cpp#L269) |
 | `REDLINE_NO_DRED` |  | [D3D12Renderer.cpp:1242](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1242) |
@@ -402,7 +402,7 @@ The code reads **44** `REDLINE_*` environment variables (set them before startin
 | `REDLINE_PROBE_LOG` |  | [Graphics.cpp:368](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/Graphics.cpp#L368) |
 | `REDLINE_REQUIRE_DXC` |  | [D3D12Renderer.cpp:1683](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1683) |
 | `REDLINE_ROUTER_DEBUG` |  | [LandRouter.cpp:332](https://github.com/fggngnd-dot/Redline/blob/main/game/src/roads/LandRouter.cpp#L332) |
-| `REDLINE_SAVE_DIR` |  | [main.cpp:10511](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L10511) |
+| `REDLINE_SAVE_DIR` |  | [main.cpp:10514](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L10514) |
 | `REDLINE_SHADER_COMPILER` | "fxc" = stay on Shader Model 5.0 | [D3D12Renderer.cpp:1687](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1687) |
 | `REDLINE_SHOW_AO` | debugging: draw only the occlusion | [GLRenderer.cpp:1245](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L1245) |
 | `REDLINE_TORNADO_LOG` |  | [StormDamageView.cpp:385](https://github.com/fggngnd-dot/Redline/blob/main/game/src/weather/StormDamageView.cpp#L385) |
