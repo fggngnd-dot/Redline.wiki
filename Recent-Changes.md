@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-23 | [#271](https://github.com/fggngnd-dot/Redline/pull/271) | Build presets for cmake --build, and crash dumps from a helper process |
 | 2026-12-23 | [#294](https://github.com/fggngnd-dot/Redline/pull/294) | Clouds part 1: cloud shapes, blue hour, softer lens ghosts, Clouds quality setting |
 | 2026-12-23 | [#180](https://github.com/fggngnd-dot/Redline/pull/180) | Storm damage SD1-SD4 and dynamic wetness W5 |
 | 2026-12-23 | [#207](https://github.com/fggngnd-dot/Redline/pull/207) | Fighting F4 + F5 + F6: the ground ladder, damage that lasts, gun disarms that are a fight (+ main's fight-check fixes) |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#134](https://github.com/fggngnd-dot/Redline/pull/134) | Vehicle overhaul V2-V4: semis, seated drivers, interiors, doors, paint, first supercar |
 | 2026-12-20 | [#228](https://github.com/fggngnd-dot/Redline/pull/228) | Fix main's street vendor and medical examiner checks |
 | 2026-12-20 | [#197](https://github.com/fggngnd-dot/Redline/pull/197) | Valuables G1: GemProject's gems, bullion, jewelry, cash and papers as physical loot |
-| 2026-12-20 | [#213](https://github.com/fggngnd-dot/Redline/pull/213) | CI: Windows headless checks four at a time, job cap 180 min |

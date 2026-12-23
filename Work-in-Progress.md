@@ -2,14 +2,13 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-23 04:06 UTC** there are **37 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-23 05:27 UTC** there are **36 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
 | [#293](https://github.com/fggngnd-dot/Redline/pull/293) | Old Shy Town: the time car goes to 1926 and to 1871 before the fire | 2026-12-22 |  |
 | [#291](https://github.com/fggngnd-dot/Redline/pull/291) | Blender vehicles: 41 of the game's own with working equipment, 24 custom cars, and wipers that wipe | 2026-12-22 |  |
 | [#276](https://github.com/fggngnd-dot/Redline/pull/276) | Springfield's calendar: the 1953 cobra scare and live television in 1955 | 2026-12-22 |  |
-| [#271](https://github.com/fggngnd-dot/Redline/pull/271) | Build presets for cmake --build, and crash dumps from a helper process | 2026-12-22 |  |
 | [#269](https://github.com/fggngnd-dot/Redline/pull/269) | The Collection: 24 one-off cars, refined twice, with wheel fit and working parts | 2026-12-22 |  |
 | [#265](https://github.com/fggngnd-dot/Redline/pull/265) | Unreal 5.9: soft lamp glow, wall detail maps + damp, physical sky colours, kerb weeds | 2026-12-22 |  |
 | [#259](https://github.com/fggngnd-dot/Redline/pull/259) | Skyscraper dust: jets from every crushed storey and a surge down the streets (S3a) | 2026-12-22 |  |
