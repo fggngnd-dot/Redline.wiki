@@ -6,6 +6,8 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-23 | [#269](https://github.com/fggngnd-dot/Redline/pull/269) | The Collection: 24 one-off cars, refined twice, with wheel fit and working parts |
+| 2026-12-23 | [#296](https://github.com/fggngnd-dot/Redline/pull/296) | vvslov's new vehicles: new-line cars, 24 supercars and the heavy trucks (packs from Redline-Vehicles) |
 | 2026-12-23 | [#246](https://github.com/fggngnd-dot/Redline/pull/246) | Magic Formula tyres, traction control, the lifted F-1500 Ridgeback and Air One follow-through |
 | 2026-12-23 | [#297](https://github.com/fggngnd-dot/Redline/pull/297) | Wiki: vehicle and furniture catalogues |
 | 2026-12-23 | [#232](https://github.com/fggngnd-dot/Redline/pull/232) | Instant cross-map cuts: streaming request lists and an island-wide title montage (FD1+FD2) |
@@ -64,5 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-21 | [#206](https://github.com/fggngnd-dot/Redline/pull/206) | Sunday playtest fixes: no frame-rate spiral, hue-only awareness, quiet intro, crossing guards, a quieter dispatcher with no synthetic voices |
 | 2026-12-20 | [#221](https://github.com/fggngnd-dot/Redline/pull/221) | Boats B1: walkable decks, real anchor, climb aboard, Blender boat packs (Big Shoulders 25) |
 | 2026-12-20 | [#229](https://github.com/fggngnd-dot/Redline/pull/229) | NEON: real neon signs (glass tubes, line lights, flicker, chaser bulbs) |
-| 2026-12-20 | [#227](https://github.com/fggngnd-dot/Redline/pull/227) | Teo's equipment T4: the metal detector, on land and on the lake bed |
-| 2026-12-20 | [#226](https://github.com/fggngnd-dot/Redline/pull/226) | Fleet F2: e-scooters, kick scooter, e-bikes and scooter corrals |
