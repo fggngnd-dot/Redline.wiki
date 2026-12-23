@@ -2,11 +2,10 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-23 03:30 UTC** there are **38 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-23 04:06 UTC** there are **37 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
-| [#294](https://github.com/fggngnd-dot/Redline/pull/294) | Clouds part 1: cloud shapes, blue hour, softer lens ghosts, Clouds quality setting | 2026-12-22 |  |
 | [#293](https://github.com/fggngnd-dot/Redline/pull/293) | Old Shy Town: the time car goes to 1926 and to 1871 before the fire | 2026-12-22 |  |
 | [#291](https://github.com/fggngnd-dot/Redline/pull/291) | Blender vehicles: 41 of the game's own with working equipment, 24 custom cars, and wipers that wipe | 2026-12-22 |  |
 | [#276](https://github.com/fggngnd-dot/Redline/pull/276) | Springfield's calendar: the 1953 cobra scare and live television in 1955 | 2026-12-22 |  |
