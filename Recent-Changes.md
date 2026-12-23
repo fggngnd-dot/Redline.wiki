@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-23 | [#246](https://github.com/fggngnd-dot/Redline/pull/246) | Magic Formula tyres, traction control, the lifted F-1500 Ridgeback and Air One follow-through |
 | 2026-12-23 | [#297](https://github.com/fggngnd-dot/Redline/pull/297) | Wiki: vehicle and furniture catalogues |
 | 2026-12-23 | [#232](https://github.com/fggngnd-dot/Redline/pull/232) | Instant cross-map cuts: streaming request lists and an island-wide title montage (FD1+FD2) |
 | 2026-12-23 | [#293](https://github.com/fggngnd-dot/Redline/pull/293) | Old Shy Town: the time car goes to 1926 and to 1871 before the fire |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#229](https://github.com/fggngnd-dot/Redline/pull/229) | NEON: real neon signs (glass tubes, line lights, flicker, chaser bulbs) |
 | 2026-12-20 | [#227](https://github.com/fggngnd-dot/Redline/pull/227) | Teo's equipment T4: the metal detector, on land and on the lake bed |
 | 2026-12-20 | [#226](https://github.com/fggngnd-dot/Redline/pull/226) | Fleet F2: e-scooters, kick scooter, e-bikes and scooter corrals |
-| 2026-12-20 | [#219](https://github.com/fggngnd-dot/Redline/pull/219) | Random street events: purse snatch, mugging, carjack, collapse, breakdown, foot chase (E1) |

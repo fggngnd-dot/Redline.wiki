@@ -4,12 +4,12 @@ Every vehicle made for Redline, with a picture, the facts and what works on it. 
 
 | Class | Vehicles | In the game | Coming soon |
 |---|---|---|---|
-| [Cars](Catalogue-Cars) | 43 | 17 | 26 |
+| [Cars](Catalogue-Cars) | 43 | 18 | 25 |
 | [Supercars](Catalogue-Supercars) | 24 | 0 | 24 |
 | [Heavy trucks and trailers](Catalogue-Heavy-Trucks-and-Trailers) | 40 | 0 | 40 |
 | [City and service](Catalogue-City-and-Service) | 40 | 0 | 40 |
 | [Special](Catalogue-Special) | 1 | 0 | 1 |
-| **All** | **148** | **17** | **131** |
+| **All** | **148** | **18** | **130** |
 
 ## Adding a vehicle
 

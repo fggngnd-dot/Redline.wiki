@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-23 09:20 UTC** there are **36 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-23 10:07 UTC** there are **35 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
@@ -15,7 +15,6 @@ As of **2026-12-23 09:20 UTC** there are **36 open pull requests**: features tha
 | [#259](https://github.com/fggngnd-dot/Redline/pull/259) | Skyscraper dust: jets from every crushed storey and a surge down the streets (S3a) | 2026-12-22 |  |
 | [#253](https://github.com/fggngnd-dot/Redline/pull/253) | Lifelike faces: wrinkle maps, blood flow, thin skin (HF1) + strand hair and lashes (HF6) | 2026-12-21 |  |
 | [#248](https://github.com/fggngnd-dot/Redline/pull/248) | Bring vvslov's Heroine into Redline, fix lips, dress the crowd by lifestyle | 2026-12-21 |  |
-| [#246](https://github.com/fggngnd-dot/Redline/pull/246) | Magic Formula tyres, traction control, the lifted F-1500 Ridgeback and Air One follow-through | 2026-12-21 |  |
 | [#242](https://github.com/fggngnd-dot/Redline/pull/242) | Prop kits PK1-PK10 (less PK8) and the zone layer: roofs, wall lights, back lots, fences, shopfronts, loading bays, farms, billboards, district wealth | 2026-12-21 |  |
 | [#239](https://github.com/fggngnd-dot/Redline/pull/239) | Fleet F3: motorbikes and dirt bikes | 2026-12-20 |  |
 | [#238](https://github.com/fggngnd-dot/Redline/pull/238) | Water W1/W2 (FFT detail, depth colour, shore foam, ripples) + Boats B2 (waterjets, three jet skis in Blender) | 2026-12-20 |  |
