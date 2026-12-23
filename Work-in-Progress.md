@@ -2,16 +2,15 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-23 00:30 UTC** there are **41 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-23 02:16 UTC** there are **39 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
 | [#294](https://github.com/fggngnd-dot/Redline/pull/294) | Clouds part 1: cloud shapes, blue hour, softer lens ghosts, Clouds quality setting | 2026-12-22 |  |
 | [#293](https://github.com/fggngnd-dot/Redline/pull/293) | Old Shy Town: the time car goes to 1926 and to 1871 before the fire | 2026-12-22 |  |
-| [#292](https://github.com/fggngnd-dot/Redline/pull/292) | Fix the pale grain on bright surfaces (bounce light + TAA) | 2026-12-22 |  |
 | [#291](https://github.com/fggngnd-dot/Redline/pull/291) | Blender vehicles: 41 of the game's own with working equipment, 24 custom cars, and wipers that wipe | 2026-12-22 |  |
 | [#276](https://github.com/fggngnd-dot/Redline/pull/276) | Springfield's calendar: the 1953 cobra scare and live television in 1955 | 2026-12-22 |  |
-| [#271](https://github.com/fggngnd-dot/Redline/pull/271) | Build presets so cmake --build --preset x64-release works | 2026-12-22 |  |
+| [#271](https://github.com/fggngnd-dot/Redline/pull/271) | Build presets for cmake --build, and crash dumps from a helper process | 2026-12-22 |  |
 | [#269](https://github.com/fggngnd-dot/Redline/pull/269) | The Collection: 24 one-off cars, refined twice, with wheel fit and working parts | 2026-12-22 |  |
 | [#265](https://github.com/fggngnd-dot/Redline/pull/265) | Unreal 5.9: soft lamp glow, wall detail maps + damp, physical sky colours, kerb weeds | 2026-12-22 |  |
 | [#259](https://github.com/fggngnd-dot/Redline/pull/259) | Skyscraper dust: jets from every crushed storey and a surge down the streets (S3a) | 2026-12-22 |  |
@@ -34,7 +33,6 @@ As of **2026-12-23 00:30 UTC** there are **41 open pull requests**: features tha
 | [#212](https://github.com/fggngnd-dot/Redline/pull/212) | Saving S1-S6: versioned save sections, slots, autosave, quicksave, stats and 100% data, save pictures | 2026-12-20 |  |
 | [#211](https://github.com/fggngnd-dot/Redline/pull/211) | Asset sourcing audit: no-AI check in CI, credits for our own assets, real voice takes | 2026-12-20 |  |
 | [#208](https://github.com/fggngnd-dot/Redline/pull/208) | Trees T9-T13: town greenery, farmland, prairie and marsh, terrain detail, footprints and bending plants | 2026-12-20 |  |
-| [#207](https://github.com/fggngnd-dot/Redline/pull/207) | Fighting F4 + F5 + F6: the ground ladder, damage that lasts, gun disarms that are a fight (+ main's fight-check fixes) | 2026-12-20 |  |
 | [#202](https://github.com/fggngnd-dot/Redline/pull/202) | HUD H1-H5: camera hand-off, pop-ups, subtitles, death screen, pause sidebar, weapon grid, workouts | 2026-12-20 |  |
 | [#201](https://github.com/fggngnd-dot/Redline/pull/201) | Audio A9+A10: stealth, fight and car-chase cues, story stingers | 2026-12-20 |  |
 | [#193](https://github.com/fggngnd-dot/Redline/pull/193) | Infra M1: Kessick bascule bridges that open for boats | 2026-12-20 |  |

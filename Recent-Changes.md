@@ -6,6 +6,8 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-23 | [#207](https://github.com/fggngnd-dot/Redline/pull/207) | Fighting F4 + F5 + F6: the ground ladder, damage that lasts, gun disarms that are a fight (+ main's fight-check fixes) |
+| 2026-12-23 | [#292](https://github.com/fggngnd-dot/Redline/pull/292) | Fix the pale grain on bright surfaces (bounce light + TAA) |
 | 2026-12-22 | [#263](https://github.com/fggngnd-dot/Redline/pull/263) | Living city L13: residents' own feuds (neighbours, exes, family, workmates) |
 | 2026-12-22 | [#230](https://github.com/fggngnd-dot/Redline/pull/230) | Perf round 2: hitch-free streaming + 8 GB budget, CPU budgets, MT recording + async compute, DirectStorage |
 | 2026-12-22 | [#257](https://github.com/fggngnd-dot/Redline/pull/257) | Clouds C3 part 1: cirrus layer, softer stratocumulus decks, rounded cumulus |
@@ -64,5 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#213](https://github.com/fggngnd-dot/Redline/pull/213) | CI: Windows headless checks four at a time, job cap 180 min |
 | 2026-12-20 | [#176](https://github.com/fggngnd-dot/Redline/pull/176) | Virtual geometry G2: GPU cluster culling with two-pass Hi-Z |
 | 2026-12-20 | [#205](https://github.com/fggngnd-dot/Redline/pull/205) | Teo's equipment T1: gear wheel, binoculars, camera, flashlight, masks, Blender kit |
-| 2026-12-20 | [#222](https://github.com/fggngnd-dot/Redline/pull/222) | README: every picture redrawn from the game, hero at the top, per-area shot lists |
-| 2026-12-20 | [#199](https://github.com/fggngnd-dot/Redline/pull/199) | Fleet F1: rideable bicycles, share-bike docks, real bike sounds |
