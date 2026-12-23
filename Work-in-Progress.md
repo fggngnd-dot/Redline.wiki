@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-23 02:16 UTC** there are **39 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-23 03:18 UTC** there are **38 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
@@ -40,7 +40,6 @@ As of **2026-12-23 02:16 UTC** there are **39 open pull requests**: features tha
 | [#188](https://github.com/fggngnd-dot/Redline/pull/188) | Interiors I1–I8a: floor plans, furnishing, clutter, businesses, working doors and lifts | 2026-12-20 |  |
 | [#187](https://github.com/fggngnd-dot/Redline/pull/187) | Crowds C1-C2b: game days, nightlife, and inside Prism | 2026-12-20 |  |
 | [#186](https://github.com/fggngnd-dot/Redline/pull/186) | Map shape M7b + M8 + M9: harbour boats, a vast Neverglades with the Thousand-ish Islands, Kaskaw International hub | 2026-12-20 |  |
-| [#180](https://github.com/fggngnd-dot/Redline/pull/180) | Storm damage SD1-SD4 and dynamic wetness W5 | 2026-12-20 |  |
 | [#174](https://github.com/fggngnd-dot/Redline/pull/174) | Claude/water main breaks | 2026-12-20 |  |
 | [#169](https://github.com/fggngnd-dot/Redline/pull/169) | News crews: KSHY-7 Eyewitless News goes live at big scenes, and Sky 7… | 2026-12-20 |  |
 | [#163](https://github.com/fggngnd-dot/Redline/pull/163) | Animation: motion matching, cover poses, lip-sync hooks, playtest fixes | 2026-12-19 |  |

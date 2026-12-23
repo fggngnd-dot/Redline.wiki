@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-23 | [#180](https://github.com/fggngnd-dot/Redline/pull/180) | Storm damage SD1-SD4 and dynamic wetness W5 |
 | 2026-12-23 | [#207](https://github.com/fggngnd-dot/Redline/pull/207) | Fighting F4 + F5 + F6: the ground ladder, damage that lasts, gun disarms that are a fight (+ main's fight-check fixes) |
 | 2026-12-23 | [#292](https://github.com/fggngnd-dot/Redline/pull/292) | Fix the pale grain on bright surfaces (bounce light + TAA) |
 | 2026-12-22 | [#263](https://github.com/fggngnd-dot/Redline/pull/263) | Living city L13: residents' own feuds (neighbours, exes, family, workmates) |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-20 | [#197](https://github.com/fggngnd-dot/Redline/pull/197) | Valuables G1: GemProject's gems, bullion, jewelry, cash and papers as physical loot |
 | 2026-12-20 | [#213](https://github.com/fggngnd-dot/Redline/pull/213) | CI: Windows headless checks four at a time, job cap 180 min |
 | 2026-12-20 | [#176](https://github.com/fggngnd-dot/Redline/pull/176) | Virtual geometry G2: GPU cluster culling with two-pass Hi-Z |
-| 2026-12-20 | [#205](https://github.com/fggngnd-dot/Redline/pull/205) | Teo's equipment T1: gear wheel, binoculars, camera, flashlight, masks, Blender kit |
