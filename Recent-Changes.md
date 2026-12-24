@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-24 | [#302](https://github.com/fggngnd-dot/Redline/pull/302) | Clutch lets go when braking near idle; wipers keep their own stroke |
 | 2026-12-24 | [#299](https://github.com/fggngnd-dot/Redline/pull/299) | Sentinel Tower: 1:1 Willis rebuild with food hall, Skydeck museum, floor 103 and the Ledge |
 | 2026-12-24 | [#298](https://github.com/fggngnd-dot/Redline/pull/298) | Fix start-up crash: make the flood field with the simulation |
 | 2026-12-24 | [#301](https://github.com/fggngnd-dot/Redline/pull/301) | Stop cars sliding: stability control, later slush planing |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-21 | [#235](https://github.com/fggngnd-dot/Redline/pull/235) | Street events E2: shoplifter, drunk ride, lost tourist, car fire rescue, valet |
 | 2026-12-21 | [#236](https://github.com/fggngnd-dot/Redline/pull/236) | Glass: build a blast's panes on a worker (fixes main's Windows destruction stall check) |
 | 2026-12-21 | [#196](https://github.com/fggngnd-dot/Redline/pull/196) | Vehicle controls VC1: menu (to vvslov's reference), car switches, blinking lamps, real switch sounds |
-| 2026-12-21 | [#183](https://github.com/fggngnd-dot/Redline/pull/183) | Gig jobs and side activities (J1-J8) |
