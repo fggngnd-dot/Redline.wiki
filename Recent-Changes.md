@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-24 | [#311](https://github.com/fggngnd-dot/Redline/pull/311) | Gore: limbs come off cleanly, gun smoke as soft wisps |
 | 2026-12-24 | [#312](https://github.com/fggngnd-dot/Redline/pull/312) | Sentinel Tower walkthrough fixes: no snow or prints indoors, plants in planters, the T's face, steady lifts |
 | 2026-12-24 | [#313](https://github.com/fggngnd-dot/Redline/pull/313) | Cars come apart cleanly: trim, hinges and fittings go whole with one piece |
 | 2026-12-24 | [#295](https://github.com/fggngnd-dot/Redline/pull/295) | Free the cars' mesh copies from RAM, and print each scene's memory peak |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#240](https://github.com/fggngnd-dot/Redline/pull/240) | C10: every NPC's clothes move (cloth guides as GPU skin bones) |
 | 2026-12-22 | [#191](https://github.com/fggngnd-dot/Redline/pull/191) | C7: Shy Town's people library (40 bodies and faces in refitted real garments) |
 | 2026-12-22 | [#210](https://github.com/fggngnd-dot/Redline/pull/210) | Teo and clothes after the Sunday playtest: matte, not oily |
-| 2026-12-22 | [#254](https://github.com/fggngnd-dot/Redline/pull/254) | Living city L12: lives that move on (deaths stick, funerals, turnover, leaving town) |
