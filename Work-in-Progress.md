@@ -2,10 +2,11 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-24 06:22 UTC** there are **36 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-24 06:41 UTC** there are **36 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#307](https://github.com/fggngnd-dot/Redline/pull/307) | Engine sounds: one real car per engine, meatier big engines, smooth revving | 2026-12-24 |  |
 | [#306](https://github.com/fggngnd-dot/Redline/pull/306) | Boats: cut the boats' step cost (sea sampled once a step, distant moored boats ride the swell) | 2026-12-24 |  |
 | [#305](https://github.com/fggngnd-dot/Redline/pull/305) | Cheaper sun shadows: depth-only solid casters, far cascades kept between redraws | 2026-12-24 |  |
 | [#304](https://github.com/fggngnd-dot/Redline/pull/304) | Dev menu: every vehicle on a list for its class | 2026-12-24 |  |
@@ -31,7 +32,6 @@ As of **2026-12-24 06:22 UTC** there are **36 open pull requests**: features tha
 | [#212](https://github.com/fggngnd-dot/Redline/pull/212) | Saving S1-S6: versioned save sections, slots, autosave, quicksave, stats and 100% data, save pictures | 2026-12-20 |  |
 | [#211](https://github.com/fggngnd-dot/Redline/pull/211) | Asset sourcing audit: no-AI check in CI, credits for our own assets, real voice takes | 2026-12-20 |  |
 | [#208](https://github.com/fggngnd-dot/Redline/pull/208) | Trees T9-T13: town greenery, farmland, prairie and marsh, terrain detail, footprints and bending plants | 2026-12-20 |  |
-| [#202](https://github.com/fggngnd-dot/Redline/pull/202) | HUD H1-H5: camera hand-off, pop-ups, subtitles, death screen, pause sidebar, weapon grid, workouts | 2026-12-20 |  |
 | [#201](https://github.com/fggngnd-dot/Redline/pull/201) | Audio A9+A10: stealth, fight and car-chase cues, story stingers | 2026-12-20 |  |
 | [#193](https://github.com/fggngnd-dot/Redline/pull/193) | Infra M1: Kessick bascule bridges that open for boats | 2026-12-20 |  |
 | [#190](https://github.com/fggngnd-dot/Redline/pull/190) | Teo's phone P3: the news, Squawk and Flexagram react to what happens | 2026-12-20 |  |

@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-24 | [#202](https://github.com/fggngnd-dot/Redline/pull/202) | HUD H1-H5: camera hand-off, pop-ups, subtitles, death screen, pause sidebar, weapon grid, workouts |
 | 2026-12-24 | [#302](https://github.com/fggngnd-dot/Redline/pull/302) | Clutch lets go when braking near idle; wipers keep their own stroke |
 | 2026-12-24 | [#299](https://github.com/fggngnd-dot/Redline/pull/299) | Sentinel Tower: 1:1 Willis rebuild with food hall, Skydeck museum, floor 103 and the Ledge |
 | 2026-12-24 | [#298](https://github.com/fggngnd-dot/Redline/pull/298) | Fix start-up crash: make the flood field with the simulation |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-21 | [#233](https://github.com/fggngnd-dot/Redline/pull/233) | Cars V4b: weathering + Revulto reshape + fix main's red FightChecks |
 | 2026-12-21 | [#235](https://github.com/fggngnd-dot/Redline/pull/235) | Street events E2: shoplifter, drunk ride, lost tourist, car fire rescue, valet |
 | 2026-12-21 | [#236](https://github.com/fggngnd-dot/Redline/pull/236) | Glass: build a blast's panes on a worker (fixes main's Windows destruction stall check) |
-| 2026-12-21 | [#196](https://github.com/fggngnd-dot/Redline/pull/196) | Vehicle controls VC1: menu (to vvslov's reference), car switches, blinking lamps, real switch sounds |
