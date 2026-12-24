@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-24 | [#313](https://github.com/fggngnd-dot/Redline/pull/313) | Cars come apart cleanly: trim, hinges and fittings go whole with one piece |
 | 2026-12-24 | [#295](https://github.com/fggngnd-dot/Redline/pull/295) | Free the cars' mesh copies from RAM, and print each scene's memory peak |
 | 2026-12-24 | [#314](https://github.com/fggngnd-dot/Redline/pull/314) | Boat cost checks count wave sums, not milliseconds |
 | 2026-12-24 | [#310](https://github.com/fggngnd-dot/Redline/pull/310) | Keep geometry in video memory first, and log what Windows moved to system RAM |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#210](https://github.com/fggngnd-dot/Redline/pull/210) | Teo and clothes after the Sunday playtest: matte, not oily |
 | 2026-12-22 | [#254](https://github.com/fggngnd-dot/Redline/pull/254) | Living city L12: lives that move on (deaths stick, funerals, turnover, leaving town) |
 | 2026-12-22 | [#258](https://github.com/fggngnd-dot/Redline/pull/258) | Wiki: links that work inside tables |
-| 2026-12-22 | [#252](https://github.com/fggngnd-dot/Redline/pull/252) | Clouds C2: cloud shadow map, ragged storm bases, glory rings, night city glow |

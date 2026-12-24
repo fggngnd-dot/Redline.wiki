@@ -2,11 +2,10 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-24 15:45 UTC** there are **34 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-24 16:04 UTC** there are **33 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
-| [#313](https://github.com/fggngnd-dot/Redline/pull/313) | Cars come apart cleanly: trim, hinges and fittings go whole with one piece | 2026-12-24 |  |
 | [#312](https://github.com/fggngnd-dot/Redline/pull/312) | Sentinel Tower walkthrough fixes: no snow or prints indoors, plants in planters, the T's face, steady lifts | 2026-12-24 |  |
 | [#311](https://github.com/fggngnd-dot/Redline/pull/311) | Gore: limbs come off cleanly, gun smoke as soft wisps | 2026-12-24 |  |
 | [#308](https://github.com/fggngnd-dot/Redline/pull/308) | City and service trucks: 10 city vehicles, the 14 Redline service trucks, city buses, the aerial ladder at fires | 2026-12-24 |  |
