@@ -2,12 +2,11 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-24 07:56 UTC** there are **35 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-24 08:24 UTC** there are **34 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
 | [#308](https://github.com/fggngnd-dot/Redline/pull/308) | City and service trucks: 10 city vehicles, the 14 Redline service trucks, city buses, the aerial ladder at fires | 2026-12-24 |  |
-| [#307](https://github.com/fggngnd-dot/Redline/pull/307) | Engine sounds: one real car per engine, meatier big engines, smooth revving | 2026-12-24 |  |
 | [#306](https://github.com/fggngnd-dot/Redline/pull/306) | Boats: cut the boats' step cost (sea sampled once a step, distant moored boats ride the swell) | 2026-12-24 |  |
 | [#303](https://github.com/fggngnd-dot/Redline/pull/303) | Fix the supercar crashes: torn-off wheels drawn with a freed wheel mesh | 2026-12-24 |  |
 | [#295](https://github.com/fggngnd-dot/Redline/pull/295) | Free the cars' mesh copies from RAM, and print each scene's memory peak | 2026-12-23 |  |

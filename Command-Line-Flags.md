@@ -381,12 +381,14 @@ The "Args" column is how many values follow the flag. The description is the com
 
 ## Environment variables
 
-The code reads **48** `REDLINE_*` environment variables (set them before starting the game, e.g. `set REDLINE_HITCH_MS=30` in Command Prompt). Most turn on a debug log.
+The code reads **50** `REDLINE_*` environment variables (set them before starting the game, e.g. `set REDLINE_HITCH_MS=30` in Command Prompt). Most turn on a debug log.
 
 | Variable | Comment where it is read | Code |
 | --- | --- | --- |
 | `REDLINE_ANIMAL_PACKS` |  | [AnimalPack.cpp:115](https://github.com/fggngnd-dot/Redline/blob/main/game/src/wildlife/AnimalPack.cpp#L115) |
 | `REDLINE_ASSETS` |  | [Textures.cpp:60](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/Textures.cpp#L60) |
+| `REDLINE_AUDIO_DEMO_CARS` |  | [CarAudio.cpp:926](https://github.com/fggngnd-dot/Redline/blob/main/game/src/CarAudio.cpp#L926) |
+| `REDLINE_AUDIO_DEMO_RAMPS` | from:to:seconds:load,... (tuning) | [CarAudio.cpp:949](https://github.com/fggngnd-dot/Redline/blob/main/game/src/CarAudio.cpp#L949) |
 | `REDLINE_BIKE_DEBUG` |  | [BikeSim.cpp:470](https://github.com/fggngnd-dot/Redline/blob/main/game/src/bikes/BikeSim.cpp#L470) |
 | `REDLINE_BREATH_LOG` |  | [main.cpp:9563](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L9563) |
 | `REDLINE_CACHE_DIR` |  | [DiskCache.cpp:145](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/DiskCache.cpp#L145) |
