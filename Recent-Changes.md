@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-24 | [#298](https://github.com/fggngnd-dot/Redline/pull/298) | Fix start-up crash: make the flood field with the simulation |
 | 2026-12-24 | [#301](https://github.com/fggngnd-dot/Redline/pull/301) | Stop cars sliding: stability control, later slush planing |
 | 2026-12-24 | [#300](https://github.com/fggngnd-dot/Redline/pull/300) | Crashed cars keep their own body |
 | 2026-12-23 | [#269](https://github.com/fggngnd-dot/Redline/pull/269) | The Collection: 24 one-off cars, refined twice, with wheel fit and working parts |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-21 | [#196](https://github.com/fggngnd-dot/Redline/pull/196) | Vehicle controls VC1: menu (to vvslov's reference), car switches, blinking lamps, real switch sounds |
 | 2026-12-21 | [#183](https://github.com/fggngnd-dot/Redline/pull/183) | Gig jobs and side activities (J1-J8) |
 | 2026-12-21 | [#200](https://github.com/fggngnd-dot/Redline/pull/200) | Seasons S7-S12 + winter look: snow on the ground, spring thaw, summer heat, autumn leaves, a day-night cycle, holidays, fireworks, rutted streets and snowed-in cars |
-| 2026-12-21 | [#206](https://github.com/fggngnd-dot/Redline/pull/206) | Sunday playtest fixes: no frame-rate spiral, hue-only awareness, quiet intro, crossing guards, a quieter dispatcher with no synthetic voices |
