@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-24 | [#309](https://github.com/fggngnd-dot/Redline/pull/309) | Kerb strikes: a hard jolt or a small hop at speed, never a launch |
 | 2026-12-24 | [#303](https://github.com/fggngnd-dot/Redline/pull/303) | Fix the supercar crashes: torn-off wheels drawn with a freed wheel mesh |
 | 2026-12-24 | [#306](https://github.com/fggngnd-dot/Redline/pull/306) | Boats: cut the boats' step cost (sea sampled once a step, distant moored boats ride the swell) |
 | 2026-12-24 | [#307](https://github.com/fggngnd-dot/Redline/pull/307) | Engine sounds: one real car per engine, meatier big engines, smooth revving |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#250](https://github.com/fggngnd-dot/Redline/pull/250) | Skyscrapers that come down whole or in part (destruction S1+S2) |
 | 2026-12-22 | [#247](https://github.com/fggngnd-dot/Redline/pull/247) | A GitHub wiki for Redline, built from docs/wiki and the code |
 | 2026-12-22 | [#249](https://github.com/fggngnd-dot/Redline/pull/249) | Missions: no kerb spots over expressway trenches (fixes Out's wrecked getaway car) |
-| 2026-12-21 | [#223](https://github.com/fggngnd-dot/Redline/pull/223) | Living city L7: kin, friends and revenge, memorials and vigils |
