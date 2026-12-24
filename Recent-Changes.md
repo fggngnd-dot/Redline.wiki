@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-24 | [#305](https://github.com/fggngnd-dot/Redline/pull/305) | Cheaper sun shadows: depth-only solid casters, far cascades kept between redraws |
 | 2026-12-24 | [#304](https://github.com/fggngnd-dot/Redline/pull/304) | Dev menu: every vehicle on a list for its class |
 | 2026-12-24 | [#202](https://github.com/fggngnd-dot/Redline/pull/202) | HUD H1-H5: camera hand-off, pop-ups, subtitles, death screen, pause sidebar, weapon grid, workouts |
 | 2026-12-24 | [#302](https://github.com/fggngnd-dot/Redline/pull/302) | Clutch lets go when braking near idle; wipers keep their own stroke |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-21 | [#234](https://github.com/fggngnd-dot/Redline/pull/234) | Volumetric clouds C1: real 3D clouds you can fly through |
 | 2026-12-21 | [#244](https://github.com/fggngnd-dot/Redline/pull/244) | Plain names for everything but food, snacks, pharmacies, ads and places |
 | 2026-12-21 | [#233](https://github.com/fggngnd-dot/Redline/pull/233) | Cars V4b: weathering + Revulto reshape + fix main's red FightChecks |
-| 2026-12-21 | [#235](https://github.com/fggngnd-dot/Redline/pull/235) | Street events E2: shoplifter, drunk ride, lost tourist, car fire rescue, valet |

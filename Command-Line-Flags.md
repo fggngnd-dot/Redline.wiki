@@ -381,53 +381,55 @@ The "Args" column is how many values follow the flag. The description is the com
 
 ## Environment variables
 
-The code reads **46** `REDLINE_*` environment variables (set them before starting the game, e.g. `set REDLINE_HITCH_MS=30` in Command Prompt). Most turn on a debug log.
+The code reads **48** `REDLINE_*` environment variables (set them before starting the game, e.g. `set REDLINE_HITCH_MS=30` in Command Prompt). Most turn on a debug log.
 
 | Variable | Comment where it is read | Code |
 | --- | --- | --- |
 | `REDLINE_ANIMAL_PACKS` |  | [AnimalPack.cpp:115](https://github.com/fggngnd-dot/Redline/blob/main/game/src/wildlife/AnimalPack.cpp#L115) |
 | `REDLINE_ASSETS` |  | [Textures.cpp:60](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/Textures.cpp#L60) |
 | `REDLINE_BIKE_DEBUG` |  | [BikeSim.cpp:470](https://github.com/fggngnd-dot/Redline/blob/main/game/src/bikes/BikeSim.cpp#L470) |
-| `REDLINE_BREATH_LOG` |  | [main.cpp:9515](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L9515) |
+| `REDLINE_BREATH_LOG` |  | [main.cpp:9563](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L9563) |
 | `REDLINE_CACHE_DIR` |  | [DiskCache.cpp:145](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/DiskCache.cpp#L145) |
-| `REDLINE_CAR_STATS` | REDLINE_CAR_STATS=1: what the cars cost this frame (logged once a second): how many were drawn and the triangles they put in the main pass (their shadows aside). | [main.cpp:9354](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L9354) |
+| `REDLINE_CAR_STATS` | REDLINE_CAR_STATS=1: what the cars cost this frame (logged once a second): how many were drawn and the triangles they put in the main pass (their shadows aside). | [main.cpp:9402](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L9402) |
 | `REDLINE_CASCADE_LOG` |  | [Graphics.cpp:838](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/Graphics.cpp#L838) |
-| `REDLINE_CLUTTER_LOG` |  | [main.cpp:10026](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L10026) |
+| `REDLINE_CLUTTER_LOG` |  | [main.cpp:10074](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L10074) |
 | `REDLINE_CRASH_DEBUG` |  | [CrashSystem.cpp:166](https://github.com/fggngnd-dot/Redline/blob/main/game/src/vehicles/softbody/CrashSystem.cpp#L166) |
 | `REDLINE_CRATER_LOG` |  | [DestructionSystem.cpp:276](https://github.com/fggngnd-dot/Redline/blob/main/game/src/destruction/DestructionSystem.cpp#L276) |
-| `REDLINE_D3D12_WARP` | Prefer the fastest graphics card (on laptops: the NVIDIA/AMD one, not the one built into the CPU). | [D3D12Renderer.cpp:1253](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1253) |
+| `REDLINE_D3D12_WARP` | Prefer the fastest graphics card (on laptops: the NVIDIA/AMD one, not the one built into the CPU). | [D3D12Renderer.cpp:1268](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1268) |
 | `REDLINE_DESTRUCTION_LOG` | REDLINE_DESTRUCTION_LOG=1: once a second, what each woken building is doing. | [DestructionSystem.cpp:1224](https://github.com/fggngnd-dot/Redline/blob/main/game/src/destruction/DestructionSystem.cpp#L1224) |
 | `REDLINE_DLSS_EMULATE` |  | [Streamline.cpp:50](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/Streamline.cpp#L50) |
-| `REDLINE_DLSS_JITTER_SIGN` | "1,-1" (default), for checking on a real card | [D3D12Renderer.cpp:3896](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L3896) |
-| `REDLINE_DLSS_MIP_BIAS` |  | [D3D12Renderer.cpp:3217](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L3217) |
+| `REDLINE_DLSS_JITTER_SIGN` | "1,-1" (default), for checking on a real card | [D3D12Renderer.cpp:3964](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L3964) |
+| `REDLINE_DLSS_MIP_BIAS` |  | [D3D12Renderer.cpp:3273](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L3273) |
 | `REDLINE_DUMP_SKIN` |  | [HumanDetail.cpp:628](https://github.com/fggngnd-dot/Redline/blob/main/game/src/HumanDetail.cpp#L628) |
 | `REDLINE_EXPOSURE_LOG` | tuning: print the measurement | [GLRenderer.cpp:1399](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L1399) |
 | `REDLINE_FACADE_LOG` |  | [Facades.cpp:505](https://github.com/fggngnd-dot/Redline/blob/main/game/src/destruction/Facades.cpp#L505) |
-| `REDLINE_FRAME_LOG` | Test runs: note how the car is doing once a second. | [main.cpp:11193](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L11193) |
+| `REDLINE_FRAME_LOG` | Test runs: note how the car is doing once a second. | [main.cpp:11241](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L11241) |
 | `REDLINE_FUR` | "off": plain coats (to compare) | [AnimalMeshes.cpp:402](https://github.com/fggngnd-dot/Redline/blob/main/game/src/wildlife/AnimalMeshes.cpp#L402) |
 | `REDLINE_HEAVY_WORK` | Stills and checks: REDLINE_HEAVY_WORK="loading=1,trunk=1" sets those controls' targets on every heavy car. | [Cars.cpp:621](https://github.com/fggngnd-dot/Redline/blob/main/game/src/Cars.cpp#L621) |
-| `REDLINE_HITCH_MS` | Frames slower than this are logged with their CPU breakdown and any first-use work (REDLINE_HITCH_MS overrides; 50 ms = a frame at 20 FPS, which anyone notices at 60). | [main.cpp:5540](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L5540) |
+| `REDLINE_HITCH_MS` | Frames slower than this are logged with their CPU breakdown and any first-use work (REDLINE_HITCH_MS overrides; 50 ms = a frame at 20 FPS, which anyone notices at 60). | [main.cpp:5588](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L5588) |
 | `REDLINE_HIT_LOG` |  | [Pedestrians.cpp:1773](https://github.com/fggngnd-dot/Redline/blob/main/game/src/Pedestrians.cpp#L1773) |
 | `REDLINE_MARKS_LOG` |  | [BlastMarks.cpp:154](https://github.com/fggngnd-dot/Redline/blob/main/game/src/destruction/BlastMarks.cpp#L154) |
 | `REDLINE_NO_CACHE` |  | [DiskCache.cpp:136](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/DiskCache.cpp#L136) |
-| `REDLINE_NO_COPY_QUEUE` |  | [D3D12Renderer.cpp:1064](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1064) |
-| `REDLINE_NO_CRASH_DIALOG` |  | [main.cpp:11267](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L11267) |
+| `REDLINE_NO_COPY_QUEUE` |  | [D3D12Renderer.cpp:1079](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1079) |
+| `REDLINE_NO_CRASH_DIALOG` |  | [main.cpp:11315](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L11315) |
 | `REDLINE_NO_DIRECTSTORAGE` |  | [DirectStorage.cpp:83](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/DirectStorage.cpp#L83) |
 | `REDLINE_NO_DLSS` |  | [Streamline.cpp:269](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/Streamline.cpp#L269) |
-| `REDLINE_NO_DRED` |  | [D3D12Renderer.cpp:1243](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1243) |
+| `REDLINE_NO_DRED` |  | [D3D12Renderer.cpp:1258](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1258) |
 | `REDLINE_NO_ENCOUNTERS` | Random street events (encounters/Encounters.h). | [main.cpp:2650](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L2650) |
 | `REDLINE_NO_LIFE` |  | [Simulation.cpp:401](https://github.com/fggngnd-dot/Redline/blob/main/game/src/Simulation.cpp#L401) |
 | `REDLINE_NO_PARALLEL` |  | [Parallel.cpp:24](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/Parallel.cpp#L24) |
+| `REDLINE_NO_SOLID_SHADOWS` | ShadowPS on every caster | [D3D12Renderer.cpp:3165](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L3165) |
 | `REDLINE_OCCLUSION_DUMP` |  | [Graphics.cpp:414](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/Graphics.cpp#L414) |
 | `REDLINE_PHOTO_DIR` |  | [PhoneView.cpp:695](https://github.com/fggngnd-dot/Redline/blob/main/game/src/phone/PhoneView.cpp#L695) |
 | `REDLINE_PROBE_DUMP` | Debugging (env REDLINE_PROBE_DUMP=1, on screenshot frames): draw every face and save them next to the screenshot. | [GLRenderer.cpp:894](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L894) |
 | `REDLINE_PROBE_LOG` |  | [Graphics.cpp:368](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/Graphics.cpp#L368) |
-| `REDLINE_REQUIRE_DXC` |  | [D3D12Renderer.cpp:1684](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1684) |
+| `REDLINE_REQUIRE_DXC` |  | [D3D12Renderer.cpp:1706](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1706) |
 | `REDLINE_ROUTER_DEBUG` |  | [LandRouter.cpp:332](https://github.com/fggngnd-dot/Redline/blob/main/game/src/roads/LandRouter.cpp#L332) |
-| `REDLINE_SAVE_DIR` |  | [main.cpp:11251](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L11251) |
-| `REDLINE_SHADER_COMPILER` | "fxc" = stay on Shader Model 5.0 | [D3D12Renderer.cpp:1688](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1688) |
+| `REDLINE_SAVE_DIR` |  | [main.cpp:11299](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L11299) |
+| `REDLINE_SHADER_COMPILER` | "fxc" = stay on Shader Model 5.0 | [D3D12Renderer.cpp:1710](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L1710) |
+| `REDLINE_SHADOW_EVERY_FRAME` | Far cascades kept between redraws (m_cascadeKept): they use the light matrix they were drawn with. REDLINE_SHADOW_EVERY_FRAME=1 redraws all four every frame. | [D3D12Renderer.cpp:3164](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L3164) |
 | `REDLINE_SHOW_AO` | debugging: draw only the occlusion | [GLRenderer.cpp:1245](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L1245) |
 | `REDLINE_TORNADO_LOG` |  | [StormDamageView.cpp:385](https://github.com/fggngnd-dot/Redline/blob/main/game/src/weather/StormDamageView.cpp#L385) |
-| `REDLINE_TREE_LOG` |  | [main.cpp:9930](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L9930) |
+| `REDLINE_TREE_LOG` |  | [main.cpp:9978](https://github.com/fggngnd-dot/Redline/blob/main/game/src/main.cpp#L9978) |
 | `REDLINE_TRI_REPORT` |  | [GLRenderer.cpp:868](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L868) |
 | `REDLINE_WATER_DEBUG` |  | [Simulation.cpp:966](https://github.com/fggngnd-dot/Redline/blob/main/game/src/Simulation.cpp#L966) |
