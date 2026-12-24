@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-24 | [#317](https://github.com/fggngnd-dot/Redline/pull/317) | Cheaper reflection probe (per-face cluster culling) + RAM peak on every loading step |
 | 2026-12-24 | [#315](https://github.com/fggngnd-dot/Redline/pull/315) | Sentinel Tower rooms: Franklin lobby, Wacker lounge and stair, museum rooms, sequin wall, stone and polished floors |
 | 2026-12-24 | [#308](https://github.com/fggngnd-dot/Redline/pull/308) | City and service trucks: 10 city vehicles, the 14 Redline service trucks, city buses, the aerial ladder at fires |
 | 2026-12-24 | [#311](https://github.com/fggngnd-dot/Redline/pull/311) | Gore: limbs come off cleanly, gun smoke as soft wisps |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#268](https://github.com/fggngnd-dot/Redline/pull/268) | DLSS: set frame-based resource tagging so Streamline accepts our tags |
 | 2026-12-22 | [#245](https://github.com/fggngnd-dot/Redline/pull/245) | CI: run Windows on three runners (checks + two halves of the D3D12 frames) |
 | 2026-12-22 | [#251](https://github.com/fggngnd-dot/Redline/pull/251) | Unreal 5.9 U1 local exposure + U6 calibrated look (PBR range view, real light fixtures, sky glow grid, film curve) |
-| 2026-12-22 | [#240](https://github.com/fggngnd-dot/Redline/pull/240) | C10: every NPC's clothes move (cloth guides as GPU skin bones) |
