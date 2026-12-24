@@ -7,9 +7,9 @@ Every vehicle made for Redline, with a picture, the facts and what works on it. 
 | [Cars](Catalogue-Cars) | 43 | 19 | 24 |
 | [Supercars](Catalogue-Supercars) | 24 | 24 | 0 |
 | [Heavy trucks and trailers](Catalogue-Heavy-Trucks-and-Trailers) | 40 | 13 | 27 |
-| [City and service](Catalogue-City-and-Service) | 40 | 0 | 40 |
+| [City and service](Catalogue-City-and-Service) | 40 | 24 | 16 |
 | [Special](Catalogue-Special) | 1 | 0 | 1 |
-| **All** | **148** | **56** | **92** |
+| **All** | **148** | **80** | **68** |
 
 ## Adding a vehicle
 
