@@ -2,14 +2,14 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-24 06:41 UTC** there are **36 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-24 07:31 UTC** there are **36 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#308](https://github.com/fggngnd-dot/Redline/pull/308) | City and service trucks: 10 city vehicles, the 14 Redline service trucks, city buses, the aerial ladder at fires | 2026-12-24 |  |
 | [#307](https://github.com/fggngnd-dot/Redline/pull/307) | Engine sounds: one real car per engine, meatier big engines, smooth revving | 2026-12-24 |  |
 | [#306](https://github.com/fggngnd-dot/Redline/pull/306) | Boats: cut the boats' step cost (sea sampled once a step, distant moored boats ride the swell) | 2026-12-24 |  |
 | [#305](https://github.com/fggngnd-dot/Redline/pull/305) | Cheaper sun shadows: depth-only solid casters, far cascades kept between redraws | 2026-12-24 |  |
-| [#304](https://github.com/fggngnd-dot/Redline/pull/304) | Dev menu: every vehicle on a list for its class | 2026-12-24 |  |
 | [#303](https://github.com/fggngnd-dot/Redline/pull/303) | Fix the supercar crashes: torn-off wheels drawn with a freed wheel mesh | 2026-12-24 |  |
 | [#295](https://github.com/fggngnd-dot/Redline/pull/295) | Free the cars' mesh copies from RAM, and print each scene's memory peak | 2026-12-23 |  |
 | [#276](https://github.com/fggngnd-dot/Redline/pull/276) | Springfield's calendar: the 1953 cobra scare and live television in 1955 | 2026-12-22 |  |
