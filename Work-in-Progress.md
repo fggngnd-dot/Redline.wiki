@@ -2,13 +2,12 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-24 08:27 UTC** there are **34 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-24 10:08 UTC** there are **33 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
 | [#309](https://github.com/fggngnd-dot/Redline/pull/309) | Kerb strikes: a hard jolt or a small hop at speed, never a launch | 2026-12-24 |  |
 | [#308](https://github.com/fggngnd-dot/Redline/pull/308) | City and service trucks: 10 city vehicles, the 14 Redline service trucks, city buses, the aerial ladder at fires | 2026-12-24 |  |
-| [#303](https://github.com/fggngnd-dot/Redline/pull/303) | Fix the supercar crashes: torn-off wheels drawn with a freed wheel mesh | 2026-12-24 |  |
 | [#295](https://github.com/fggngnd-dot/Redline/pull/295) | Free the cars' mesh copies from RAM, and print each scene's memory peak | 2026-12-23 |  |
 | [#276](https://github.com/fggngnd-dot/Redline/pull/276) | Springfield's calendar: the 1953 cobra scare and live television in 1955 | 2026-12-22 |  |
 | [#265](https://github.com/fggngnd-dot/Redline/pull/265) | Unreal 5.9: soft lamp glow, wall detail maps + damp, physical sky colours, kerb weeds | 2026-12-22 |  |
