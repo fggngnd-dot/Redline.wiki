@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-24 21:56 UTC** there are **32 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-24 22:12 UTC** there are **31 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
@@ -31,7 +31,6 @@ As of **2026-12-24 21:56 UTC** there are **32 open pull requests**: features tha
 | [#201](https://github.com/fggngnd-dot/Redline/pull/201) | Audio A9+A10: stealth, fight and car-chase cues, story stingers | 2026-12-20 |  |
 | [#193](https://github.com/fggngnd-dot/Redline/pull/193) | Infra M1: Kessick bascule bridges that open for boats | 2026-12-20 |  |
 | [#190](https://github.com/fggngnd-dot/Redline/pull/190) | Teo's phone P3: the news, Squawk and Flexagram react to what happens | 2026-12-20 |  |
-| [#188](https://github.com/fggngnd-dot/Redline/pull/188) | Interiors I1–I8a: floor plans, furnishing, clutter, businesses, working doors and lifts | 2026-12-20 |  |
 | [#187](https://github.com/fggngnd-dot/Redline/pull/187) | Crowds C1-C2b: game days, nightlife, and inside Prism | 2026-12-20 |  |
 | [#186](https://github.com/fggngnd-dot/Redline/pull/186) | Map shape M7b + M8 + M9: harbour boats, a vast Neverglades with the Thousand-ish Islands, Kaskaw International hub | 2026-12-20 |  |
 | [#174](https://github.com/fggngnd-dot/Redline/pull/174) | Claude/water main breaks | 2026-12-20 |  |

@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every time `main` changes. Edit the code (or the script), not this page._
 
-Redline has **78 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [Testing and CI](Testing-and-CI).
+Redline has **79 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [Testing and CI](Testing-and-CI).
 
 Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) or `out/build/unix-release/bin/RedlineMapChecks` (Linux).
 
@@ -38,6 +38,7 @@ Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) 
 | `RedlineHairChecks` | Moving hair: rests still, trails and bounces back, blows downwind, hangs heavy when wet, gets messy and settles, never stretches or enters the skull. | [HairChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/HairChecks.cpp) |
 | `RedlineHudChecks` | The HUD's sums: which way threats are on screen, the edge glow for police and callers, damage arrows refreshing and fading, the 3D minimap's buildings. | [HudChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/HudChecks.cpp) |
 | `RedlineIceChecks` | Winter S5: ice on the lake, the harbours and the river (growth, loads, waves, boats, the mesh, grip; walking out, falling through, climbing out). | [IceChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/IceChecks.cpp) |
+| `RedlineInteriorChecks` | Generated interiors (interiors/): every Interior-tier building in Shy Town gets a floor plan that passes the building rules (stairs, doors, a window in every habitable room, every room reachable, flats complete), its windows line up with the facade, the geometry builds, and the block census adds up. | [InteriorChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/InteriorChecks.cpp) |
 | `RedlineInvestigationChecks` | Detectives working his crimes afterwards (living city L5): case files, evidence, heat, sketches, names, warrants, sightings, linked guns, saves, and a street shooting. | [InvestigationChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/InvestigationChecks.cpp) |
 | `RedlineIslandChecks` | The State of Kaskaw's shape: the coast, the keys, barrier islands and lake islands. | [IslandChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/IslandChecks.cpp) |
 | `RedlineLifeChangesChecks` | Lives that move on (living city L12): the city's turnover, the dead staying dead, funerals, leaving town, quitting, the neighbourhood news, saves, and a funeral in the street. | [LifeChangesChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/LifeChangesChecks.cpp) |
