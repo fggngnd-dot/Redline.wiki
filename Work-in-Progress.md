@@ -2,10 +2,11 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-23 23:09 UTC** there are **35 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-24 02:41 UTC** there are **36 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#301](https://github.com/fggngnd-dot/Redline/pull/301) | Stop cars sliding: stability control, later slush planing | 2026-12-23 |  |
 | [#299](https://github.com/fggngnd-dot/Redline/pull/299) | Sentinel Tower: 1:1 Willis rebuild with food hall, Skydeck museum, floor 103 and the Ledge | 2026-12-23 |  |
 | [#298](https://github.com/fggngnd-dot/Redline/pull/298) | Fix start-up crash: make the flood field with the simulation | 2026-12-23 |  |
 | [#295](https://github.com/fggngnd-dot/Redline/pull/295) | Free the cars' mesh copies from RAM, and print each scene's memory peak | 2026-12-23 |  |

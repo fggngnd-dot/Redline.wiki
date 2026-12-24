@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-24 | [#300](https://github.com/fggngnd-dot/Redline/pull/300) | Crashed cars keep their own body |
 | 2026-12-23 | [#269](https://github.com/fggngnd-dot/Redline/pull/269) | The Collection: 24 one-off cars, refined twice, with wheel fit and working parts |
 | 2026-12-23 | [#296](https://github.com/fggngnd-dot/Redline/pull/296) | vvslov's new vehicles: new-line cars, 24 supercars and the heavy trucks (packs from Redline-Vehicles) |
 | 2026-12-23 | [#246](https://github.com/fggngnd-dot/Redline/pull/246) | Magic Formula tyres, traction control, the lifted F-1500 Ridgeback and Air One follow-through |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-21 | [#200](https://github.com/fggngnd-dot/Redline/pull/200) | Seasons S7-S12 + winter look: snow on the ground, spring thaw, summer heat, autumn leaves, a day-night cycle, holidays, fireworks, rutted streets and snowed-in cars |
 | 2026-12-21 | [#206](https://github.com/fggngnd-dot/Redline/pull/206) | Sunday playtest fixes: no frame-rate spiral, hue-only awareness, quiet intro, crossing guards, a quieter dispatcher with no synthetic voices |
 | 2026-12-20 | [#221](https://github.com/fggngnd-dot/Redline/pull/221) | Boats B1: walkable decks, real anchor, climb aboard, Blender boat packs (Big Shoulders 25) |
-| 2026-12-20 | [#229](https://github.com/fggngnd-dot/Redline/pull/229) | NEON: real neon signs (glass tubes, line lights, flicker, chaser bulbs) |
