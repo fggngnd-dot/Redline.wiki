@@ -28,6 +28,7 @@ matches the game.
 | Headlights | L | D-pad right |
 | Emote wheel (hold) | Middle mouse |  |
 | Minimap: flat / 3D buildings | , |  |
+| Quicksave (Shift + it twice: load the quicksave) | F11 |  |
 | Cinematic camera while driving (hold) | N |  |
 | Car radio: next station (tap) / station wheel (hold) | U |  |
 
@@ -97,6 +98,7 @@ matches the game.
 | **F8** | Reflections on or off |
 | **F9** | Anti-aliasing on or off |
 | **F10** | Traffic and pedestrians on or off |
+| **F11** | Quicksave (rebindable). **Shift+F11** twice: load the quicksave. See [Saving and Progress](Saving-and-Progress) |
 
 F12 does nothing in the game on purpose: Windows turns it into a debugger break.
 

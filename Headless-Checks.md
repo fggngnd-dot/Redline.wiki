@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every time `main` changes. Edit the code (or the script), not this page._
 
-Redline has **80 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [Testing and CI](Testing-and-CI).
+Redline has **81 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [Testing and CI](Testing-and-CI).
 
 Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) or `out/build/unix-release/bin/RedlineMapChecks` (Linux).
 
@@ -64,6 +64,7 @@ Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) 
 | `RedlineRadioChecks` | The radio stations (radio R1): the format clock (IDs, ad breaks, no repeats, DJ links before the post), streaming from disk, the car radio, the parked car still playing, shop radios in 3D, the DJ ducking the record, and every shipped station file present and licensed. | [RadioChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/RadioChecks.cpp) |
 | `RedlineRevengeChecks` | Kin, friends and revenge (living city L7): ties, word of a killing, resolve and stages, the revenge director, saves, memorials and vigils, avengers in the street, refused service. | [RevengeChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/RevengeChecks.cpp) |
 | `RedlineRoadChecks` | Kaskaw's road network: every planned expressway, tollway and highway built with curves and grades its design speed allows, trenches and bridges where they belong, the named interchanges, and the city's street hierarchy and alleys. | [RoadChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/RoadChecks.cpp) |
+| `RedlineSaveChecks` | Saving and loading (save/): the file format and checksum, every system's block, autosave rotation, backups, damaged saves falling back, the background writer, old saves still loading, the whole game round-tripping. | [SaveChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/SaveChecks.cpp) |
 | `RedlineServicesChecks` | Emergency services: car fire -> fire engine, collapse -> ambulance to hospital, shooting -> police and an ambulance staging back, a suspect who gets away. | [ServicesChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/ServicesChecks.cpp) |
 | `RedlineShopSignsChecks` | Springfield's shops of the past and their neon: who is open in which year, and where the signs hang. | [ShopSignsChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/ShopSignsChecks.cpp) |
 | `RedlineShowroomChecks` | The vehicle showroom (dev test hall off the map): a place for every vehicle, all standing on its floor. | [ShowroomChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/ShowroomChecks.cpp) |
