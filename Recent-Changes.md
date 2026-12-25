@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-25 | [#239](https://github.com/fggngnd-dot/Redline/pull/239) | Motorbikes and vvslov's Round 1 bikes set: 19 bikes, a trike, 3 quads and a side-by-side |
 | 2026-12-24 | [#188](https://github.com/fggngnd-dot/Redline/pull/188) | Interiors I1–I8a: floor plans, furnishing, clutter, businesses, working doors and lifts |
 | 2026-12-24 | [#318](https://github.com/fggngnd-dot/Redline/pull/318) | Cars left moving roll on instead of spinning; engine braking |
 | 2026-12-24 | [#317](https://github.com/fggngnd-dot/Redline/pull/317) | Cheaper reflection probe (per-face cluster culling) + RAM peak on every loading step |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#264](https://github.com/fggngnd-dot/Redline/pull/264) | Springfield's public square, building by building and year by year |
 | 2026-12-22 | [#260](https://github.com/fggngnd-dot/Redline/pull/260) | Time travel game: Springfield, Missouri, and a working time panel |
 | 2026-12-22 | [#256](https://github.com/fggngnd-dot/Redline/pull/256) | Time travel game: a time car that jumps, hovers and flies |
-| 2026-12-22 | [#268](https://github.com/fggngnd-dot/Redline/pull/268) | DLSS: set frame-based resource tagging so Streamline accepts our tags |
