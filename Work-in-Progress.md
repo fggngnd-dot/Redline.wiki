@@ -2,11 +2,17 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-25 02:19 UTC** there are **32 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-25 03:23 UTC** there are **38 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
-| [#321](https://github.com/fggngnd-dot/Redline/pull/321) | Wheels cast their shadow from a plain drum (street shadow triangles back under the baseline) | 2026-12-25 |  |
+| [#328](https://github.com/fggngnd-dot/Redline/pull/328) | Soft vehicle spray, rolling car-fire smoke and flames, effect GPU budget, no score in play | 2026-12-25 |  |
+| [#327](https://github.com/fggngnd-dot/Redline/pull/327) | Teo's sculpted body in the main game, as the default player | 2026-12-25 |  |
+| [#326](https://github.com/fggngnd-dot/Redline/pull/326) | Sentinel Tower: fixes from the 12-24 evening playtest | 2026-12-25 |  |
+| [#325](https://github.com/fggngnd-dot/Redline/pull/325) | Wrecks keep their pieces; blast pieces never hang in the sky | 2026-12-25 |  |
+| [#324](https://github.com/fggngnd-dot/Redline/pull/324) | Sharper picture with DLSS: contrast-adaptive sharpening after it | 2026-12-25 |  |
+| [#323](https://github.com/fggngnd-dot/Redline/pull/323) | Black bars after the hospital: treat Teo's swollen eye, and fade its shade softly | 2026-12-25 |  |
+| [#322](https://github.com/fggngnd-dot/Redline/pull/322) | vvslov's bikes replace the seven older drawn bikes they overlap | 2026-12-25 |  |
 | [#320](https://github.com/fggngnd-dot/Redline/pull/320) | Hand-built furniture in homes, hotels, offices and workshops | 2026-12-24 |  |
 | [#319](https://github.com/fggngnd-dot/Redline/pull/319) | Vehicles: this round, 20 true-to-life cars and the 20-car luxury pack | 2026-12-24 |  |
 | [#316](https://github.com/fggngnd-dot/Redline/pull/316) | Collection cars rounds 4-5: fit and finish, surface detail, two-sided trim | 2026-12-24 |  |
