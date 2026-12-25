@@ -6,6 +6,8 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-25 | [#323](https://github.com/fggngnd-dot/Redline/pull/323) | Black bars after the hospital: treat Teo's swollen eye, and fade its shade softly |
+| 2026-12-25 | [#322](https://github.com/fggngnd-dot/Redline/pull/322) | vvslov's bikes replace the seven older drawn bikes they overlap |
 | 2026-12-25 | [#321](https://github.com/fggngnd-dot/Redline/pull/321) | Wheels cast their shadow from a plain drum (street shadow triangles back under the baseline) |
 | 2026-12-25 | [#239](https://github.com/fggngnd-dot/Redline/pull/239) | Motorbikes and vvslov's Round 1 bikes set: 19 bikes, a trike, 3 quads and a side-by-side |
 | 2026-12-24 | [#188](https://github.com/fggngnd-dot/Redline/pull/188) | Interiors I1–I8a: floor plans, furnishing, clutter, businesses, working doors and lifts |
@@ -64,5 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#243](https://github.com/fggngnd-dot/Redline/pull/243) | Sunday night playtest fixes: one hip-hop title song, settings Apply prompt, unbreakable painted windows, no slow motion |
 | 2026-12-22 | [#255](https://github.com/fggngnd-dot/Redline/pull/255) | Build: inline fully in MSVC RelWithDebInfo (/Ob1 to /Ob2) |
 | 2026-12-22 | [#267](https://github.com/fggngnd-dot/Redline/pull/267) | Springfield's streets by year: lamps, signals, meters, mailboxes, phone booths, stop signs |
-| 2026-12-22 | [#264](https://github.com/fggngnd-dot/Redline/pull/264) | Springfield's public square, building by building and year by year |
-| 2026-12-22 | [#260](https://github.com/fggngnd-dot/Redline/pull/260) | Time travel game: Springfield, Missouri, and a working time panel |
