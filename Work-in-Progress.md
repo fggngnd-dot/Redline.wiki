@@ -2,15 +2,15 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-25 15:39 UTC** there are **34 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-25 17:09 UTC** there are **34 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#341](https://github.com/fggngnd-dot/Redline/pull/341) | Teo at the wheel, darker hair, browner eyes, less oily clothes | 2026-12-25 |  |
 | [#340](https://github.com/fggngnd-dot/Redline/pull/340) | Vehicles: vvslov's corrected true-to-life 20 and Falke 6R | 2026-12-25 |  |
 | [#339](https://github.com/fggngnd-dot/Redline/pull/339) | Close shadow cascade: sharp sun shadows on Teo, faces, rooms and car cabins | 2026-12-25 |  |
 | [#338](https://github.com/fggngnd-dot/Redline/pull/338) | Clear nights: blacks stay black, lamp halos stay close to the lamp | 2026-12-25 |  |
 | [#333](https://github.com/fggngnd-dot/Redline/pull/333) | Aircraft A1: the Kestren Aerospace Solstice, flyable, its party lounge walkable in flight | 2026-12-25 |  |
-| [#331](https://github.com/fggngnd-dot/Redline/pull/331) | Clouds parts 2-3 + natural clouds: fly-through, storms, low deck, rounded undersides, natural sizes | 2026-12-25 |  |
 | [#320](https://github.com/fggngnd-dot/Redline/pull/320) | Hand-built furniture in homes, hotels, offices and workshops | 2026-12-24 |  |
 | [#316](https://github.com/fggngnd-dot/Redline/pull/316) | Collection cars rounds 4-5: fit and finish, surface detail, two-sided trim | 2026-12-24 |  |
 | [#276](https://github.com/fggngnd-dot/Redline/pull/276) | Springfield's calendar: the 1953 cobra scare and live television in 1955 | 2026-12-22 |  |

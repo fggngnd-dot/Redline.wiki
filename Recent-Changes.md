@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-25 | [#331](https://github.com/fggngnd-dot/Redline/pull/331) | Clouds parts 2-3 + natural clouds: fly-through, storms, low deck, rounded undersides, natural sizes |
 | 2026-12-25 | [#327](https://github.com/fggngnd-dot/Redline/pull/327) | Teo's sculpted body in the main game, as the default player |
 | 2026-12-25 | [#319](https://github.com/fggngnd-dot/Redline/pull/319) | Vehicles: this round, 20 true-to-life cars and the 20-car luxury pack |
 | 2026-12-25 | [#337](https://github.com/fggngnd-dot/Redline/pull/337) | Car fire: visible soot smoke, ragged flames, gentler fire light |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#285](https://github.com/fggngnd-dot/Redline/pull/285) | Lake ice: settle the winter's ice across threads at start-up |
 | 2026-12-22 | [#288](https://github.com/fggngnd-dot/Redline/pull/288) | Speed: car re-bend cap (#283) + lake ice settled across threads (#285) |
 | 2026-12-22 | [#277](https://github.com/fggngnd-dot/Redline/pull/277) | What you change in 1955 is there in 2026: a saved sign, an oak, a parking lot, and a newspaper |
-| 2026-12-22 | [#214](https://github.com/fggngnd-dot/Redline/pull/214) | Pause map: street map, building footprints, 3D view with rising buildings, fog of war |
