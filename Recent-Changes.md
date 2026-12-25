@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-25 | [#344](https://github.com/fggngnd-dot/Redline/pull/344) | Keep miniaudio in the repo so CI stops downloading it |
 | 2026-12-25 | [#350](https://github.com/fggngnd-dot/Redline/pull/350) | Wiki: fix reading the vehicle list artifact |
 | 2026-12-25 | [#345](https://github.com/fggngnd-dot/Redline/pull/345) | Wiki: vehicle pages from the game's own vehicle list |
 | 2026-12-25 | [#316](https://github.com/fggngnd-dot/Redline/pull/316) | Collection cars rounds 4-5: fit and finish, surface detail, two-sided trim |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-23 | [#292](https://github.com/fggngnd-dot/Redline/pull/292) | Fix the pale grain on bright surfaces (bounce light + TAA) |
 | 2026-12-22 | [#263](https://github.com/fggngnd-dot/Redline/pull/263) | Living city L13: residents' own feuds (neighbours, exes, family, workmates) |
 | 2026-12-22 | [#230](https://github.com/fggngnd-dot/Redline/pull/230) | Perf round 2: hitch-free streaming + 8 GB budget, CPU budgets, MT recording + async compute, DirectStorage |
-| 2026-12-22 | [#257](https://github.com/fggngnd-dot/Redline/pull/257) | Clouds C3 part 1: cirrus layer, softer stratocumulus decks, rounded cumulus |
