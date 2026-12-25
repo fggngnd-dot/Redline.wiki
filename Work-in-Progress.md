@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-25 23:41 UTC** there are **41 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-25 23:52 UTC** there are **40 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@ As of **2026-12-25 23:41 UTC** there are **41 open pull requests**: features tha
 | [#341](https://github.com/fggngnd-dot/Redline/pull/341) | Teo at the wheel, darker hair, browner eyes, less oily clothes | 2026-12-25 |  |
 | [#339](https://github.com/fggngnd-dot/Redline/pull/339) | Close shadow cascade: sharp sun shadows on Teo, faces, rooms and car cabins | 2026-12-25 |  |
 | [#338](https://github.com/fggngnd-dot/Redline/pull/338) | Clear nights: blacks stay black, lamp halos stay close to the lamp | 2026-12-25 |  |
-| [#333](https://github.com/fggngnd-dot/Redline/pull/333) | Aircraft A1: the Kestren Aerospace Solstice, flyable, its party lounge walkable in flight | 2026-12-25 |  |
 | [#320](https://github.com/fggngnd-dot/Redline/pull/320) | Hand-built furniture in homes, hotels, offices and workshops | 2026-12-24 |  |
 | [#276](https://github.com/fggngnd-dot/Redline/pull/276) | Springfield's calendar: the 1953 cobra scare and live television in 1955 | 2026-12-22 |  |
 | [#265](https://github.com/fggngnd-dot/Redline/pull/265) | Unreal 5.9: soft lamp glow, wall detail maps + damp, physical sky colours, kerb weeds | 2026-12-22 |  |

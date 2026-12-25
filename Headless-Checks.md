@@ -2,13 +2,14 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every time `main` changes. Edit the code (or the script), not this page._
 
-Redline has **81 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [Testing and CI](Testing-and-CI).
+Redline has **82 headless check programs** in `tests/`. Each one builds a piece of the game with no window, plays it forward and checks the result (a car stops in its lane at a red light, a building falls the same way twice, the dice are fair over 24,000 throws...). They return a non-zero exit code on failure. CI runs every one of them on Windows (MSVC) and Linux (GCC) for every pull request; see [Testing and CI](Testing-and-CI).
 
 Run one: build, then `out\build\x64-release\bin\RedlineMapChecks.exe` (Windows) or `out/build/unix-release/bin/RedlineMapChecks` (Linux).
 
 | Program | What it checks | Source |
 | --- | --- | --- |
 | `RedlineAcousticsChecks` | How sound travels (audio A1): ISO 9613-1 air absorption against the standard's table, Doppler, direction in the head, the Brown-Duda head model, speakers darker behind, walls that block and corners that obstruct, the city far off. | [AcousticsChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/AcousticsChecks.cpp) |
+| `RedlineAircraftChecks` | Aircraft (fleet A1): the Solstice airliner parks, taxis, takes off inside a 3.25 km runway, holds cruise hands off, rolls, yaws and stalls like a 747. | [AircraftChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/AircraftChecks.cpp) |
 | `RedlineAmbientChecks` | Everyday street life: activity clips, benches, groups, pairs, dogs, workers, buskers, arguments that turn into shoves, the hour changing the mix, and everyone dropping what they're doing when a shot goes off. | [AmbientChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/AmbientChecks.cpp) |
 | `RedlineAnimChecks` | Animation foundation: the 52-bone skeleton, hand grips, layers and masks, additive poses, inertialization and two-bone IK. | [AnimChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/AnimChecks.cpp) |
 | `RedlineBikeChecks` | Bikes (fleet F1): bicycles balance their turns, pedal to real speeds, brake, stoppie, fall over without a rider and throw the rider in a crash. | [BikeChecks.cpp](https://github.com/fggngnd-dot/Redline/blob/main/tests/BikeChecks.cpp) |
