@@ -388,7 +388,7 @@ The "Args" column is how many values follow the flag. The description is the com
 
 ## Environment variables
 
-The code reads **53** `REDLINE_*` environment variables (set them before starting the game, e.g. `set REDLINE_HITCH_MS=30` in Command Prompt). Most turn on a debug log.
+The code reads **54** `REDLINE_*` environment variables (set them before starting the game, e.g. `set REDLINE_HITCH_MS=30` in Command Prompt). Most turn on a debug log.
 
 | Variable | Comment where it is read | Code |
 | --- | --- | --- |
@@ -409,6 +409,7 @@ The code reads **53** `REDLINE_*` environment variables (set them before startin
 | `REDLINE_DLSS_EMULATE` |  | [Streamline.cpp:50](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/Streamline.cpp#L50) |
 | `REDLINE_DLSS_JITTER_SIGN` | "1,-1" (default), for checking on a real card | [D3D12Renderer.cpp:3973](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L3973) |
 | `REDLINE_DLSS_MIP_BIAS` |  | [D3D12Renderer.cpp:3273](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L3273) |
+| `REDLINE_DLSS_SHARPEN` |  | [D3D12Renderer.cpp:4118](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/d3d12/D3D12Renderer.cpp#L4118) |
 | `REDLINE_DUMP_SKIN` |  | [HumanDetail.cpp:628](https://github.com/fggngnd-dot/Redline/blob/main/game/src/HumanDetail.cpp#L628) |
 | `REDLINE_EXPOSURE_LOG` | tuning: print the measurement | [GLRenderer.cpp:1406](https://github.com/fggngnd-dot/Redline/blob/main/engine/src/gl/GLRenderer.cpp#L1406) |
 | `REDLINE_FACADE_LOG` |  | [Facades.cpp:505](https://github.com/fggngnd-dot/Redline/blob/main/game/src/destruction/Facades.cpp#L505) |

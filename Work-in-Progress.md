@@ -2,14 +2,13 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-25 08:31 UTC** there are **37 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-25 09:19 UTC** there are **35 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
 | [#335](https://github.com/fggngnd-dot/Redline/pull/335) | Vehicle showroom: name plaques + boats on cradles | 2026-12-25 |  |
 | [#334](https://github.com/fggngnd-dot/Redline/pull/334) | Sentinel Tower walk: floor 40, El car windows, bounce-light sparkles | 2026-12-25 |  |
 | [#333](https://github.com/fggngnd-dot/Redline/pull/333) | Aircraft A1: the Kestren Aerospace Solstice, flyable, its party lounge walkable in flight | 2026-12-25 |  |
-| [#332](https://github.com/fggngnd-dot/Redline/pull/332) | Seats fit the people on them: measured seat heights, real seated legs | 2026-12-25 |  |
 | [#331](https://github.com/fggngnd-dot/Redline/pull/331) | Clouds parts 2-3 + natural clouds: fly-through, storms, low deck, rounded undersides, natural sizes | 2026-12-25 |  |
 | [#327](https://github.com/fggngnd-dot/Redline/pull/327) | Teo's sculpted body in the main game, as the default player | 2026-12-25 |  |
 | [#320](https://github.com/fggngnd-dot/Redline/pull/320) | Hand-built furniture in homes, hotels, offices and workshops | 2026-12-24 |  |
@@ -31,7 +30,6 @@ As of **2026-12-25 08:31 UTC** there are **37 open pull requests**: features tha
 | [#217](https://github.com/fggngnd-dot/Redline/pull/217) | Looks LB1-LB4: looks and heat, barbers, tattoo parlours, piercings and jewelry | 2026-12-20 |  |
 | [#216](https://github.com/fggngnd-dot/Redline/pull/216) | Rooms behind every window, and neon all over Shy Town | 2026-12-20 |  |
 | [#215](https://github.com/fggngnd-dot/Redline/pull/215) | Gunplay G1-G6: real bullets, recoil, reloads and jams, 26 modelled guns, flash and brass, real gun sounds | 2026-12-20 |  |
-| [#212](https://github.com/fggngnd-dot/Redline/pull/212) | Saving S1-S6: versioned save sections, slots, autosave, quicksave, stats and 100% data, save pictures | 2026-12-20 |  |
 | [#211](https://github.com/fggngnd-dot/Redline/pull/211) | Asset sourcing audit: no-AI check in CI, credits for our own assets, real voice takes | 2026-12-20 |  |
 | [#208](https://github.com/fggngnd-dot/Redline/pull/208) | Trees T9-T13: town greenery, farmland, prairie and marsh, terrain detail, footprints and bending plants | 2026-12-20 |  |
 | [#201](https://github.com/fggngnd-dot/Redline/pull/201) | Audio A9+A10: stealth, fight and car-chase cues, story stingers | 2026-12-20 |  |

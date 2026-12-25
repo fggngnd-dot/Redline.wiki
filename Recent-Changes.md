@@ -6,6 +6,8 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-25 | [#212](https://github.com/fggngnd-dot/Redline/pull/212) | Saving S1-S6: versioned save sections, slots, autosave, quicksave, stats and 100% data, save pictures |
+| 2026-12-25 | [#332](https://github.com/fggngnd-dot/Redline/pull/332) | Seats fit the people on them: measured seat heights, real seated legs |
 | 2026-12-25 | [#330](https://github.com/fggngnd-dot/Redline/pull/330) | Far facades: windows filtered to their pixel share (sharper, steadier far city) |
 | 2026-12-25 | [#324](https://github.com/fggngnd-dot/Redline/pull/324) | Sharper picture with DLSS: contrast-adaptive sharpening after it |
 | 2026-12-25 | [#329](https://github.com/fggngnd-dot/Redline/pull/329) | Dev menu: vehicle showroom with every vehicle + tabs fixed |
@@ -64,5 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#184](https://github.com/fggngnd-dot/Redline/pull/184) | Radio R1-R6a: station engine, 81 songs, news engine, traffic radios (no AI voices) |
 | 2026-12-22 | [#286](https://github.com/fggngnd-dot/Redline/pull/286) | The car radio plays the year you land in |
 | 2026-12-22 | [#287](https://github.com/fggngnd-dot/Redline/pull/287) | Fix a crash after a world swap; HUD date follows the season calendar |
-| 2026-12-22 | [#282](https://github.com/fggngnd-dot/Redline/pull/282) | Letter every sign in one font (Oswald), set in one place |
-| 2026-12-22 | [#281](https://github.com/fggngnd-dot/Redline/pull/281) | DLSS: treat Streamline's out-of-VRAM warning as a warning |
