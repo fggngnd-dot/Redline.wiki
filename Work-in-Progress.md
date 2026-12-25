@@ -2,10 +2,13 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-25 22:47 UTC** there are **39 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-25 23:25 UTC** there are **42 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#354](https://github.com/fggngnd-dot/Redline/pull/354) | Wiki vehicles: Coming next by model id, hand-over pictures, showroom row shots | 2026-12-25 |  |
+| [#353](https://github.com/fggngnd-dot/Redline/pull/353) | Sharper mid distance: 16x texture filtering, DLSS preset switch for comparing | 2026-12-25 |  |
+| [#352](https://github.com/fggngnd-dot/Redline/pull/352) | Forest: foliage depth pre-pass so leaf cards are shaded once a pixel | 2026-12-25 |  |
 | [#351](https://github.com/fggngnd-dot/Redline/pull/351) | Flying: no grass or near trees from altitude; slower tree sway | 2026-12-25 |  |
 | [#349](https://github.com/fggngnd-dot/Redline/pull/349) | DLSS: send the jitter the right way round; smoke and snow over DLSS | 2026-12-25 |  |
 | [#348](https://github.com/fggngnd-dot/Redline/pull/348) | Teo's cost: a light body and hair at the play camera, cheaper face, cloth and grime | 2026-12-25 |  |
