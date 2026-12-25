@@ -6,6 +6,8 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-25 | [#345](https://github.com/fggngnd-dot/Redline/pull/345) | Wiki: vehicle pages from the game's own vehicle list |
+| 2026-12-25 | [#316](https://github.com/fggngnd-dot/Redline/pull/316) | Collection cars rounds 4-5: fit and finish, surface detail, two-sided trim |
 | 2026-12-25 | [#340](https://github.com/fggngnd-dot/Redline/pull/340) | Vehicles: vvslov's corrected true-to-life 20 and Falke 6R |
 | 2026-12-25 | [#331](https://github.com/fggngnd-dot/Redline/pull/331) | Clouds parts 2-3 + natural clouds: fly-through, storms, low deck, rounded undersides, natural sizes |
 | 2026-12-25 | [#327](https://github.com/fggngnd-dot/Redline/pull/327) | Teo's sculpted body in the main game, as the default player |
@@ -64,5 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#230](https://github.com/fggngnd-dot/Redline/pull/230) | Perf round 2: hitch-free streaming + 8 GB budget, CPU budgets, MT recording + async compute, DirectStorage |
 | 2026-12-22 | [#257](https://github.com/fggngnd-dot/Redline/pull/257) | Clouds C3 part 1: cirrus layer, softer stratocumulus decks, rounded cumulus |
 | 2026-12-22 | [#280](https://github.com/fggngnd-dot/Redline/pull/280) | Speed fixes from the playtests: loading screen, people pile-up, boat traffic, blood pools |
-| 2026-12-22 | [#285](https://github.com/fggngnd-dot/Redline/pull/285) | Lake ice: settle the winter's ice across threads at start-up |
-| 2026-12-22 | [#288](https://github.com/fggngnd-dot/Redline/pull/288) | Speed: car re-bend cap (#283) + lake ice settled across threads (#285) |

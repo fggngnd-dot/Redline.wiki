@@ -2,7 +2,7 @@
 
 Everyday cars, sports cars, classics, off-roaders and police cars. Part of the [Vehicle Catalogue](Vehicle-Catalogue).
 
-43 vehicles: 42 in the game, 1 coming soon.
+43 vehicles: 41 in the game, 2 coming soon.
 
 ## First 24 cars (24)
 
@@ -29,7 +29,7 @@ Everyday cars, sports cars, classics, off-roaders and police cars. Part of the [
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/first-24-cars/cuneo.jpg" width="300" alt="Valdoro Cuneo 512"> | **Valdoro Cuneo 512** (1980s)<br>In the game · make: Valdoro<br>1980s wedge supercar<br>4.16 x 2.08 x 1.20 m (length x width x height) · 2 seats<br>rear-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, wipers, gauges, pedals, gear lever, suspension (22 moving pieces) |
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/first-24-cars/regent.jpg" width="300" alt="Regent Sovereign"> | **Regent Sovereign**<br>In the game · make: Regent<br>Luxury limousine<br>5.64 x 2.18 x 1.65 m (length x width x height) · 4 seats<br>rear-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, wipers, pedals, gear lever, suspension (22 moving pieces) |
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/first-24-cars/boreal.jpg" width="300" alt="Nordlund Boreal RS Estate"> | **Nordlund Boreal RS Estate**<br>In the game · make: Nordlund<br>Fast wagon<br>4.98 x 2.10 x 1.46 m (length x width x height) · 4 seats<br>all-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, wipers, pedals, gear lever, suspension (22 moving pieces) |
-| <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/first-24-cars/nomad.jpg" width="300" alt="Harlan Nomad Boogie"> | **Harlan Nomad Boogie** (1970s)<br>In the game · make: Harlan<br>1970s custom van<br>4.75 x 2.23 x 1.93 m (length x width x height) · 4 seats<br>rear-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, wipers, gauges, pedals, gear lever, suspension (22 moving pieces) |
+| <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/first-24-cars/nomad.jpg" width="300" alt="Harlan Nomad Boogie"> | **Harlan Nomad Boogie** (1970s)<br>Coming soon · make: Harlan<br>1970s custom van<br>4.75 x 2.23 x 1.93 m (length x width x height) · 4 seats<br>rear-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, wipers, gauges, pedals, gear lever, suspension (22 moving pieces) |
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/first-24-cars/apex.jpg" width="300" alt="Ashcombe Apex GT3-R"> | **Ashcombe Apex GT3-R**<br>In the game · make: Ashcombe<br>GT race car<br>4.64 x 2.18 x 1.29 m (length x width x height) · 2 seats<br>rear-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, wipers, pedals, gear lever, suspension (22 moving pieces) |
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/first-24-cars/stormhawk.jpg" width="300" alt="Redfield Stormhawk 66"> | **Redfield Stormhawk 66** (1960s)<br>In the game · make: Redfield<br>1960s endurance racer<br>3.97 x 1.86 x 1.03 m (length x width x height) · 2 seats<br>rear-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, wipers, gauges, pedals, gear lever, suspension (22 moving pieces) |
 
