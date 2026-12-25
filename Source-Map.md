@@ -4,7 +4,7 @@ _This page is generated from the code by `tools/wiki/build_wiki.py` every time `
 
 Where everything lives, folder by folder, with its size. The engine (`engine/`) is a reusable library with no game code in it; the game (`game/src/`) is built on top of it. See [Engine Overview](Engine-Overview) and [Game Systems](Game-Systems) for what the pieces do.
 
-**330,009 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
+**330,248 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
 
 
 ## Engine
@@ -27,7 +27,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 128 | 69,951 | AmbientScene, AmbientView, Animation, Bench, CarAudio, CarModels, CarPacks, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, CityGlow, ClothSim, Clutter, ... (64 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
+| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 128 | 69,952 | AmbientScene, AmbientView, Animation, Bench, CarAudio, CarModels, CarPacks, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, CityGlow, ClothSim, Clutter, ... (64 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
 | [`game/src/acoustics/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/acoustics) | 2 | 992 | SceneAcoustics | How Kaskaw's sounds reach your ears (audio milestone A1). One per game, made current with makeCurrent(); every positioned sound asks it where it is heard from (redline/Acoustics.h does the physics): *... |
 | [`game/src/activities/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/activities) | 64 | 11,508 | BarCornhole, BarDarts, BarDice, BarDiceView, BarShuffle, Batting, BattingCage, CageView, Chess, ChessView, Cornhole, CornholeView, Darts, DartsView, ... (32 in all) | Bags at the beer garden (gigs J8): Teo against a regular on one of the lanes (PlaceDesign's SpotKind::Cornhole), singles, to 21, for money. * Walk up to the near board: E to play, W/S the stake, E to... |
 | [`game/src/bikes/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/bikes) | 15 | 8,323 | BikeAudio, BikeMeshKit, BikeMeshes, BikePackView, BikePacks, Bikes | What bikes sound like (fleet F1), all cut from real recordings (assets/sounds/CREDITS.md): * the player's bike: the freewheel ticking while coasting, the chain and hub under the pedals, tyres and wind... |
@@ -53,7 +53,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`game/src/interiors/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/interiors) | 30 | 12,488 | Business, Clutter, FixtureKit, FloorPlan, Furnish, InteriorLifts, InteriorPieces, InteriorSystem, Interiors, LandmarkInteriors, Occupants, Portals, Tenants, TheLean, ... (15 in all) | What the shop on a street floor is (Interiors I6): a corner store, a diner, a tavern, a barber, a laundromat... each fitted out the way that trade is (a bar with stools and a back-bar of bottles, a di... |
 | [`game/src/investigation/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/investigation) | 4 | 869 | Cases, SceneView | Living city L5: detectives working Teo's crimes after the fact. Every crime that got called in and that he's behind opens a case file; what goes in it decides whether it's ever pinned on him: * statem... |
 | [`game/src/life/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/life) | 11 | 3,046 | Calendar, Census, Changes, Life, Names, Routine | What's on in Shy Town: the city's calendar of happenings that draw crowds out of doors (life/Life.h adds their visitors to the blocks round them; the phone's news and the map can list them). Fixed by... |
-| [`game/src/map/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/map) | 15 | 5,552 | MapFog, MapGeometry, MapPainter, MapPlaces, MapRoute, MapStyle, MapUi | The pause map's fog of war: the parts of Kaskaw Teo has been near. The island is cut into 40 m cells; a cell is explored once Teo comes within 220 m on foot, 320 m in a vehicle or 600 m in the air. Un... |
+| [`game/src/map/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/map) | 15 | 5,790 | MapFog, MapGeometry, MapPainter, MapPlaces, MapRoute, MapStyle, MapUi | The pause map's fog of war: the parts of Kaskaw Teo has been near. The island is cut into 40 m cells; a cell is explored once Teo comes within 220 m on foot, 320 m in a vehicle or 600 m in the air. Un... |
 | [`game/src/memory/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/memory) | 10 | 1,558 | Feuds, Memory, Revenge, Social, Ties | Living city L13: residents' own feuds. Not everything in Shy Town is about Teo: neighbours fall out over noise, parking spots and dogs, exes and old friends over money, brothers over Ma, workmates ove... |
 | [`game/src/motion/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/motion) | 14 | 2,352 | ActiveRagdoll, Activities, ClimbAboard, Emotes, GetUp, Hands, Motion | Active ragdolls: a body that is all physics but still alive. When someone is shoved, shot, clipped by a car or caught by a blast, their body becomes a ragdoll whose muscles (joint motors) keep working... |
 | [`game/src/music/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/music) | 4 | 581 | GameMusic, MusicDirector | The score in play (audio A4; many cues since A7): MusicDirector decides the cue and its intensity, ScoreVoice plays and hands cues over on the bar. |
@@ -85,7 +85,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 82 | 43,893 | AcousticsChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ColdChecks, ... (82 in all) |  |
+| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 82 | 43,907 | AcousticsChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ColdChecks, ... (82 in all) |  |
 | [`tests/data/saves/`](https://github.com/fggngnd-dot/Redline/tree/main/tests/data/saves) | 2 | 0 |  |  |
 
 ## Tools

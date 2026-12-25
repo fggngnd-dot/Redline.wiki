@@ -2,10 +2,11 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-25 09:22 UTC** there are **35 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-25 12:21 UTC** there are **36 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#337](https://github.com/fggngnd-dot/Redline/pull/337) | Car fire: visible soot smoke, ragged flames, gentler fire light | 2026-12-25 |  |
 | [#335](https://github.com/fggngnd-dot/Redline/pull/335) | Vehicle showroom: name plaques + boats on cradles | 2026-12-25 |  |
 | [#334](https://github.com/fggngnd-dot/Redline/pull/334) | Sentinel Tower walk: floor 40, El car windows, bounce-light sparkles | 2026-12-25 |  |
 | [#333](https://github.com/fggngnd-dot/Redline/pull/333) | Aircraft A1: the Kestren Aerospace Solstice, flyable, its party lounge walkable in flight | 2026-12-25 |  |
