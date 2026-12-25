@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-25 | [#337](https://github.com/fggngnd-dot/Redline/pull/337) | Car fire: visible soot smoke, ragged flames, gentler fire light |
 | 2026-12-25 | [#335](https://github.com/fggngnd-dot/Redline/pull/335) | Vehicle showroom: name plaques + boats on cradles |
 | 2026-12-25 | [#334](https://github.com/fggngnd-dot/Redline/pull/334) | Sentinel Tower walk: floor 40, El car windows, bounce-light sparkles |
 | 2026-12-25 | [#336](https://github.com/fggngnd-dot/Redline/pull/336) | Pause map: PROGRESS page, Night windows, wiki |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#214](https://github.com/fggngnd-dot/Redline/pull/214) | Pause map: street map, building footprints, 3D view with rising buildings, fog of war |
 | 2026-12-22 | [#273](https://github.com/fggngnd-dot/Redline/pull/273) | 1955 reacts to the time car, and nothing modern goes back with it |
 | 2026-12-22 | [#290](https://github.com/fggngnd-dot/Redline/pull/290) | Springfield's police and ambulance drive 1950s cars |
-| 2026-12-22 | [#284](https://github.com/fggngnd-dot/Redline/pull/284) | Real Springfield shops and glass neon signs for the past |

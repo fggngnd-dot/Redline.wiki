@@ -2,11 +2,11 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-25 13:00 UTC** there are **34 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-25 13:26 UTC** there are **34 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
-| [#337](https://github.com/fggngnd-dot/Redline/pull/337) | Car fire: visible soot smoke, ragged flames, gentler fire light | 2026-12-25 |  |
+| [#338](https://github.com/fggngnd-dot/Redline/pull/338) | Clear nights: blacks stay black, lamp halos stay close to the lamp | 2026-12-25 |  |
 | [#333](https://github.com/fggngnd-dot/Redline/pull/333) | Aircraft A1: the Kestren Aerospace Solstice, flyable, its party lounge walkable in flight | 2026-12-25 |  |
 | [#331](https://github.com/fggngnd-dot/Redline/pull/331) | Clouds parts 2-3 + natural clouds: fly-through, storms, low deck, rounded undersides, natural sizes | 2026-12-25 |  |
 | [#327](https://github.com/fggngnd-dot/Redline/pull/327) | Teo's sculpted body in the main game, as the default player | 2026-12-25 |  |
