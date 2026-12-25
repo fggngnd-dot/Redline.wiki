@@ -4,7 +4,7 @@ _This page is generated from the code by `tools/wiki/build_wiki.py` every time `
 
 Where everything lives, folder by folder, with its size. The engine (`engine/`) is a reusable library with no game code in it; the game (`game/src/`) is built on top of it. See [Engine Overview](Engine-Overview) and [Game Systems](Game-Systems) for what the pieces do.
 
-**336,350 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
+**336,360 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
 
 
 ## Engine
@@ -66,7 +66,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`game/src/roads/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/roads) | 7 | 2,847 | LandRouter, RoadMeshes, RoadNetwork | Finding a way for a road over the land as it lies (R2.5): no cutting into the hills. A search over a grid of the island's natural ground in which every step keeps within the road's grade and the groun... |
 | [`game/src/save/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/save) | 14 | 2,360 | Completion, GameSave, SaveArchive, SaveRegistry, SaveStore, Stats, StatsTracker | The 100% checklist (PROGRESS): what there is to do in Kaskaw and how much of it is done, read-only for the screens that draw it (the pause map's PROGRESS tab, the pause menu). const save::Completion&... |
 | [`game/src/services/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/services) | 29 | 10,600 | AirSupport, DispatchRadio, HelicopterModel, K9, Places, PursuitTactics, RadioEditor, RadioScript, ServiceView, Services, Stations, TrafficLaw, TrafficStopView, Wanted | The police helicopter, Air One. Shy Town P.D. has exactly one: it lives on the pad behind the 1st District station, takes a while to spool up, flies the whole way, and goes home for fuel. From three s... |
-| [`game/src/showroom/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/showroom) | 2 | 657 | VehicleShowroom | The vehicle showroom: a dev test hall that isn't on the map. Every vehicle in the game stands in it at once, row by row by class (CarDesign::vehicleClass), each one real and drivable, with room to dri... |
+| [`game/src/showroom/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/showroom) | 2 | 667 | VehicleShowroom | The vehicle showroom: a dev test hall that isn't on the map. Every vehicle in the game stands in it at once, row by row by class (CarDesign::vehicleClass), each one real and drivable, with room to dri... |
 | [`game/src/springfield/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/springfield) | 15 | 4,323 | Calendar, Changes, HouseSurfaces, Houses, ShopSigns, Springfield, Square, StreetDressing | The town's calendar: real days in Springfield's history that are different from the day before. Only the facts, with no drawing or physics in them, so the headless checks and the newspaper can read th... |
 | [`game/src/stealth/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/stealth) | 6 | 1,347 | Stealth, StealthPoses, StealthView | Being seen, or not. Everyone with eyes (people in the street, police officers, security cameras) has a detection meter for the player that fills gradually while they can see you doing something worth... |
 | [`game/src/story/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/story) | 12 | 5,047 | MissionScript, MissionView, MissionVoice, Missions, SaveGame, StoryState | Missions as data: the .mission files in assets/missions, read when the game starts (and again from the dev menu, so a writer can change one and replay it without rebuilding). Story missions, side jobs... |
@@ -85,7 +85,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 83 | 44,443 | AcousticsChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ColdChecks, ... (83 in all) |  |
+| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 83 | 44,447 | AcousticsChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ColdChecks, ... (83 in all) |  |
 | [`tests/data/saves/`](https://github.com/fggngnd-dot/Redline/tree/main/tests/data/saves) | 2 | 0 |  |  |
 
 ## Tools
@@ -128,7 +128,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`tools/music/takes/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/music/takes) | 1 | 0 |  |  |
 | [`tools/perf/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/perf) | 5 | 287 | check_perf, check_sim_budget |  |
 | [`tools/readme/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/readme) | 3 | 297 | check_images, shots |  |
-| [`tools/readme/shots/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/readme/shots) | 11 | 0 | 00-hero, 10-city, 20-night, 30-people, 40-cars, 45-time-travel, 50-weather, 60-destruction, 70-country, 80-play, 90-sections |  |
+| [`tools/readme/shots/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/readme/shots) | 12 | 0 | 00-hero, 10-city, 20-night, 30-people, 40-cars, 41-showroom-rows, 45-time-travel, 50-weather, 60-destruction, 70-country, 80-play, 90-sections |  |
 | [`tools/sentinel/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/sentinel) | 1 | 144 | make_museum_prints |  |
 | [`tools/shaderbake/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/shaderbake) | 1 | 17 | ShaderBake |  |
 | [`tools/sounds/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/sounds) | 6 | 2,050 | build_dice_sounds, build_gear_sounds, build_loot_sounds, build_pool_sounds, build_sounds, make_hrtf |  |
@@ -138,6 +138,6 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`tools/valuables/portraits/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/valuables/portraits) | 6 | 0 |  |  |
 | [`tools/vehicles/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/vehicles) | 1 | 79 | make_packs |  |
 | [`tools/voice/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/voice) | 5 | 184 | LICENSES, mouths |  |
-| [`tools/wiki/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/wiki) | 3 | 1,298 | build_wiki, import_furniture |  |
+| [`tools/wiki/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/wiki) | 3 | 1,408 | build_wiki, import_furniture |  |
 | [`tools/wildlife/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/wildlife) | 3 | 933 | AnimalGuide, anatomy, build_animal |  |
 | [`tools/windows/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/windows) | 19 | 0 | 1-play, 10-story-out, 11-side-jobs, 12-act-one, 13-act-two, 14-act-one-finale, 15-phone, 16-phone-camera, 17-gig-apps, 17-neon-wall, 2-crash-demo, 3-blackout-night, 4-police-k9, 5-hud-test, ... (19 in all) |  |
