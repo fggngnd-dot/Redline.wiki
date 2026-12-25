@@ -6,6 +6,8 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-25 | [#330](https://github.com/fggngnd-dot/Redline/pull/330) | Far facades: windows filtered to their pixel share (sharper, steadier far city) |
+| 2026-12-25 | [#324](https://github.com/fggngnd-dot/Redline/pull/324) | Sharper picture with DLSS: contrast-adaptive sharpening after it |
 | 2026-12-25 | [#329](https://github.com/fggngnd-dot/Redline/pull/329) | Dev menu: vehicle showroom with every vehicle + tabs fixed |
 | 2026-12-25 | [#328](https://github.com/fggngnd-dot/Redline/pull/328) | Soft vehicle spray, rolling car-fire smoke and flames, effect GPU budget, no score in play |
 | 2026-12-25 | [#326](https://github.com/fggngnd-dot/Redline/pull/326) | Sentinel Tower: fixes from the 12-24 evening playtest |
@@ -64,5 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#287](https://github.com/fggngnd-dot/Redline/pull/287) | Fix a crash after a world swap; HUD date follows the season calendar |
 | 2026-12-22 | [#282](https://github.com/fggngnd-dot/Redline/pull/282) | Letter every sign in one font (Oswald), set in one place |
 | 2026-12-22 | [#281](https://github.com/fggngnd-dot/Redline/pull/281) | DLSS: treat Streamline's out-of-VRAM warning as a warning |
-| 2026-12-22 | [#289](https://github.com/fggngnd-dot/Redline/pull/289) | CI: newer pushes cancel a branch's older README pictures check |
-| 2026-12-22 | [#278](https://github.com/fggngnd-dot/Redline/pull/278) | Dress 1950s Springfield in real 1950s clothes |
