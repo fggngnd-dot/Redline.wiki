@@ -2,19 +2,16 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-25 06:24 UTC** there are **41 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-25 07:25 UTC** there are **38 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#334](https://github.com/fggngnd-dot/Redline/pull/334) | Sentinel Tower walk: floor 40, El car windows, bounce-light sparkles | 2026-12-25 |  |
 | [#333](https://github.com/fggngnd-dot/Redline/pull/333) | Aircraft A1: the Kestren Aerospace Solstice, flyable, its party lounge walkable in flight | 2026-12-25 |  |
 | [#332](https://github.com/fggngnd-dot/Redline/pull/332) | Seats fit the people on them: measured seat heights, real seated legs | 2026-12-25 |  |
 | [#331](https://github.com/fggngnd-dot/Redline/pull/331) | Clouds parts 2-3 + natural clouds: fly-through, storms, low deck, rounded undersides, natural sizes | 2026-12-25 |  |
 | [#330](https://github.com/fggngnd-dot/Redline/pull/330) | Far facades: windows filtered to their pixel share (sharper, steadier far city) | 2026-12-25 |  |
-| [#329](https://github.com/fggngnd-dot/Redline/pull/329) | Dev menu: vehicle showroom with every vehicle + tabs fixed | 2026-12-25 |  |
-| [#328](https://github.com/fggngnd-dot/Redline/pull/328) | Soft vehicle spray, rolling car-fire smoke and flames, effect GPU budget, no score in play | 2026-12-25 |  |
 | [#327](https://github.com/fggngnd-dot/Redline/pull/327) | Teo's sculpted body in the main game, as the default player | 2026-12-25 |  |
-| [#326](https://github.com/fggngnd-dot/Redline/pull/326) | Sentinel Tower: fixes from the 12-24 evening playtest | 2026-12-25 |  |
-| [#325](https://github.com/fggngnd-dot/Redline/pull/325) | Wrecks keep their pieces and spray glass and trim; no shards in the sky | 2026-12-25 |  |
 | [#324](https://github.com/fggngnd-dot/Redline/pull/324) | Sharper picture with DLSS: contrast-adaptive sharpening after it | 2026-12-25 |  |
 | [#320](https://github.com/fggngnd-dot/Redline/pull/320) | Hand-built furniture in homes, hotels, offices and workshops | 2026-12-24 |  |
 | [#319](https://github.com/fggngnd-dot/Redline/pull/319) | Vehicles: this round, 20 true-to-life cars and the 20-car luxury pack | 2026-12-24 |  |

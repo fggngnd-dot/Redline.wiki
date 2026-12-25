@@ -6,6 +6,10 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-25 | [#329](https://github.com/fggngnd-dot/Redline/pull/329) | Dev menu: vehicle showroom with every vehicle + tabs fixed |
+| 2026-12-25 | [#328](https://github.com/fggngnd-dot/Redline/pull/328) | Soft vehicle spray, rolling car-fire smoke and flames, effect GPU budget, no score in play |
+| 2026-12-25 | [#326](https://github.com/fggngnd-dot/Redline/pull/326) | Sentinel Tower: fixes from the 12-24 evening playtest |
+| 2026-12-25 | [#325](https://github.com/fggngnd-dot/Redline/pull/325) | Wrecks keep their pieces and spray glass and trim; no shards in the sky |
 | 2026-12-25 | [#323](https://github.com/fggngnd-dot/Redline/pull/323) | Black bars after the hospital: treat Teo's swollen eye, and fade its shade softly |
 | 2026-12-25 | [#322](https://github.com/fggngnd-dot/Redline/pull/322) | vvslov's bikes replace the seven older drawn bikes they overlap |
 | 2026-12-25 | [#321](https://github.com/fggngnd-dot/Redline/pull/321) | Wheels cast their shadow from a plain drum (street shadow triangles back under the baseline) |
@@ -62,7 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-22 | [#281](https://github.com/fggngnd-dot/Redline/pull/281) | DLSS: treat Streamline's out-of-VRAM warning as a warning |
 | 2026-12-22 | [#289](https://github.com/fggngnd-dot/Redline/pull/289) | CI: newer pushes cancel a branch's older README pictures check |
 | 2026-12-22 | [#278](https://github.com/fggngnd-dot/Redline/pull/278) | Dress 1950s Springfield in real 1950s clothes |
-| 2026-12-22 | [#270](https://github.com/fggngnd-dot/Redline/pull/270) | 1950s cars in Springfield's streets |
-| 2026-12-22 | [#243](https://github.com/fggngnd-dot/Redline/pull/243) | Sunday night playtest fixes: one hip-hop title song, settings Apply prompt, unbreakable painted windows, no slow motion |
-| 2026-12-22 | [#255](https://github.com/fggngnd-dot/Redline/pull/255) | Build: inline fully in MSVC RelWithDebInfo (/Ob1 to /Ob2) |
-| 2026-12-22 | [#267](https://github.com/fggngnd-dot/Redline/pull/267) | Springfield's streets by year: lamps, signals, meters, mailboxes, phone booths, stop signs |
