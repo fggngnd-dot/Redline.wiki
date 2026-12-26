@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-25 23:52 UTC** there are **40 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-26 00:28 UTC** there are **39 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
@@ -11,7 +11,6 @@ As of **2026-12-25 23:52 UTC** there are **40 open pull requests**: features tha
 | [#351](https://github.com/fggngnd-dot/Redline/pull/351) | Flying: no grass or near trees from altitude; slower tree sway | 2026-12-25 |  |
 | [#349](https://github.com/fggngnd-dot/Redline/pull/349) | DLSS: send the jitter the right way round; smoke and snow over DLSS | 2026-12-25 |  |
 | [#348](https://github.com/fggngnd-dot/Redline/pull/348) | Teo's cost: a light body and hair at the play camera, cheaper face, cloth and grime | 2026-12-25 |  |
-| [#347](https://github.com/fggngnd-dot/Redline/pull/347) | Vehicle showroom fixes + people stop at every vehicle's paint (12-25 playtest) | 2026-12-25 |  |
 | [#346](https://github.com/fggngnd-dot/Redline/pull/346) | CI: fail a PR that raises the perf baseline by more than 10% without saying why | 2026-12-25 |  |
 | [#343](https://github.com/fggngnd-dot/Redline/pull/343) | Physics the same on every processor (Jolt cross-platform deterministic); nothing see-through from the front seats (43 vehicles re-zipped, and a check) | 2026-12-25 |  |
 | [#342](https://github.com/fggngnd-dot/Redline/pull/342) | Clouds round 2: undersides that curve up, towers, lumps lit over the whole face, bright fair-weather shade | 2026-12-25 |  |
