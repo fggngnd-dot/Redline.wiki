@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-26 | [#342](https://github.com/fggngnd-dot/Redline/pull/342) | Clouds round 2: undersides that curve up, towers, lumps lit over the whole face, bright fair-weather shade |
 | 2026-12-26 | [#339](https://github.com/fggngnd-dot/Redline/pull/339) | Close shadow cascade: sharp sun shadows on Teo, faces, rooms and car cabins |
 | 2026-12-26 | [#368](https://github.com/fggngnd-dot/Redline/pull/368) | Far glass towers: no dot grid, no curved bands |
 | 2026-12-26 | [#363](https://github.com/fggngnd-dot/Redline/pull/363) | The Collection: one fixed spot for each of the 48, from its story |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-24 | [#307](https://github.com/fggngnd-dot/Redline/pull/307) | Engine sounds: one real car per engine, meatier big engines, smooth revving |
 | 2026-12-24 | [#305](https://github.com/fggngnd-dot/Redline/pull/305) | Cheaper sun shadows: depth-only solid casters, far cascades kept between redraws |
 | 2026-12-24 | [#304](https://github.com/fggngnd-dot/Redline/pull/304) | Dev menu: every vehicle on a list for its class |
-| 2026-12-24 | [#202](https://github.com/fggngnd-dot/Redline/pull/202) | HUD H1-H5: camera hand-off, pop-ups, subtitles, death screen, pause sidebar, weapon grid, workouts |

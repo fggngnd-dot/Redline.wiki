@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-26 14:32 UTC** there are **42 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-26 14:45 UTC** there are **41 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@ As of **2026-12-26 14:32 UTC** there are **42 open pull requests**: features tha
 | [#360](https://github.com/fggngnd-dot/Redline/pull/360) | Teo's body posed on a task thread; no bright prints on bare pavement | 2026-12-26 |  |
 | [#352](https://github.com/fggngnd-dot/Redline/pull/352) | Forest: foliage depth pre-pass so leaf cards are shaded once a pixel | 2026-12-25 |  |
 | [#346](https://github.com/fggngnd-dot/Redline/pull/346) | CI: fail a PR that raises the perf baseline by more than 10% without saying why | 2026-12-25 |  |
-| [#342](https://github.com/fggngnd-dot/Redline/pull/342) | Clouds round 2: undersides that curve up, towers, lumps lit over the whole face, bright fair-weather shade | 2026-12-25 |  |
 | [#341](https://github.com/fggngnd-dot/Redline/pull/341) | Teo at the wheel, darker hair, browner eyes, less oily clothes | 2026-12-25 |  |
 | [#338](https://github.com/fggngnd-dot/Redline/pull/338) | Clear nights stay clear; no black boxes round damaged cars or speckles on the dev-room walls | 2026-12-25 |  |
 | [#320](https://github.com/fggngnd-dot/Redline/pull/320) | Hand-built furniture in homes, hotels, offices and workshops | 2026-12-24 |  |
