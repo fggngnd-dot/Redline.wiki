@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-26 | [#355](https://github.com/fggngnd-dot/Redline/pull/355) | Solstice fixes from the PC flight: snow, cabin camera, louder engines, level flight, walls, first-appearance hitch |
 | 2026-12-26 | [#362](https://github.com/fggngnd-dot/Redline/pull/362) | Wiki: every vehicle, aircraft included, and everything handed over as Coming next |
 | 2026-12-26 | [#359](https://github.com/fggngnd-dot/Redline/pull/359) | CI: a third Windows frames job so no part runs out of time |
 | 2026-12-26 | [#358](https://github.com/fggngnd-dot/Redline/pull/358) | Wiki: keep the last vehicle list when main has none yet |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-23 | [#269](https://github.com/fggngnd-dot/Redline/pull/269) | The Collection: 24 one-off cars, refined twice, with wheel fit and working parts |
 | 2026-12-23 | [#296](https://github.com/fggngnd-dot/Redline/pull/296) | vvslov's new vehicles: new-line cars, 24 supercars and the heavy trucks (packs from Redline-Vehicles) |
 | 2026-12-23 | [#246](https://github.com/fggngnd-dot/Redline/pull/246) | Magic Formula tyres, traction control, the lifted F-1500 Ridgeback and Air One follow-through |
-| 2026-12-23 | [#297](https://github.com/fggngnd-dot/Redline/pull/297) | Wiki: vehicle and furniture catalogues |

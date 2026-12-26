@@ -2,14 +2,16 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-26 05:34 UTC** there are **40 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-26 06:49 UTC** there are **42 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#365](https://github.com/fggngnd-dot/Redline/pull/365) | No children in Redline | 2026-12-26 |  |
+| [#364](https://github.com/fggngnd-dot/Redline/pull/364) | Aircraft: pilot tours and nine aircraft (Zephyrine, Lacewing, Cumulus, Whinchat, Goldcrest, Leeward, Flurry, Brambling, Cloudbreak), gate-to-gate boarding | 2026-12-26 |  |
+| [#363](https://github.com/fggngnd-dot/Redline/pull/363) | The Collection: one fixed spot for each of the 48, from its story | 2026-12-26 |  |
 | [#361](https://github.com/fggngnd-dot/Redline/pull/361) | Vehicle detail raise: Brawler 440 cabin at the approved level + shared cabin kit | 2026-12-26 |  |
 | [#360](https://github.com/fggngnd-dot/Redline/pull/360) | Teo's body posed on a task thread; no bright prints on bare pavement | 2026-12-26 |  |
 | [#356](https://github.com/fggngnd-dot/Redline/pull/356) | Car glass dims the sky light behind it too: no coloured noise in cabins seen through windows | 2026-12-26 |  |
-| [#355](https://github.com/fggngnd-dot/Redline/pull/355) | Solstice fixes from the PC flight: snow, cabin camera, louder engines, level flight, walls, first-appearance hitch | 2026-12-26 |  |
 | [#353](https://github.com/fggngnd-dot/Redline/pull/353) | Sharper mid distance: 16x texture filtering, DLSS preset switch for comparing | 2026-12-25 |  |
 | [#352](https://github.com/fggngnd-dot/Redline/pull/352) | Forest: foliage depth pre-pass so leaf cards are shaded once a pixel | 2026-12-25 |  |
 | [#351](https://github.com/fggngnd-dot/Redline/pull/351) | Flying: no grass or near trees from altitude; slower tree sway | 2026-12-25 |  |
