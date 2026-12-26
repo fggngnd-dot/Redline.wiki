@@ -2,7 +2,7 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-26 06:49 UTC** there are **42 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-26 08:59 UTC** there are **41 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
@@ -14,7 +14,6 @@ As of **2026-12-26 06:49 UTC** there are **42 open pull requests**: features tha
 | [#356](https://github.com/fggngnd-dot/Redline/pull/356) | Car glass dims the sky light behind it too: no coloured noise in cabins seen through windows | 2026-12-26 |  |
 | [#353](https://github.com/fggngnd-dot/Redline/pull/353) | Sharper mid distance: 16x texture filtering, DLSS preset switch for comparing | 2026-12-25 |  |
 | [#352](https://github.com/fggngnd-dot/Redline/pull/352) | Forest: foliage depth pre-pass so leaf cards are shaded once a pixel | 2026-12-25 |  |
-| [#351](https://github.com/fggngnd-dot/Redline/pull/351) | Flying: no grass or near trees from altitude; slower tree sway | 2026-12-25 |  |
 | [#346](https://github.com/fggngnd-dot/Redline/pull/346) | CI: fail a PR that raises the perf baseline by more than 10% without saying why | 2026-12-25 |  |
 | [#342](https://github.com/fggngnd-dot/Redline/pull/342) | Clouds round 2: undersides that curve up, towers, lumps lit over the whole face, bright fair-weather shade | 2026-12-25 |  |
 | [#341](https://github.com/fggngnd-dot/Redline/pull/341) | Teo at the wheel, darker hair, browner eyes, less oily clothes | 2026-12-25 |  |

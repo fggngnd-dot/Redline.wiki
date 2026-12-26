@@ -6,6 +6,9 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-26 | [#367](https://github.com/fggngnd-dot/Redline/pull/367) | Vehicle list: a small Linux workflow of its own on every push to main |
+| 2026-12-26 | [#366](https://github.com/fggngnd-dot/Redline/pull/366) | Wiki: install Pillow so vehicle renders go up as thumbnails |
+| 2026-12-26 | [#351](https://github.com/fggngnd-dot/Redline/pull/351) | Flying: no grass or near trees from altitude; slower tree sway |
 | 2026-12-26 | [#355](https://github.com/fggngnd-dot/Redline/pull/355) | Solstice fixes from the PC flight: snow, cabin camera, louder engines, level flight, walls, first-appearance hitch |
 | 2026-12-26 | [#362](https://github.com/fggngnd-dot/Redline/pull/362) | Wiki: every vehicle, aircraft included, and everything handed over as Coming next |
 | 2026-12-26 | [#359](https://github.com/fggngnd-dot/Redline/pull/359) | CI: a third Windows frames job so no part runs out of time |
@@ -63,6 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-24 | [#298](https://github.com/fggngnd-dot/Redline/pull/298) | Fix start-up crash: make the flood field with the simulation |
 | 2026-12-24 | [#301](https://github.com/fggngnd-dot/Redline/pull/301) | Stop cars sliding: stability control, later slush planing |
 | 2026-12-24 | [#300](https://github.com/fggngnd-dot/Redline/pull/300) | Crashed cars keep their own body |
-| 2026-12-23 | [#269](https://github.com/fggngnd-dot/Redline/pull/269) | The Collection: 24 one-off cars, refined twice, with wheel fit and working parts |
-| 2026-12-23 | [#296](https://github.com/fggngnd-dot/Redline/pull/296) | vvslov's new vehicles: new-line cars, 24 supercars and the heavy trucks (packs from Redline-Vehicles) |
-| 2026-12-23 | [#246](https://github.com/fggngnd-dot/Redline/pull/246) | Magic Formula tyres, traction control, the lifted F-1500 Ridgeback and Air One follow-through |
