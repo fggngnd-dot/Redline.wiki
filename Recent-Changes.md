@@ -6,6 +6,8 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-26 | [#343](https://github.com/fggngnd-dot/Redline/pull/343) | Physics the same on every processor (Jolt cross-platform deterministic); nothing see-through from the front seats (43 vehicles re-zipped, and a check) |
+| 2026-12-26 | [#349](https://github.com/fggngnd-dot/Redline/pull/349) | DLSS: send the jitter the right way round; smoke and snow over DLSS |
 | 2026-12-26 | [#347](https://github.com/fggngnd-dot/Redline/pull/347) | Vehicle showroom fixes + people stop at every vehicle's paint (12-25 playtest) |
 | 2026-12-25 | [#333](https://github.com/fggngnd-dot/Redline/pull/333) | Aircraft A1: the Kestren Aerospace Solstice, flyable, its party lounge walkable in flight |
 | 2026-12-25 | [#354](https://github.com/fggngnd-dot/Redline/pull/354) | Wiki vehicles: Coming next by model id, hand-over pictures, showroom row shots |
@@ -64,5 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-23 | [#293](https://github.com/fggngnd-dot/Redline/pull/293) | Old Shy Town: the time car goes to 1926 and to 1871 before the fire |
 | 2026-12-23 | [#271](https://github.com/fggngnd-dot/Redline/pull/271) | Build presets for cmake --build, and crash dumps from a helper process |
 | 2026-12-23 | [#294](https://github.com/fggngnd-dot/Redline/pull/294) | Clouds part 1: cloud shapes, blue hour, softer lens ghosts, Clouds quality setting |
-| 2026-12-23 | [#180](https://github.com/fggngnd-dot/Redline/pull/180) | Storm damage SD1-SD4 and dynamic wetness W5 |
-| 2026-12-23 | [#207](https://github.com/fggngnd-dot/Redline/pull/207) | Fighting F4 + F5 + F6: the ground ladder, damage that lasts, gun disarms that are a fight (+ main's fight-check fixes) |
