@@ -4,7 +4,7 @@ _This page is generated from the code by `tools/wiki/build_wiki.py` every time `
 
 Where everything lives, folder by folder, with its size. The engine (`engine/`) is a reusable library with no game code in it; the game (`game/src/`) is built on top of it. See [Engine Overview](Engine-Overview) and [Game Systems](Game-Systems) for what the pieces do.
 
-**341,429 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
+**342,034 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
 
 
 ## Engine
@@ -18,8 +18,8 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`engine/src/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src) | 28 | 9,263 | Clouds, Clusters, Crash, DiskCache, FlyCamera, Font, Frustum, Graphics, HersheyFonts, Image, LocalLights, Log, Mesh, MeshBuilder, ... (28 in all) |  |
 | [`engine/src/anim/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/anim) | 3 | 977 | MotionClip, PoseBlend, Skeleton |  |
 | [`engine/src/audio/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/audio) | 7 | 1,935 | Acoustics, Audio, AudioStream, Music, Reverb, SoundBank |  |
-| [`engine/src/d3d12/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/d3d12) | 12 | 12,905 | D3D12Renderer, DirectStorage, DxcCompiler, GpuMemory, Streamline | The Direct3D 12 renderer: Redline's main renderer on Windows. Frame, in order: 1. Shadows: four cascades (sharp up close, wide far away) from the sun. 2. Scene: every visible mesh, lit with physically... |
-| [`engine/src/gl/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/gl) | 8 | 7,460 | GL, GLRenderer, Shader | Redline's own tiny OpenGL 3.3 loader. OpenGL functions live in the graphics driver and must be looked up at runtime. Instead of pulling in a generated loader, we list exactly the functions the engine... |
+| [`engine/src/d3d12/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/d3d12) | 12 | 12,908 | D3D12Renderer, DirectStorage, DxcCompiler, GpuMemory, Streamline | The Direct3D 12 renderer: Redline's main renderer on Windows. Frame, in order: 1. Shadows: four cascades (sharp up close, wide far away) from the sun. 2. Scene: every visible mesh, lit with physically... |
+| [`engine/src/gl/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/gl) | 8 | 7,465 | GL, GLRenderer, Shader | Redline's own tiny OpenGL 3.3 loader. OpenGL functions live in the graphics driver and must be looked up at runtime. Instead of pulling in a generated loader, we list exactly the functions the engine... |
 | [`engine/src/physics/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/physics) | 6 | 3,235 | CharacterController, CollisionStreamer, Coupling, Humanoid, PhysicsWorld, Vehicle |  |
 | [`engine/src/platform/`](https://github.com/fggngnd-dot/Redline/tree/main/engine/src/platform) | 1 | 167 | Speech |  |
 
@@ -27,13 +27,13 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 138 | 74,411 | AmbientScene, AmbientView, Animation, Bench, BodyLod, CarAudio, CarModels, CarPacks, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, CityGlow, ClothSim, ... (69 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
+| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 138 | 74,546 | AmbientScene, AmbientView, Animation, Bench, BodyLod, CarAudio, CarModels, CarPacks, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, CityGlow, ClothSim, ... (69 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
 | [`game/src/acoustics/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/acoustics) | 2 | 992 | SceneAcoustics | How Kaskaw's sounds reach your ears (audio milestone A1). One per game, made current with makeCurrent(); every positioned sound asks it where it is heard from (redline/Acoustics.h does the physics): *... |
 | [`game/src/activities/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/activities) | 64 | 11,508 | BarCornhole, BarDarts, BarDice, BarDiceView, BarShuffle, Batting, BattingCage, CageView, Chess, ChessView, Cornhole, CornholeView, Darts, DartsView, ... (32 in all) | Bags at the beer garden (gigs J8): Teo against a regular on one of the lanes (PlaceDesign's SpotKind::Cornhole), singles, to 21, for money. * Walk up to the near board: E to play, W/S the stake, E to... |
 | [`game/src/aircraft/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/aircraft) | 13 | 3,597 | Aircraft, AircraftAudio, AircraftPacks, AircraftView, FlightModel, Pilot | Aircraft (fleet F6 on): vvslov's handed-over aeroplanes and helicopters, flown by the player and walked through. An aircraft is one Jolt body (a few convex pieces: fuselage, wings, tail, engines, for... |
 | [`game/src/bikes/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/bikes) | 15 | 8,323 | BikeAudio, BikeMeshKit, BikeMeshes, BikePackView, BikePacks, Bikes | What bikes sound like (fleet F1), all cut from real recordings (assets/sounds/CREDITS.md): * the player's bike: the freewheel ticking while coasting, the chain and hub under the pedals, tyres and wind... |
 | [`game/src/body/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/body) | 10 | 3,514 | Body, BodyShops, BodyView, Consumables, Workouts | The player's body: what they eat, how they sleep, what they're hooked on, how fit they are, what's broken, and how they feel about all of it. Cores (0..100): health, stamina and focus. They drain over... |
-| [`game/src/buildings/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/buildings) | 23 | 8,958 | Buildings, Catalog, ClassicTowers, Collection, CollectionView, Elevator, MarinaPity, SentinelBase, TowerDraw, TowerSystem, TowerView, WheeliesTower | The buildings with lifts and walkable floors (Sentinel Tower, Marina Towers): one place for the game to find them all. |
+| [`game/src/buildings/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/buildings) | 23 | 9,420 | Buildings, Catalog, ClassicTowers, Collection, CollectionView, Elevator, MarinaPity, SentinelBase, TowerDraw, TowerSystem, TowerView, WheeliesTower | The buildings with lifts and walkable floors (Sentinel Tower, Marina Towers): one place for the game to find them all. |
 | [`game/src/camera/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/camera) | 11 | 1,212 | ActionBeats, CameraHandoff, CinematicCamera, CinematicDriving, Shot, Trauma | Action beats: when something big happens near the player (a building coming down, a propane tank or tanker going up, a hard hit on another car), the camera cuts to one angle on it for 1-3 seconds, som... |
 | [`game/src/city/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/city) | 26 | 14,151 | Boom, CityAudio, CitySchedule, CityServices, CityView, OpenHydrants | A line truck's aerial device (an articulating boom, like the ones utility crews work power lines from): a turret on a pedestal at the back of the truck, a lower boom, an upper boom and the bucket hang... |
 | [`game/src/coast/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/coast) | 4 | 2,529 | CoastFeatures, CoastHouses | Kaskaw's coast landmarks (island shape milestone 3): the sheer rock faces of the Ironback sea cliffs and the north-shore bluffs, sea arches standing off the headlands, a sea cave you can take a boat i... |
@@ -86,7 +86,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 84 | 45,541 | AcousticsChecks, AircraftChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ... (84 in all) |  |
+| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 84 | 45,618 | AcousticsChecks, AircraftChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ... (84 in all) |  |
 | [`tests/data/saves/`](https://github.com/fggngnd-dot/Redline/tree/main/tests/data/saves) | 2 | 0 |  |  |
 
 ## Tools

@@ -2,16 +2,17 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-26 10:31 UTC** there are **42 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-26 12:50 UTC** there are **43 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#372](https://github.com/fggngnd-dot/Redline/pull/372) | Boats batch 1: six of vvslov's boat models in the game, owned boats kept | 2026-12-26 |  |
 | [#371](https://github.com/fggngnd-dot/Redline/pull/371) | Marina Towers' big-vehicle garage for buses, semis and RVs | 2026-12-26 |  |
 | [#370](https://github.com/fggngnd-dot/Redline/pull/370) | Cars: damage only where it's hit, no drive before ignition, semis couple by backing under | 2026-12-26 |  |
 | [#369](https://github.com/fggngnd-dot/Redline/pull/369) | Showroom pack faults fixed, look check from every seat, true-to-life group 2 and group 1 rebuilt | 2026-12-26 |  |
 | [#368](https://github.com/fggngnd-dot/Redline/pull/368) | Far glass towers: no dot grid, no curved bands | 2026-12-26 |  |
 | [#365](https://github.com/fggngnd-dot/Redline/pull/365) | No children in Redline | 2026-12-26 |  |
-| [#364](https://github.com/fggngnd-dot/Redline/pull/364) | Aircraft: pilot tours and nine aircraft (Zephyrine, Lacewing, Cumulus, Whinchat, Goldcrest, Leeward, Flurry, Brambling, Cloudbreak), gate-to-gate boarding | 2026-12-26 |  |
+| [#364](https://github.com/fggngnd-dot/Redline/pull/364) | Fix the Solstice take-over crash; then pilot tours and nine aircraft, gate-to-gate boarding | 2026-12-26 |  |
 | [#361](https://github.com/fggngnd-dot/Redline/pull/361) | Vehicle detail raise: Brawler 440 cabin at the approved level + shared cabin kit | 2026-12-26 |  |
 | [#360](https://github.com/fggngnd-dot/Redline/pull/360) | Teo's body posed on a task thread; no bright prints on bare pavement | 2026-12-26 |  |
 | [#352](https://github.com/fggngnd-dot/Redline/pull/352) | Forest: foliage depth pre-pass so leaf cards are shaded once a pixel | 2026-12-25 |  |
