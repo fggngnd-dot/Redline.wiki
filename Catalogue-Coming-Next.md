@@ -1,6 +1,6 @@
 # Coming next
 
-368 finished vehicles that vvslov has handed over and the game doesn't have yet, each with its render from the hand-over. Once one is in the game it moves to its class page in the [Vehicle Catalogue](Vehicle-Catalogue) by itself.
+367 finished vehicles that vvslov has handed over and the game doesn't have yet, each with its render from the hand-over. Once one is in the game it moves to its class page in the [Vehicle Catalogue](Vehicle-Catalogue) by itself.
 
 ## Airliners and airport vehicles (20)
 
@@ -27,7 +27,7 @@
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/handovers/airport-set-handoff/apronbus.jpg" width="300" alt="Prairie Coach Concourse 40"> | **Prairie Coach Concourse 40**<br>Apron bus |
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/handovers/airport-set-handoff/brambling.jpg" width="300" alt="Vvslov Brambling"> | **Vvslov Brambling**<br>Twin-propeller commuter, 48 seats |
 
-## Planes and jets (34)
+## Planes and jets (33)
 
 | | |
 |---|---|
@@ -53,7 +53,6 @@
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/handovers/aircraft-handoff/razorbill.jpg" width="300" alt="Kestren Aerospace Razorbill"> | **Kestren Aerospace Razorbill**<br>Single-seat jump jet, one vectored-thrust turbofan with four swivelling nozzles |
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/handovers/planes-01-handoff/redstart.jpg" width="300" alt="Kestren Aerospace Redstart"> | **Kestren Aerospace Redstart** (1949)<br>Single-seat air racer, eighteen-cylinder radial |
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/handovers/planes-01-handoff/sanderling.jpg" width="300" alt="Kestren Aerospace Sanderling"> | **Kestren Aerospace Sanderling** (1935)<br>Single-seat record racer, fourteen-cylinder radial |
-| <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/handovers/aircraft-handoff/solstice.jpg" width="300" alt="Kestren Aerospace Solstice"> | **Kestren Aerospace Solstice**<br>Wide-body airliner, four turbofans, two decks |
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/handovers/planes-01-handoff/stonechat.jpg" width="300" alt="Kestren Aerospace Stonechat"> | **Kestren Aerospace Stonechat** (2001)<br>Two-seat turboprop trainer and light attack aircraft |
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/handovers/aircraft-handoff/thunderhead.jpg" width="300" alt="Kestren Aerospace Thunderhead"> | **Kestren Aerospace Thunderhead**<br>Four-engined delta-wing jet bomber with a crew of five |
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/handovers/planes-01-handoff/treecreeper.jpg" width="300" alt="Kestren Aerospace Treecreeper"> | **Kestren Aerospace Treecreeper** (1982)<br>Open tube-and-sailcloth ultralight with a pusher two-stroke |

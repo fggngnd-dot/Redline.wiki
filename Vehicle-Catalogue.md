@@ -1,22 +1,22 @@
 # Vehicle Catalogue
 
-Every vehicle in the game: 260 of them. The list comes from the game itself (the same list the dev menu's vehicle showroom is laid out from), written by the CI build on every change to `main`, so a vehicle is here as soon as it is in the game. Each has its picture where there is one, the facts and what works on it. How the cars drive and break: [Vehicles](Vehicles).
+Every vehicle in the game: 262 of them. The list comes from the game itself (the same list the dev menu's vehicle showroom is laid out from), written by the CI build on every change to `main`, so a vehicle is here as soon as it is in the game. Each has its picture where there is one, the facts and what works on it. How the cars drive and break: [Vehicles](Vehicles).
 
 | Page | Vehicles |
 |---|---|
 | [Cars](Catalogue-Cars) | 73 |
 | [Supercars](Catalogue-Supercars) | 82 |
-| [City and service](Catalogue-City-and-Service) | 39 |
+| [City and service](Catalogue-City-and-Service) | 40 |
 | [Heavy trucks and trailers](Catalogue-Heavy-Trucks-and-Trailers) | 4 |
 | [Bikes and quads](Catalogue-Bikes-and-Quads) | 49 |
 | [Boats](Catalogue-Boats) | 12 |
-| [Aircraft](Catalogue-Aircraft) | 0 |
+| [Aircraft](Catalogue-Aircraft) | 1 |
 | [Special](Catalogue-Special) | 1 |
-| **All** | **260** |
+| **All** | **262** |
 
 ## Coming next
 
-368 more finished vehicles that vvslov has handed over and the game doesn't have yet: planes, helicopters, ships, trucks, cars and more, each with its picture, on [Coming next](Catalogue-Coming-Next).
+367 more finished vehicles that vvslov has handed over and the game doesn't have yet: planes, helicopters, ships, trucks, cars and more, each with its picture, on [Coming next](Catalogue-Coming-Next).
 
 ## Adding a vehicle
 

@@ -6,6 +6,8 @@ Vehicles that fit no other class. Part of the [Vehicle Catalogue](Vehicle-Catalo
 
 ## Special (1)
 
+![The special row in the vehicle showroom](https://raw.githubusercontent.com/fggngnd-dot/Redline/main/docs/screenshots/latest/showroom-special.jpg)
+
 | | |
 |---|---|
 |  | **Aeon One**<br>4.64 x 2.16 x 1.07 m (length x width x height) · 1,650 kg<br>Scissor doors |

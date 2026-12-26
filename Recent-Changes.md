@@ -6,6 +6,9 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-26 | [#363](https://github.com/fggngnd-dot/Redline/pull/363) | The Collection: one fixed spot for each of the 48, from its story |
+| 2026-12-26 | [#356](https://github.com/fggngnd-dot/Redline/pull/356) | Car glass dims the sky light behind it too: no coloured noise in cabins seen through windows |
+| 2026-12-26 | [#353](https://github.com/fggngnd-dot/Redline/pull/353) | Sharper mid distance: 16x texture filtering, DLSS preset switch for comparing |
 | 2026-12-26 | [#367](https://github.com/fggngnd-dot/Redline/pull/367) | Vehicle list: a small Linux workflow of its own on every push to main |
 | 2026-12-26 | [#366](https://github.com/fggngnd-dot/Redline/pull/366) | Wiki: install Pillow so vehicle renders go up as thumbnails |
 | 2026-12-26 | [#351](https://github.com/fggngnd-dot/Redline/pull/351) | Flying: no grass or near trees from altitude; slower tree sway |
@@ -63,6 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-24 | [#202](https://github.com/fggngnd-dot/Redline/pull/202) | HUD H1-H5: camera hand-off, pop-ups, subtitles, death screen, pause sidebar, weapon grid, workouts |
 | 2026-12-24 | [#302](https://github.com/fggngnd-dot/Redline/pull/302) | Clutch lets go when braking near idle; wipers keep their own stroke |
 | 2026-12-24 | [#299](https://github.com/fggngnd-dot/Redline/pull/299) | Sentinel Tower: 1:1 Willis rebuild with food hall, Skydeck museum, floor 103 and the Ledge |
-| 2026-12-24 | [#298](https://github.com/fggngnd-dot/Redline/pull/298) | Fix start-up crash: make the flood field with the simulation |
-| 2026-12-24 | [#301](https://github.com/fggngnd-dot/Redline/pull/301) | Stop cars sliding: stability control, later slush planing |
-| 2026-12-24 | [#300](https://github.com/fggngnd-dot/Redline/pull/300) | Crashed cars keep their own body |

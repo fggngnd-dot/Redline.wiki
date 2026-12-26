@@ -6,6 +6,8 @@ Bicycles, e-scooters, mopeds, motorbikes, trikes, quads and side-by-sides. Part 
 
 ## Motorcycles (1)
 
+![The motorcycles row in the vehicle showroom](https://raw.githubusercontent.com/fggngnd-dot/Redline/main/docs/screenshots/latest/showroom-motorcycles.jpg)
+
 | | |
 |---|---|
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/handovers/bikes-handoff/triad.jpg" width="300" alt="Ironwake Triad"> | **Ironwake Triad** (2024)<br>Trike with a V-twin<br>2.53 x 1.23 x 1.16 m (length x width x height) · 560 kg<br>2 cylinders<br>Open cockpit, ridden astride, every piece modelled |

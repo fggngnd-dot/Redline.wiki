@@ -6,6 +6,8 @@ Everyday cars, sports cars, classics, luxury cars, off-roaders, pickups and vans
 
 ## Compacts (2)
 
+![The compacts row in the vehicle showroom](https://raw.githubusercontent.com/fggngnd-dot/Redline/main/docs/screenshots/latest/showroom-compacts.jpg)
+
 | | |
 |---|---|
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/redline-cars/pace.jpg" width="300" alt="Sorano Pace"> | **Sorano Pace**<br>Everyday hatchback<br>4.38 x 1.80 x 1.44 m (length x width x height) · 1,330 kg<br>4 cylinders · front-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, gauges, pedals, gear lever, suspension (36 moving pieces)<br>Every piece modelled |
@@ -22,6 +24,8 @@ Everyday cars, sports cars, classics, luxury cars, off-roaders, pickups and vans
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/first-24-cars/boreal.jpg" width="300" alt="Nordlund Boreal RS Estate"> | **Nordlund Boreal RS Estate** (2020)<br>Fast wagon<br>4.98 x 2.10 x 1.46 m (length x width x height) · 1,500 kg<br>8 cylinders · all-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, wipers, pedals, gear lever, suspension (22 moving pieces)<br>Every piece modelled |
 
 ## Sports cars (13)
+
+![The sports cars row in the vehicle showroom](https://raw.githubusercontent.com/fggngnd-dot/Redline/main/docs/screenshots/latest/showroom-sports-cars.jpg)
 
 | | |
 |---|---|
@@ -75,6 +79,8 @@ Everyday cars, sports cars, classics, luxury cars, off-roaders, pickups and vans
 
 ## Luxury (21)
 
+![The luxury row in the vehicle showroom](https://raw.githubusercontent.com/fggngnd-dot/Redline/main/docs/screenshots/latest/showroom-luxury.jpg)
+
 | | |
 |---|---|
 |  | **Regent Laureate** (2018)<br>5.64 x 2.18 x 1.64 m (length x width x height) · 1,560 kg<br>12 cylinders<br>Every piece modelled |
@@ -108,6 +114,8 @@ Everyday cars, sports cars, classics, luxury cars, off-roaders, pickups and vans
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/first-24-cars/tauron.jpg" width="300" alt="Valdoro Tauron SV"> | **Valdoro Tauron SV** (2022)<br>Performance SUV<br>5.00 x 2.16 x 1.67 m (length x width x height) · 1,500 kg<br>8 cylinders · all-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, wipers, pedals, gear lever, suspension (22 moving pieces)<br>Every piece modelled |
 
 ## Pickups (3)
+
+![The pickups row in the vehicle showroom](https://raw.githubusercontent.com/fggngnd-dot/Redline/main/docs/screenshots/latest/showroom-pickups.jpg)
 
 | | |
 |---|---|
