@@ -4,7 +4,7 @@ _This page is generated from the code by `tools/wiki/build_wiki.py` every time `
 
 Where everything lives, folder by folder, with its size. The engine (`engine/`) is a reusable library with no game code in it; the game (`game/src/`) is built on top of it. See [Engine Overview](Engine-Overview) and [Game Systems](Game-Systems) for what the pieces do.
 
-**339,784 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
+**340,244 lines** of C++ in `engine/` and `game/src/` (third-party code not counted).
 
 
 ## Engine
@@ -27,7 +27,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 136 | 73,841 | AmbientScene, AmbientView, Animation, Bench, CarAudio, CarModels, CarPacks, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, CityGlow, ClothSim, Clutter, ... (68 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
+| [`game/src/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src) | 138 | 74,301 | AmbientScene, AmbientView, Animation, Bench, BodyLod, CarAudio, CarModels, CarPacks, Cars, CharacterGrime, CharacterMeshes, ChaseCamera, CityGlow, ClothSim, ... (69 in all) | A little scene of everyday life (Ambient.cpp): who's in it and how it's going. Private to PedestrianSystem. |
 | [`game/src/acoustics/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/acoustics) | 2 | 992 | SceneAcoustics | How Kaskaw's sounds reach your ears (audio milestone A1). One per game, made current with makeCurrent(); every positioned sound asks it where it is heard from (redline/Acoustics.h does the physics): *... |
 | [`game/src/activities/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/activities) | 64 | 11,508 | BarCornhole, BarDarts, BarDice, BarDiceView, BarShuffle, Batting, BattingCage, CageView, Chess, ChessView, Cornhole, CornholeView, Darts, DartsView, ... (32 in all) | Bags at the beer garden (gigs J8): Teo against a regular on one of the lanes (PlaceDesign's SpotKind::Cornhole), singles, to 21, for money. * Walk up to the near board: E to play, W/S the stake, E to... |
 | [`game/src/aircraft/`](https://github.com/fggngnd-dot/Redline/tree/main/game/src/aircraft) | 11 | 2,610 | Aircraft, AircraftAudio, AircraftPacks, AircraftView, FlightModel | Aircraft (fleet F6 on): vvslov's handed-over aeroplanes and helicopters, flown by the player and walked through. An aircraft is one Jolt body (a few convex pieces: fuselage, wings, tail, engines, for... |
@@ -86,7 +86,7 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 
 | Folder | Files | Code lines | Main pieces | First header says |
 | --- | --- | --- | --- | --- |
-| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 84 | 45,245 | AcousticsChecks, AircraftChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ... (84 in all) |  |
+| [`tests/`](https://github.com/fggngnd-dot/Redline/tree/main/tests) | 84 | 45,334 | AcousticsChecks, AircraftChecks, AmbientChecks, AnimChecks, BikeChecks, BoatChecks, BodyChecks, CMakeLists, CameraChecks, CharacterChecks, CityGlowChecks, CityServicesChecks, CloudChecks, ClusterChecks, ... (84 in all) |  |
 | [`tests/data/saves/`](https://github.com/fggngnd-dot/Redline/tree/main/tests/data/saves) | 2 | 0 |  |  |
 
 ## Tools

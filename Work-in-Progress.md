@@ -2,14 +2,13 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-26 03:40 UTC** there are **42 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-26 05:13 UTC** there are **41 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
 | [#361](https://github.com/fggngnd-dot/Redline/pull/361) | Vehicle detail raise: Brawler 440 cabin at the approved level + shared cabin kit | 2026-12-26 |  |
 | [#360](https://github.com/fggngnd-dot/Redline/pull/360) | Teo's body posed on a task thread; no bright prints on bare pavement | 2026-12-26 |  |
 | [#359](https://github.com/fggngnd-dot/Redline/pull/359) | CI: a third Windows frames job so no part runs out of time | 2026-12-26 |  |
-| [#358](https://github.com/fggngnd-dot/Redline/pull/358) | Wiki: keep the last vehicle list when main has none yet | 2026-12-26 |  |
 | [#356](https://github.com/fggngnd-dot/Redline/pull/356) | Car glass dims the sky light behind it too: no coloured noise in cabins seen through windows | 2026-12-26 |  |
 | [#355](https://github.com/fggngnd-dot/Redline/pull/355) | Solstice fixes from the PC flight: snow, cabin camera, louder engines, level flight, walls, first-appearance hitch | 2026-12-26 |  |
 | [#353](https://github.com/fggngnd-dot/Redline/pull/353) | Sharper mid distance: 16x texture filtering, DLSS preset switch for comparing | 2026-12-25 |  |
