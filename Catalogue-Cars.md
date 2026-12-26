@@ -41,6 +41,8 @@ Everyday cars, sports cars, classics, luxury cars, off-roaders, pickups and vans
 
 ## Muscle (6)
 
+![The muscle row in the vehicle showroom](https://raw.githubusercontent.com/fggngnd-dot/Redline/main/docs/screenshots/latest/showroom-muscle.jpg)
+
 | | |
 |---|---|
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/redline-cars/brawler.jpg" width="300" alt="Halden Brawler"> | **Halden Brawler**<br>V8 muscle saloon<br>5.11 x 1.90 x 1.46 m (length x width x height) · 1,950 kg<br>8 cylinders · rear-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, gauges, pedals, gear lever, suspension (37 moving pieces)<br>Every piece modelled |
@@ -114,6 +116,8 @@ Everyday cars, sports cars, classics, luxury cars, off-roaders, pickups and vans
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/first-24-cars/dustwolf.jpg" width="300" alt="Redfield Dustwolf R"> | **Redfield Dustwolf R** (2020)<br>Off-road pickup<br>5.61 x 2.45 x 2.01 m (length x width x height) · 1,500 kg<br>6 cylinders · all-wheel drive<br>What works: steering, doors, hood, trunk or tailgate, windows, wipers, pedals, gear lever, suspension (22 moving pieces)<br>Every piece modelled |
 
 ## Vans (4)
+
+![The vans row in the vehicle showroom](https://raw.githubusercontent.com/fggngnd-dot/Redline/main/docs/screenshots/latest/showroom-vans.jpg)
 
 | | |
 |---|---|

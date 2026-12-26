@@ -21,6 +21,8 @@ Bicycles, e-scooters, mopeds, motorbikes, trikes, quads and side-by-sides. Part 
 
 ## Bicycles & scooters (14)
 
+![The bicycles & scooters row in the vehicle showroom](https://raw.githubusercontent.com/fggngnd-dot/Redline/main/docs/screenshots/latest/showroom-bicycles-scooters.jpg)
+
 | | |
 |---|---|
 | <img src="https://raw.githubusercontent.com/fggngnd-dot/Redline/main/docs/screenshots/latest/bike-ride.jpg" width="300" alt="Lake Cycle"> | **Lake Cycle**<br>Share bike<br>1.80 m long · 23 kg |

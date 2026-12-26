@@ -6,6 +6,8 @@ Semi tractors and the trailers they pull. Part of the [Vehicle Catalogue](Vehicl
 
 ## Semi trucks (1)
 
+![The semi trucks row in the vehicle showroom](https://raw.githubusercontent.com/fggngnd-dot/Redline/main/docs/screenshots/latest/showroom-semi-trucks.jpg)
+
 | | |
 |---|---|
 | <img src="https://raw.githubusercontent.com/wiki/fggngnd-dot/Redline/vehicles/redline-heavy/overland_590.jpg" width="300" alt="Overland 590 Hauler"> | **Overland 590 Hauler** (2020)<br>6x4 highway tractor with sleeper<br>8.10 x 2.69 x 4.13 m (length x width x height) · 8,600 kg<br>15 L inline six turbo diesel, 565 hp · 6x4, 18-speed manual<br>What works: steering, doors, hood, wipers, gear lever, hitch, drive shafts and axles, engine fan, suspension, 52 lamps (17 moving pieces)<br>Every piece modelled, pulls trailers |

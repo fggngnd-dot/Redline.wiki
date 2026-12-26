@@ -140,6 +140,6 @@ Where everything lives, folder by folder, with its size. The engine (`engine/`) 
 | [`tools/valuables/portraits/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/valuables/portraits) | 6 | 0 |  |  |
 | [`tools/vehicles/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/vehicles) | 1 | 79 | make_packs |  |
 | [`tools/voice/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/voice) | 5 | 184 | LICENSES, mouths |  |
-| [`tools/wiki/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/wiki) | 3 | 1,408 | build_wiki, import_furniture |  |
+| [`tools/wiki/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/wiki) | 3 | 1,428 | build_wiki, import_furniture |  |
 | [`tools/wildlife/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/wildlife) | 3 | 933 | AnimalGuide, anatomy, build_animal |  |
 | [`tools/windows/`](https://github.com/fggngnd-dot/Redline/tree/main/tools/windows) | 19 | 0 | 1-play, 10-story-out, 11-side-jobs, 12-act-one, 13-act-two, 14-act-one-finale, 15-phone, 16-phone-camera, 17-gig-apps, 17-neon-wall, 2-crash-demo, 3-blackout-night, 4-police-k9, 5-hud-test, ... (19 in all) |  |
