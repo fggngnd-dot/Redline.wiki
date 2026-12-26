@@ -1,6 +1,6 @@
 # City and service
 
-Police, ambulances and fire engines, taxis and buses, the city's own trucks, work trucks and the National Guard. Part of the [Vehicle Catalogue](Vehicle-Catalogue).
+Police, ambulances and fire engines, taxis and buses, the city's own trucks, work trucks, the National Guard and the machines on the building sites. Part of the [Vehicle Catalogue](Vehicle-Catalogue).
 
 39 vehicles in the game.
 

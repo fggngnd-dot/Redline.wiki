@@ -1,6 +1,6 @@
 # Special
 
-Aircraft and vehicles that fit no other class. Part of the [Vehicle Catalogue](Vehicle-Catalogue).
+Vehicles that fit no other class. Part of the [Vehicle Catalogue](Vehicle-Catalogue).
 
 1 vehicles in the game.
 

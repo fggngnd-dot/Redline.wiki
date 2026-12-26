@@ -6,6 +6,7 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-26 | [#362](https://github.com/fggngnd-dot/Redline/pull/362) | Wiki: every vehicle, aircraft included, and everything handed over as Coming next |
 | 2026-12-26 | [#359](https://github.com/fggngnd-dot/Redline/pull/359) | CI: a third Windows frames job so no part runs out of time |
 | 2026-12-26 | [#358](https://github.com/fggngnd-dot/Redline/pull/358) | Wiki: keep the last vehicle list when main has none yet |
 | 2026-12-26 | [#348](https://github.com/fggngnd-dot/Redline/pull/348) | Teo's cost: a light body and hair at the play camera, cheaper face, cloth and grime |
@@ -65,4 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-23 | [#296](https://github.com/fggngnd-dot/Redline/pull/296) | vvslov's new vehicles: new-line cars, 24 supercars and the heavy trucks (packs from Redline-Vehicles) |
 | 2026-12-23 | [#246](https://github.com/fggngnd-dot/Redline/pull/246) | Magic Formula tyres, traction control, the lifted F-1500 Ridgeback and Air One follow-through |
 | 2026-12-23 | [#297](https://github.com/fggngnd-dot/Redline/pull/297) | Wiki: vehicle and furniture catalogues |
-| 2026-12-23 | [#232](https://github.com/fggngnd-dot/Redline/pull/232) | Instant cross-map cuts: streaming request lists and an island-wide title montage (FD1+FD2) |

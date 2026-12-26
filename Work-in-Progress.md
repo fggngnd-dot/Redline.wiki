@@ -2,11 +2,10 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-26 05:31 UTC** there are **41 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-26 05:34 UTC** there are **40 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
-| [#362](https://github.com/fggngnd-dot/Redline/pull/362) | Wiki: every vehicle, aircraft included, and everything handed over as Coming next | 2026-12-26 |  |
 | [#361](https://github.com/fggngnd-dot/Redline/pull/361) | Vehicle detail raise: Brawler 440 cabin at the approved level + shared cabin kit | 2026-12-26 |  |
 | [#360](https://github.com/fggngnd-dot/Redline/pull/360) | Teo's body posed on a task thread; no bright prints on bare pavement | 2026-12-26 |  |
 | [#356](https://github.com/fggngnd-dot/Redline/pull/356) | Car glass dims the sky light behind it too: no coloured noise in cabins seen through windows | 2026-12-26 |  |
