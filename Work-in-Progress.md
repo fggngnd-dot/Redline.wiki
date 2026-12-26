@@ -2,15 +2,15 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-26 12:50 UTC** there are **43 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-26 13:38 UTC** there are **42 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#373](https://github.com/fggngnd-dot/Redline/pull/373) | Forest: leaf and grass cards drop their gaps before reading colour and normal | 2026-12-26 |  |
 | [#372](https://github.com/fggngnd-dot/Redline/pull/372) | Boats batch 1: six of vvslov's boat models in the game, owned boats kept | 2026-12-26 |  |
 | [#371](https://github.com/fggngnd-dot/Redline/pull/371) | Marina Towers' big-vehicle garage for buses, semis and RVs | 2026-12-26 |  |
 | [#370](https://github.com/fggngnd-dot/Redline/pull/370) | Cars: damage only where it's hit, no drive before ignition, semis couple by backing under | 2026-12-26 |  |
 | [#369](https://github.com/fggngnd-dot/Redline/pull/369) | Showroom pack faults fixed, look check from every seat, true-to-life group 2 and group 1 rebuilt | 2026-12-26 |  |
-| [#368](https://github.com/fggngnd-dot/Redline/pull/368) | Far glass towers: no dot grid, no curved bands | 2026-12-26 |  |
 | [#365](https://github.com/fggngnd-dot/Redline/pull/365) | No children in Redline | 2026-12-26 |  |
 | [#364](https://github.com/fggngnd-dot/Redline/pull/364) | Fix the Solstice take-over crash; then pilot tours and nine aircraft, gate-to-gate boarding | 2026-12-26 |  |
 | [#361](https://github.com/fggngnd-dot/Redline/pull/361) | Vehicle detail raise: Brawler 440 cabin at the approved level + shared cabin kit | 2026-12-26 |  |
@@ -19,7 +19,6 @@ As of **2026-12-26 12:50 UTC** there are **43 open pull requests**: features tha
 | [#346](https://github.com/fggngnd-dot/Redline/pull/346) | CI: fail a PR that raises the perf baseline by more than 10% without saying why | 2026-12-25 |  |
 | [#342](https://github.com/fggngnd-dot/Redline/pull/342) | Clouds round 2: undersides that curve up, towers, lumps lit over the whole face, bright fair-weather shade | 2026-12-25 |  |
 | [#341](https://github.com/fggngnd-dot/Redline/pull/341) | Teo at the wheel, darker hair, browner eyes, less oily clothes | 2026-12-25 |  |
-| [#339](https://github.com/fggngnd-dot/Redline/pull/339) | Close shadow cascade: sharp sun shadows on Teo, faces, rooms and car cabins | 2026-12-25 |  |
 | [#338](https://github.com/fggngnd-dot/Redline/pull/338) | Clear nights stay clear; no black boxes round damaged cars or speckles on the dev-room walls | 2026-12-25 |  |
 | [#320](https://github.com/fggngnd-dot/Redline/pull/320) | Hand-built furniture in homes, hotels, offices and workshops | 2026-12-24 |  |
 | [#276](https://github.com/fggngnd-dot/Redline/pull/276) | Springfield's calendar: the 1953 cobra scare and live television in 1955 | 2026-12-22 |  |

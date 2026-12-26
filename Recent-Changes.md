@@ -6,6 +6,8 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 
 | Merged | PR | What |
 | --- | --- | --- |
+| 2026-12-26 | [#339](https://github.com/fggngnd-dot/Redline/pull/339) | Close shadow cascade: sharp sun shadows on Teo, faces, rooms and car cabins |
+| 2026-12-26 | [#368](https://github.com/fggngnd-dot/Redline/pull/368) | Far glass towers: no dot grid, no curved bands |
 | 2026-12-26 | [#363](https://github.com/fggngnd-dot/Redline/pull/363) | The Collection: one fixed spot for each of the 48, from its story |
 | 2026-12-26 | [#356](https://github.com/fggngnd-dot/Redline/pull/356) | Car glass dims the sky light behind it too: no coloured noise in cabins seen through windows |
 | 2026-12-26 | [#353](https://github.com/fggngnd-dot/Redline/pull/353) | Sharper mid distance: 16x texture filtering, DLSS preset switch for comparing |
@@ -64,5 +66,3 @@ The latest 60 pull requests merged into `main` (newest first). The full history 
 | 2026-12-24 | [#305](https://github.com/fggngnd-dot/Redline/pull/305) | Cheaper sun shadows: depth-only solid casters, far cascades kept between redraws |
 | 2026-12-24 | [#304](https://github.com/fggngnd-dot/Redline/pull/304) | Dev menu: every vehicle on a list for its class |
 | 2026-12-24 | [#202](https://github.com/fggngnd-dot/Redline/pull/202) | HUD H1-H5: camera hand-off, pop-ups, subtitles, death screen, pause sidebar, weapon grid, workouts |
-| 2026-12-24 | [#302](https://github.com/fggngnd-dot/Redline/pull/302) | Clutch lets go when braking near idle; wipers keep their own stroke |
-| 2026-12-24 | [#299](https://github.com/fggngnd-dot/Redline/pull/299) | Sentinel Tower: 1:1 Willis rebuild with food hall, Skydeck museum, floor 103 and the Ledge |
