@@ -2,16 +2,19 @@
 
 _This page is generated from the code by `tools/wiki/build_wiki.py` every few hours. Edit the code (or the script), not this page._
 
-As of **2026-12-26 01:10 UTC** there are **39 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
+As of **2026-12-26 03:40 UTC** there are **42 open pull requests**: features that are built and being checked, but **not in `main` yet**. Everything else in this wiki describes `main`. Many threads work at once and merge their own milestones once CI is green, so this list moves quickly.
 
 | PR | What | Opened | Draft |
 | --- | --- | --- | --- |
+| [#361](https://github.com/fggngnd-dot/Redline/pull/361) | Vehicle detail raise: Brawler 440 cabin at the approved level + shared cabin kit | 2026-12-26 |  |
+| [#360](https://github.com/fggngnd-dot/Redline/pull/360) | Teo's body posed on a task thread; no bright prints on bare pavement | 2026-12-26 |  |
+| [#359](https://github.com/fggngnd-dot/Redline/pull/359) | CI: a third Windows frames job so no part runs out of time | 2026-12-26 |  |
+| [#358](https://github.com/fggngnd-dot/Redline/pull/358) | Wiki: keep the last vehicle list when main has none yet | 2026-12-26 |  |
 | [#356](https://github.com/fggngnd-dot/Redline/pull/356) | Car glass dims the sky light behind it too: no coloured noise in cabins seen through windows | 2026-12-26 |  |
 | [#355](https://github.com/fggngnd-dot/Redline/pull/355) | Solstice fixes from the PC flight: snow, cabin camera, louder engines, level flight, walls, first-appearance hitch | 2026-12-26 |  |
 | [#353](https://github.com/fggngnd-dot/Redline/pull/353) | Sharper mid distance: 16x texture filtering, DLSS preset switch for comparing | 2026-12-25 |  |
 | [#352](https://github.com/fggngnd-dot/Redline/pull/352) | Forest: foliage depth pre-pass so leaf cards are shaded once a pixel | 2026-12-25 |  |
 | [#351](https://github.com/fggngnd-dot/Redline/pull/351) | Flying: no grass or near trees from altitude; slower tree sway | 2026-12-25 |  |
-| [#348](https://github.com/fggngnd-dot/Redline/pull/348) | Teo's cost: a light body and hair at the play camera, cheaper face, cloth and grime | 2026-12-25 |  |
 | [#346](https://github.com/fggngnd-dot/Redline/pull/346) | CI: fail a PR that raises the perf baseline by more than 10% without saying why | 2026-12-25 |  |
 | [#342](https://github.com/fggngnd-dot/Redline/pull/342) | Clouds round 2: undersides that curve up, towers, lumps lit over the whole face, bright fair-weather shade | 2026-12-25 |  |
 | [#341](https://github.com/fggngnd-dot/Redline/pull/341) | Teo at the wheel, darker hair, browner eyes, less oily clothes | 2026-12-25 |  |
